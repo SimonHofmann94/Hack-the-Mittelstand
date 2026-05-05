@@ -1,0 +1,60 @@
+# Raw data — never commit (931MB+ video, tracking, CSVs)
+# (mit und ohne Trailing-Slash, damit auch Symlinks erfasst werden)
+Daten
+Daten/
+data/raw
+data/raw/
+data/raw_*_backup/
+*.mp4
+*.mov
+*.mkv
+
+# Renders / temporary outputs
+out/
+renders/
+clips/
+*.tmp.mp4
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual envs
+.venv/
+venv/
+env/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Node (falls Frontend hinzukommt)
+node_modules/
+.next/
+dist/
+build/

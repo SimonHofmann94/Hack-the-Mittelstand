@@ -1,0 +1,490 @@
+{
+  "race_meta": {
+    "race_id": 2655220,
+    "title": "Schauma-Rennen - Viererwette mit 10.000 € Garantieauszahlung - V4/3",
+    "date": "2026-04-25 16:25:00.000",
+    "track": "Düsseldorf",
+    "distance_m": 1700,
+    "surface": "Grasbahn",
+    "track_condition": "gut bis weich",
+    "race_class": "Ausgleich II",
+    "prize_money_eur": 13000.0,
+    "runner_count": 11,
+    "official_finish_time": "1:43,59"
+  },
+  "horses": [
+    {
+      "horse_id": 3666850,
+      "identity": {
+        "name": "Westwood",
+        "age": 4,
+        "gender": "Hengst",
+        "sire": "Areion",
+        "dam": "Waldtraut",
+        "trainer": "Andreas Wöhler",
+        "owner": "Andrea Lippert",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 11,
+        "starting_number": 9,
+        "win_odds": 8.5,
+        "weight_kg": 58.0,
+        "rider_name": "David Liska"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 7,
+        "wins": 1,
+        "places_top3": 4,
+        "win_rate_pct": 14.3,
+        "place_rate_pct": 57.1,
+        "career_prize_money_eur": 204000.0,
+        "first_career_start": "2025-05-18",
+        "last_win_date": "2025-06-22",
+        "days_since_last_win": 307
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-09-21",
+            "track": "Hannover",
+            "distance_m": 1750,
+            "place": 6,
+            "field_size": 8,
+            "odds": 14.2
+          },
+          {
+            "date": "2025-08-24",
+            "track": "Hannover",
+            "distance_m": 2000,
+            "place": 5,
+            "field_size": 13,
+            "odds": 12.1
+          },
+          {
+            "date": "2025-08-09",
+            "track": "München",
+            "distance_m": 2000,
+            "place": 3,
+            "field_size": 8,
+            "odds": 2.8
+          },
+          {
+            "date": "2025-07-06",
+            "track": "Hamburg",
+            "distance_m": 1600,
+            "place": 13,
+            "field_size": 16,
+            "odds": 17.5
+          },
+          {
+            "date": "2025-06-22",
+            "track": "Dortmund",
+            "distance_m": 1800,
+            "place": 1,
+            "field_size": 9,
+            "odds": 1.6
+          }
+        ],
+        "form_trend": "stable",
+        "days_since_last_race": 216,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 4,
+        "this_distance_top3": 2,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Willy Campbell",
+          "opponent_horse_id": 3648396,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Arctica Spirit",
+          "opponent_horse_id": 3673336,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Two Tribes",
+          "opponent_horse_id": 3439408,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "comeback_drought",
+        "distance_specialist"
+      ]
+    },
+    {
+      "horse_id": 3648396,
+      "identity": {
+        "name": "Willy Campbell",
+        "age": 5,
+        "gender": "Wallach",
+        "sire": "James Garfield",
+        "dam": "Jane Rose",
+        "trainer": "Romy van der Meulen",
+        "owner": "The Dutch Master Stables/Niederlande",
+        "birth_country": "IRE"
+      },
+      "entry": {
+        "starting_box": 5,
+        "starting_number": 1,
+        "win_odds": 4.7,
+        "weight_kg": 60.5,
+        "rider_name": "Nina Baltromei"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 16,
+        "wins": 5,
+        "places_top3": 10,
+        "win_rate_pct": 31.2,
+        "place_rate_pct": 62.5,
+        "career_prize_money_eur": 190295.0,
+        "first_career_start": "2024-09-20",
+        "last_win_date": "2025-10-31",
+        "days_since_last_win": 176
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-22",
+            "track": "Mülheim",
+            "distance_m": 1400,
+            "place": 6,
+            "field_size": 12,
+            "odds": 8.8
+          },
+          {
+            "date": "2025-10-31",
+            "track": "Halle",
+            "distance_m": 1750,
+            "place": 1,
+            "field_size": 12,
+            "odds": 10.5
+          },
+          {
+            "date": "2025-10-11",
+            "track": "Dortmund",
+            "distance_m": 1800,
+            "place": 1,
+            "field_size": 9,
+            "odds": 5.4
+          },
+          {
+            "date": "2025-09-06",
+            "track": "Baden-Baden",
+            "distance_m": 1400,
+            "place": 4,
+            "field_size": 13,
+            "odds": 4.5
+          },
+          {
+            "date": "2025-08-03",
+            "track": "Düsseldorf",
+            "distance_m": 1700,
+            "place": 2,
+            "field_size": 11,
+            "odds": 7.6
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 34,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 3,
+        "this_track_top3": 3,
+        "this_track_wins": 1,
+        "this_distance_starts": 8,
+        "this_distance_top3": 6,
+        "is_track_specialist": true,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Westwood",
+          "opponent_horse_id": 3666850,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Arctica Spirit",
+          "opponent_horse_id": 3673336,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Two Tribes",
+          "opponent_horse_id": 3439408,
+          "previous_meetings": 1,
+          "wins_against": 0,
+          "losses_against": 1
+        }
+      ],
+      "narrative_tags": [
+        "co_favorite",
+        "declining_form",
+        "track_specialist",
+        "distance_specialist"
+      ]
+    },
+    {
+      "horse_id": 3673336,
+      "identity": {
+        "name": "Arctica Spirit",
+        "age": 4,
+        "gender": "Stute",
+        "sire": "Soldier Hollow",
+        "dam": "Arktis",
+        "trainer": "Peter Schiergen",
+        "owner": "Stall Arctica",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 9,
+        "starting_number": 11,
+        "win_odds": 6.6,
+        "weight_kg": 50.0,
+        "rider_name": "Esentur Turganaaly Uulu"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 8,
+        "wins": 1,
+        "places_top3": 5,
+        "win_rate_pct": 12.5,
+        "place_rate_pct": 62.5,
+        "career_prize_money_eur": 86250.0,
+        "first_career_start": "2025-06-08",
+        "last_win_date": "2025-10-17",
+        "days_since_last_win": 190
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-28",
+            "track": "Mannheim",
+            "distance_m": 1900,
+            "place": 5,
+            "field_size": 6,
+            "odds": 3.6
+          },
+          {
+            "date": "2025-12-14",
+            "track": "Dortmund",
+            "distance_m": 1700,
+            "place": 3,
+            "field_size": 11,
+            "odds": 3.1
+          },
+          {
+            "date": "2025-11-15",
+            "track": "Krefeld",
+            "distance_m": 1700,
+            "place": 2,
+            "field_size": 9,
+            "odds": 2.7
+          },
+          {
+            "date": "2025-10-17",
+            "track": "Baden-Baden",
+            "distance_m": 1600,
+            "place": 1,
+            "field_size": 9,
+            "odds": 3.8
+          },
+          {
+            "date": "2025-10-05",
+            "track": "Düsseldorf",
+            "distance_m": 1700,
+            "place": 5,
+            "field_size": 8,
+            "odds": 3.4
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 28,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 2,
+        "this_track_top3": 1,
+        "this_track_wins": 0,
+        "this_distance_starts": 7,
+        "this_distance_top3": 5,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Westwood",
+          "opponent_horse_id": 3666850,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Willy Campbell",
+          "opponent_horse_id": 3648396,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Two Tribes",
+          "opponent_horse_id": 3439408,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "declining_form",
+        "comeback_drought",
+        "distance_specialist"
+      ]
+    },
+    {
+      "horse_id": 3439408,
+      "identity": {
+        "name": "Two Tribes",
+        "age": 6,
+        "gender": "Wallach",
+        "sire": "Amaron",
+        "dam": "Thunderstruck",
+        "trainer": "Axel Kleinkorres",
+        "owner": "Stall Phantom",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 6,
+        "starting_number": 7,
+        "win_odds": 11.3,
+        "weight_kg": 59.0,
+        "rider_name": "Jozef Bojko"
+      },
+      "finish_position": 4,
+      "role": "notable_comeback",
+      "career": {
+        "total_starts": 24,
+        "wins": 2,
+        "places_top3": 12,
+        "win_rate_pct": 8.3,
+        "place_rate_pct": 50.0,
+        "career_prize_money_eur": 390100.0,
+        "first_career_start": "2022-09-25",
+        "last_win_date": "2025-04-06",
+        "days_since_last_win": 384
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-22",
+            "track": "Mülheim",
+            "distance_m": 1400,
+            "place": 5,
+            "field_size": 12,
+            "odds": 15.1
+          },
+          {
+            "date": "2025-11-02",
+            "track": "Köln",
+            "distance_m": 1400,
+            "place": 7,
+            "field_size": 7,
+            "odds": 9.3
+          },
+          {
+            "date": "2025-10-17",
+            "track": "Baden-Baden",
+            "distance_m": 1600,
+            "place": 5,
+            "field_size": 11,
+            "odds": 5.8
+          },
+          {
+            "date": "2025-08-24",
+            "track": "Hannover",
+            "distance_m": 1600,
+            "place": 2,
+            "field_size": 10,
+            "odds": 9.1
+          },
+          {
+            "date": "2025-08-03",
+            "track": "Düsseldorf",
+            "distance_m": 1400,
+            "place": 7,
+            "field_size": 10,
+            "odds": 4.4
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 34,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 2,
+        "this_track_top3": 1,
+        "this_track_wins": 0,
+        "this_distance_starts": 15,
+        "this_distance_top3": 8,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Westwood",
+          "opponent_horse_id": 3666850,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Willy Campbell",
+          "opponent_horse_id": 3648396,
+          "previous_meetings": 1,
+          "wins_against": 1,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Arctica Spirit",
+          "opponent_horse_id": 3673336,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "declining_form",
+        "comeback_long_drought",
+        "distance_specialist"
+      ]
+    }
+  ],
+  "race_storylines": [],
+  "suggested_narratives": []
+}

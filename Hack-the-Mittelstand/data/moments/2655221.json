@@ -1,0 +1,278 @@
+{
+  "race_id": 2655221,
+  "race_narrative": "Das Pattex-Rennen - V4/4 auf der Düsseldorfer Grasbahn, bei gut bis weichen Bodenverhältnissen, versprach von Beginn an Spannung. Gleich nach dem Öffnen der Startboxen katapultierte sich der formstarke Any Moon unter Matthew Sebastian Johnson energisch an die Spitze. Dicht auf den Fersen folgte Ace of Spades mit Leon Wolff, der sich ebenfalls hervorragend aus den Boxen löste und den Favoriten sofort forderte. Any Moon zeigte jedoch früh seine Klasse und setzte sich unwiderstehlich an Ace of Spades vorbei, um die Führung zu übernehmen und das Tempo vorzugeben.\nIm Verlauf der Mittelphase entwickelte sich ein packendes Duell um die vorderen Plätze. Ace of Spades, der sich nach anfänglichem Kampf gut positioniert hatte, gelang es, den bisherigen Dritten Name Lord unter Michal Abik in einem cleveren Manöver zu überholen. Doch vorne gab Any Moon die Pace vor, und Matthew Sebastian Johnson kontrollierte das Feld souverän. Der Co-Favorit, der eine beeindruckende Formkurve zeigte, zog erneut an Ace of Spades vorbei und festigte seine Spitzenposition, während die Konkurrenz um die weiteren Plätze kämpfte.\nAls es in die Schlussphase ging, mobilisierte Any Moon unter Matthew Sebastian Johnson noch einmal alle Reserven. Mit einem unwiderstehlichen Antritt distanzierte er Ace of Spades endgültig und stürmte dem grandiosen Sieg entgegen. Any Moon und Matthew Sebastian Johnson überquerten die Ziellinie als strahlende Gewinner. Ace of Spades mit Leon Wolff sicherte sich nach einem beherzten Rennen den zweiten Platz, gefolgt von Name Lord mit Michal Abik auf dem dritten Rang. Die offizielle Zielzeit für den Sieger betrug beeindruckende 2:07,59.",
+  "moments": [
+    {
+      "clip_id": "clip_14_pass",
+      "start_seconds": 103.75,
+      "end_seconds": 117.75,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [
+        "closing_run"
+      ],
+      "score": 295,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)",
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Ankunft auf Platz 1 (+20)",
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Ankunft auf Platz 2 (+20)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3572132,
+          "name": "Any Moon",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 32501,
+          "name": "Ace of Spades",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3589310,
+          "name": "Name Lord",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3756325,
+          "name": "First Constitution",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3161923,
+          "name": "Sovereign State",
+          "role": "notable_veteran",
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3246521,
+          "name": "Aff un zo",
+          "role": null,
+          "finish_position": 6
+        }
+      ],
+      "ai_description": "In der Schlussphase stürmt Any Moon unter Matthew Johnson unwiderstehlich an Ace of Spades vorbei zum grandiosen Sieg!",
+      "ai_hook": "Any Moon: Grandioser Sieg!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_10_pass",
+      "start_seconds": 81.0,
+      "end_seconds": 95.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 32501,
+          "name": "Ace of Spades",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3589310,
+          "name": "Name Lord",
+          "role": "podium",
+          "finish_position": 3
+        }
+      ],
+      "ai_description": "In der Mittelphase überholt Leon Wolff auf Ace of Spades den bisherigen Dritten Name Lord mit Michal Abik in einem packenden Rangwechsel.",
+      "ai_hook": "Ace of Spades zieht vorbei!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_11_pass",
+      "start_seconds": 85.0,
+      "end_seconds": 99.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3572132,
+          "name": "Any Moon",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 32501,
+          "name": "Ace of Spades",
+          "role": "podium",
+          "finish_position": 2
+        }
+      ],
+      "ai_description": "In der Mittelphase zieht der formstarke Any Moon mit Matthew Johnson an Ace of Spades vorbei und setzt sich an die Spitze!",
+      "ai_hook": "Any Moon überholt Ace!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_16_finish",
+      "start_seconds": 119.0,
+      "end_seconds": 146.0,
+      "duration_seconds": 27.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3572132,
+          "name": "Any Moon",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 32501,
+          "name": "Ace of Spades",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3589310,
+          "name": "Name Lord",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3756325,
+          "name": "First Constitution",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3161923,
+          "name": "Sovereign State",
+          "role": "notable_veteran",
+          "finish_position": 5
+        }
+      ],
+      "ai_description": "Any Moon und Matthew Sebastian Johnson stürmen als Erste über die Ziellinie, dicht gefolgt von Ace of Spades!",
+      "ai_hook": "Any Moon: Unschlagbarer Zieleinlauf!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3572132,
+          "name": "Any Moon",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 32501,
+          "name": "Ace of Spades",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3589310,
+          "name": "Name Lord",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3756325,
+          "name": "First Constitution",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3161923,
+          "name": "Sovereign State",
+          "role": "notable_veteran",
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3246521,
+          "name": "Aff un zo",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3318409,
+          "name": "Rufolo",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3426754,
+          "name": "Alisto King",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "Die Startboxen öffnen sich, und Any Moon mit Matthew Sebastian Johnson schießt souverän an die Spitze, dicht gefolgt von Ace of Spades!",
+      "ai_hook": "Any Moon: Blitzstart!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_02_pass",
+      "start_seconds": 4.0,
+      "end_seconds": 18.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3572132,
+          "name": "Any Moon",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 32501,
+          "name": "Ace of Spades",
+          "role": "podium",
+          "finish_position": 2
+        }
+      ],
+      "ai_description": "In der Anfangsphase stürmte Any Moon unter Matthew Sebastian Johnson unwiderstehlich an Ace of Spades vorbei auf den Spitzenplatz!",
+      "ai_hook": "Any Moon übernimmt Führung!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

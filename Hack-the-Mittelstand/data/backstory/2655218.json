@@ -1,0 +1,282 @@
+{
+  "race_meta": {
+    "race_id": 2655218,
+    "title": "Henkel-Stutenpreis - V4-Wette mit 10.000 € Garantieauszahlung - V4/1",
+    "date": "2026-04-25 15:15:00.000",
+    "track": "Düsseldorf",
+    "distance_m": 1600,
+    "surface": "Grasbahn",
+    "track_condition": "gut bis weich",
+    "race_class": "Listenrennen",
+    "prize_money_eur": 30000.0,
+    "runner_count": 10,
+    "official_finish_time": "1:36,38"
+  },
+  "horses": [
+    {
+      "horse_id": 3759979,
+      "identity": {
+        "name": "Indifferente",
+        "age": 3,
+        "gender": "Stute",
+        "sire": "Siyouni",
+        "dam": "Indonesienne",
+        "trainer": "Yann Barberot",
+        "owner": "J. Wertheimer et Frere/Frankreich",
+        "birth_country": "IRE"
+      },
+      "entry": {
+        "starting_box": 2,
+        "starting_number": 6,
+        "win_odds": 3.0,
+        "weight_kg": 56.0,
+        "rider_name": "Hugo Journiac"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 5,
+        "wins": 1,
+        "places_top3": 4,
+        "win_rate_pct": 20.0,
+        "place_rate_pct": 80.0,
+        "career_prize_money_eur": 115100.0,
+        "first_career_start": "2025-09-12",
+        "last_win_date": "2025-10-29",
+        "days_since_last_win": 178
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-29",
+            "track": "St. Cloud",
+            "distance_m": 1400,
+            "place": 3,
+            "field_size": 9,
+            "odds": 5.0
+          },
+          {
+            "date": "2026-03-04",
+            "track": "Le Mans",
+            "distance_m": 1600,
+            "place": 2,
+            "field_size": 7,
+            "odds": 2.1
+          },
+          {
+            "date": "2025-10-29",
+            "track": "Le Mans",
+            "distance_m": 1600,
+            "place": 1,
+            "field_size": 14,
+            "odds": 4.0
+          },
+          {
+            "date": "2025-09-28",
+            "track": "Craon",
+            "distance_m": 1650,
+            "place": 2,
+            "field_size": 11,
+            "odds": 4.09
+          },
+          {
+            "date": "2025-09-12",
+            "track": "St. Cloud",
+            "distance_m": 1400,
+            "place": 5,
+            "field_size": 12,
+            "odds": 12.0
+          }
+        ],
+        "form_trend": "stable",
+        "days_since_last_race": 27,
+        "consecutive_top3_count": 4
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 3,
+        "this_distance_top3": 3,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [],
+      "narrative_tags": [
+        "co_favorite",
+        "hot_streak",
+        "distance_specialist",
+        "young_talent"
+      ]
+    },
+    {
+      "horse_id": 3759980,
+      "identity": {
+        "name": "Moonlabel",
+        "age": 3,
+        "gender": "Stute",
+        "sire": "Zelzal",
+        "dam": "Moonlight Swing",
+        "trainer": "Henri-Francois Devin",
+        "owner": "Ecurie des Pinsons/Frankreich",
+        "birth_country": "FR"
+      },
+      "entry": {
+        "starting_box": 10,
+        "starting_number": 7,
+        "win_odds": 17.4,
+        "weight_kg": 56.0,
+        "rider_name": "Dorian Provost"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 5,
+        "wins": 2,
+        "places_top3": 2,
+        "win_rate_pct": 40.0,
+        "place_rate_pct": 40.0,
+        "career_prize_money_eur": 130699.0,
+        "first_career_start": "2025-07-18",
+        "last_win_date": "2026-03-04",
+        "days_since_last_win": 52
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-27",
+            "track": "Bordeaux",
+            "distance_m": 1600,
+            "place": 6,
+            "field_size": 9,
+            "odds": 3.0
+          },
+          {
+            "date": "2026-03-04",
+            "track": "Le Mans",
+            "distance_m": 1600,
+            "place": 1,
+            "field_size": 7,
+            "odds": 25.0
+          },
+          {
+            "date": "2025-09-15",
+            "track": "Chantilly",
+            "distance_m": 1600,
+            "place": 6,
+            "field_size": 9,
+            "odds": 29.0
+          },
+          {
+            "date": "2025-08-05",
+            "track": "Deauville",
+            "distance_m": 1500,
+            "place": 7,
+            "field_size": 7,
+            "odds": 13.0
+          },
+          {
+            "date": "2025-07-18",
+            "track": "Le Lion-d'Angers",
+            "distance_m": 1400,
+            "place": 1,
+            "field_size": 9,
+            "odds": 9.4
+          }
+        ],
+        "form_trend": "improving",
+        "days_since_last_race": 29,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 4,
+        "this_distance_top3": 1,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [],
+      "narrative_tags": [
+        "outsider",
+        "improving_form",
+        "young_talent"
+      ]
+    },
+    {
+      "horse_id": 3759981,
+      "identity": {
+        "name": "Starlit Destiny",
+        "age": 3,
+        "gender": "Stute",
+        "sire": "Palace Pier",
+        "dam": "Galileo Gal",
+        "trainer": "Hiroo Shimizu",
+        "owner": "Akinori Yano/Frankreich",
+        "birth_country": "IRE"
+      },
+      "entry": {
+        "starting_box": 4,
+        "starting_number": 10,
+        "win_odds": 11.1,
+        "weight_kg": 56.0,
+        "rider_name": "Ioritz Mendizabal"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 2,
+        "wins": 0,
+        "places_top3": 1,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 50.0,
+        "career_prize_money_eur": 50299.0,
+        "first_career_start": "2026-01-22",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-02-27",
+            "track": "Chantilly",
+            "distance_m": 1600,
+            "place": 5,
+            "field_size": 7,
+            "odds": 21.0
+          },
+          {
+            "date": "2026-01-22",
+            "track": "Deauville",
+            "distance_m": 1500,
+            "place": 3,
+            "field_size": 11,
+            "odds": 31.0
+          }
+        ],
+        "form_trend": "unknown",
+        "days_since_last_race": 57,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 2,
+        "this_distance_top3": 1,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [],
+      "narrative_tags": [
+        "mid_field",
+        "young_talent"
+      ]
+    }
+  ],
+  "race_storylines": [
+    "young_winner"
+  ],
+  "suggested_narratives": []
+}

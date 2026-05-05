@@ -1,0 +1,333 @@
+{
+  "race_id": 2652582,
+  "race_narrative": "Das \"Auf Wiedersehen am 1. Mai 2026 - Rennen\" auf der 2400 Meter langen Grasbahn von Munchen-Riem, bei gut bis stellenweise gut bis weicher Bahn, begann mit einer echten Sensation! Patrick Gibson katapultierte den extremen Außenseiter Los Angeles, einen achtjährigen Maiden mit einer Siegquote von 32,8:1, blitzschnell aus den Boxen und stürmte an die Spitze des Feldes. Eine ungewöhnliche Führung für ein Pferd, das eigentlich als chancenlos galt und dessen Form zuletzt eher abnehmend war. Los Angeles diktierte von Beginn an das Tempo, während sich das Feld dahinter sortierte und auf die entscheidende Phase wartete.\n\nAls das Rennen in die Schlussphase bog, entfaltete sich ein dramatisches Schauspiel. Bella Sheila, eine vierjährige Maidenstute unter Sibylle Vogt, zeigte ihre verbesserte Form und setzte zum fulminanten Überholmanöver an, um sich in den Kampf um die Podestplätze einzumischen. Doch der Tag gehörte dem unglaublichen Los Angeles. Der extreme Außenseiter fand ungeahnte Reserven und überrumpelte in einem atemberaubenden Finish die führende Bella Sheila. Patrick Gibson ritt seinen Schützling mit einer Entschlossenheit, die niemand erwartet hätte, und fegte von einer vorderen Position zum überraschenden Sieg.\n\nWas für eine Sensation im Zieleinlauf! Los Angeles stürmte als Erster über die Linie und sicherte sich seinen allerersten Sieg in seiner Karriere – ein wahrhaft historischer Moment für den achtjährigen Außenseiter. Bella Sheila mit Sibylle Vogt kämpfte sich tapfer auf den zweiten Platz und bestätigte ihre aufsteigende Form, während Nerio unter Marian Betl den dritten Rang belegte. Die offizielle Zielzeit für dieses denkwürdige Rennen betrug 2:41,90. Ein Rennen, das in die Geschichte eingehen wird als triumphaler Moment für den Underdog Los Angeles!",
+  "moments": [
+    {
+      "clip_id": "clip_30_pass",
+      "start_seconds": 145.0,
+      "end_seconds": 159.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 135,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mehrfacher Rangwechsel (3 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3716958,
+          "name": "Bella Sheila",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3690708,
+          "name": "Nerio",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3354985,
+          "name": "Arturo",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3613203,
+          "name": "Sambrosso",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3621652,
+          "name": "Albarola",
+          "role": null,
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "In der Schlussphase preschte Bella Sheila unter Sibylle Vogt an Nerio vorbei, ein dramatischer Rangwechsel im Kampf um die Podestplätze!",
+      "ai_hook": "Bella Sheila: Rangwechsel im Finale!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_21_pass",
+      "start_seconds": 107.0,
+      "end_seconds": 121.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 115,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Mind. ein Top-3-Paar betroffen (+15)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3716958,
+          "name": "Bella Sheila",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3690708,
+          "name": "Nerio",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3354985,
+          "name": "Arturo",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3758397,
+          "name": "Mr. Jury Twister",
+          "role": "notable_debut",
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3613203,
+          "name": "Sambrosso",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3621652,
+          "name": "Albarola",
+          "role": null,
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "In der Schlussphase setzte Bella Sheila unter Sibylle Vogt zum fulminanten Überholmanöver an und sicherte sich Rang zwei vor Nerio.",
+      "ai_hook": "Bella Sheila: Sensationeller Pass!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_29_pass",
+      "start_seconds": 137.25,
+      "end_seconds": 151.25,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [
+        "closing_run"
+      ],
+      "score": 115,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)",
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Ankunft auf Platz 1 (+20)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3758396,
+          "name": "Los Angeles",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3716958,
+          "name": "Bella Sheila",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3690708,
+          "name": "Nerio",
+          "role": "podium",
+          "finish_position": 3
+        }
+      ],
+      "ai_description": "Los Angeles, der extreme Außenseiter, fegt unter Patrick Gibson in der Schlussphase von Rang vier zum Sieg und überrumpelt Bella Sheila!",
+      "ai_hook": "Los Angeles: Sensationeller Sieg!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_27_pass",
+      "start_seconds": 131.0,
+      "end_seconds": 145.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 95,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3758396,
+          "name": "Los Angeles",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3716958,
+          "name": "Bella Sheila",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3354985,
+          "name": "Arturo",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3613203,
+          "name": "Sambrosso",
+          "role": null,
+          "finish_position": 6
+        }
+      ],
+      "ai_description": "In der Schlussphase überrumpelte der extreme Außenseiter Los Angeles mit Patrick Gibson die führende Bella Sheila und sicherte sich den Sieg.",
+      "ai_hook": "Los Angeles schockt alle!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_32_finish",
+      "start_seconds": 154.0,
+      "end_seconds": 173.0,
+      "duration_seconds": 19.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3758396,
+          "name": "Los Angeles",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3716958,
+          "name": "Bella Sheila",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3690708,
+          "name": "Nerio",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3354985,
+          "name": "Arturo",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3758397,
+          "name": "Mr. Jury Twister",
+          "role": "notable_debut",
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3621652,
+          "name": "Albarola",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3710461,
+          "name": "Dio Del Vento",
+          "role": "favorite_failed",
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "Was für eine Sensation! Der extreme Außenseiter Los Angeles mit Patrick Gibson stürmt im Zieleinlauf zum ersten Sieg, gefolgt von Bella Sheila.",
+      "ai_hook": "Los Angeles: Sensationeller erster Sieg!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3758396,
+          "name": "Los Angeles",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3716958,
+          "name": "Bella Sheila",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3690708,
+          "name": "Nerio",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3354985,
+          "name": "Arturo",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3758397,
+          "name": "Mr. Jury Twister",
+          "role": "notable_debut",
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3613203,
+          "name": "Sambrosso",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3621652,
+          "name": "Albarola",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3710461,
+          "name": "Dio Del Vento",
+          "role": "favorite_failed",
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3579211,
+          "name": "Veneziana",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Patrick Gibson katapultiert den extremen Außenseiter Los Angeles aus den Boxen und stürmt blitzschnell an die Spitze des Feldes!",
+      "ai_hook": "Blitzstart Los Angeles!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

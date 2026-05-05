@@ -1,0 +1,48 @@
+{
+  "race_id": 2655216,
+  "race_start_iso": "2026-04-25T14:00:30.0Z",
+  "video_start_iso": "2026-04-25T13:59:00.0Z",
+  "events": [
+    {
+      "t_rel_s": 11.0,
+      "t_iso": "2026-04-25T14:00:41.0Z",
+      "event_type": "start_explosion",
+      "intensity": 0.78,
+      "horses_involved": [3486086, 2938058, 3712335, 3720680],
+      "clip_window_s": [-2.0, 4.0],
+      "details": {"avg_dv_ms": 4.3}
+    },
+    {
+      "t_rel_s": 38.0,
+      "event_type": "lead_change",
+      "intensity": 0.55,
+      "horses_involved": [3756324, 3486086],
+      "details": {"new_leader_id": 3756324, "prev_leader_id": 3486086}
+    },
+    {
+      "t_rel_s": 124.0,
+      "event_type": "accel_spike",
+      "intensity": 0.82,
+      "horses_involved": [2938058],
+      "clip_window_s": [-3.0, 2.0],
+      "details": {"dv_ms": 3.6}
+    },
+    {
+      "t_rel_s": 138.0,
+      "event_type": "final_chase",
+      "intensity": 0.91,
+      "horses_involved": [3486086, 3756324],
+      "clip_window_s": [-5.0, 3.0],
+      "details": {"closed_m": 5.4, "remaining_m": 180}
+    },
+    {
+      "t_rel_s": 156.0,
+      "t_iso": "2026-04-25T14:03:06.0Z",
+      "event_type": "photo_finish",
+      "intensity": 0.95,
+      "horses_involved": [3486086, 2938058, 3712335],
+      "clip_window_s": [-6.0, 2.0],
+      "details": {"min_gap_m": 0.4, "leaders": [3486086, 2938058]}
+    }
+  ]
+}

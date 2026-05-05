@@ -1,0 +1,839 @@
+{
+  "race_id": 2655216,
+  "race_start_iso": "2026-04-25T14:00:30.0Z",
+  "video_start_iso": "2026-04-25T13:59:00.0Z",
+  "backstory": {
+    "race_meta": {
+      "race_id": 2655216,
+      "title": "Syoss-Rennen - Finallauf der Wirnshofer - Preis der Perlenkette",
+      "date": "2026-04-25 14:00:00.000",
+      "track": "Düsseldorf",
+      "distance_m": 2100,
+      "surface": "Grasbahn",
+      "track_condition": "gut bis weich",
+      "race_class": "Ausgleich IV",
+      "prize_money_eur": 5000.0,
+      "runner_count": 10,
+      "official_finish_time": "2:12,51"
+    },
+    "horses": [
+      {
+        "horse_id": 3486086,
+        "identity": {
+          "name": "North Fire",
+          "age": 7,
+          "gender": "Stute",
+          "sire": "Feuerblitz",
+          "dam": "Narrika",
+          "trainer": "Dr. Andreas Bolte",
+          "owner": "Ralf Nicolay",
+          "birth_country": "GER"
+        },
+        "entry": {
+          "starting_box": 7,
+          "starting_number": 6,
+          "win_odds": 4.7,
+          "weight_kg": 58.0,
+          "rider_name": "Sibylle Vogt"
+        },
+        "finish_position": 1,
+        "role": "winner",
+        "career": {
+          "total_starts": 28,
+          "wins": 4,
+          "places_top3": 13,
+          "win_rate_pct": 14.3,
+          "place_rate_pct": 46.4,
+          "career_prize_money_eur": 208855.0,
+          "first_career_start": "2023-04-30",
+          "last_win_date": "2025-04-13",
+          "days_since_last_win": 377
+        },
+        "form": {
+          "last_5_results": [
+            {
+              "date": "2026-03-29",
+              "track": "Düsseldorf",
+              "distance_m": 2100,
+              "place": 7,
+              "field_size": 12,
+              "odds": 6.7
+            },
+            {
+              "date": "2025-10-05",
+              "track": "Hannover",
+              "distance_m": 2400,
+              "place": 5,
+              "field_size": 12,
+              "odds": 6.2
+            },
+            {
+              "date": "2025-09-14",
+              "track": "Düsseldorf",
+              "distance_m": 2200,
+              "place": 4,
+              "field_size": 8,
+              "odds": 6.8
+            },
+            {
+              "date": "2025-08-24",
+              "track": "Hannover",
+              "distance_m": 2400,
+              "place": 6,
+              "field_size": 14,
+              "odds": 24.5
+            },
+            {
+              "date": "2025-07-20",
+              "track": "Hoppegarten",
+              "distance_m": 2200,
+              "place": 6,
+              "field_size": 8,
+              "odds": 8.8
+            }
+          ],
+          "form_trend": "stable",
+          "days_since_last_race": 27,
+          "consecutive_top3_count": 0
+        },
+        "specialist": {
+          "this_track_starts": 7,
+          "this_track_top3": 5,
+          "this_track_wins": 2,
+          "this_distance_starts": 14,
+          "this_distance_top3": 8,
+          "is_track_specialist": true,
+          "is_distance_specialist": true
+        },
+        "head_to_head": [
+          {
+            "opponent_name": "Theo",
+            "opponent_horse_id": 2938058,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Malleo",
+            "opponent_horse_id": 3712335,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Sugar Baby",
+            "opponent_horse_id": 3720680,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Abba's Anton",
+            "opponent_horse_id": 3593150,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          }
+        ],
+        "narrative_tags": [
+          "co_favorite",
+          "comeback_long_drought",
+          "track_specialist",
+          "distance_specialist"
+        ]
+      },
+      {
+        "horse_id": 2938058,
+        "identity": {
+          "name": "Theo",
+          "age": 11,
+          "gender": "Hengst",
+          "sire": "Manduro",
+          "dam": "Tickle Me Pink",
+          "trainer": "Adel Massaad",
+          "owner": "ADELRESORT",
+          "birth_country": "GER"
+        },
+        "entry": {
+          "starting_box": 2,
+          "starting_number": 4,
+          "win_odds": 47.5,
+          "weight_kg": 57.0,
+          "rider_name": "Marissa Potters"
+        },
+        "finish_position": 2,
+        "role": "podium",
+        "career": {
+          "total_starts": 38,
+          "wins": 4,
+          "places_top3": 13,
+          "win_rate_pct": 10.5,
+          "place_rate_pct": 34.2,
+          "career_prize_money_eur": 737250.0,
+          "first_career_start": "2017-07-08",
+          "last_win_date": "2024-05-05",
+          "days_since_last_win": 720
+        },
+        "form": {
+          "last_5_results": [
+            {
+              "date": "2026-04-06",
+              "track": "Köln",
+              "distance_m": 1850,
+              "place": 9,
+              "field_size": 9,
+              "odds": 32.2
+            },
+            {
+              "date": "2024-10-05",
+              "track": "Dortmund",
+              "distance_m": 1800,
+              "place": 6,
+              "field_size": 6,
+              "odds": 6.5
+            },
+            {
+              "date": "2024-09-22",
+              "track": "Köln",
+              "distance_m": 2200,
+              "place": 4,
+              "field_size": 6,
+              "odds": 18.2
+            },
+            {
+              "date": "2024-09-01",
+              "track": "Baden-Baden",
+              "distance_m": 2400,
+              "place": 8,
+              "field_size": 10,
+              "odds": 9.4
+            },
+            {
+              "date": "2024-08-18",
+              "track": "Düsseldorf",
+              "distance_m": 2200,
+              "place": 2,
+              "field_size": 7,
+              "odds": 4.09
+            }
+          ],
+          "form_trend": "declining",
+          "days_since_last_race": 19,
+          "consecutive_top3_count": 0
+        },
+        "specialist": {
+          "this_track_starts": 5,
+          "this_track_top3": 2,
+          "this_track_wins": 1,
+          "this_distance_starts": 15,
+          "this_distance_top3": 7,
+          "is_track_specialist": true,
+          "is_distance_specialist": true
+        },
+        "head_to_head": [
+          {
+            "opponent_name": "North Fire",
+            "opponent_horse_id": 3486086,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Malleo",
+            "opponent_horse_id": 3712335,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Sugar Baby",
+            "opponent_horse_id": 3720680,
+            "previous_meetings": 1,
+            "wins_against": 0,
+            "losses_against": 1
+          },
+          {
+            "opponent_name": "Abba's Anton",
+            "opponent_horse_id": 3593150,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          }
+        ],
+        "narrative_tags": [
+          "extreme_outsider",
+          "declining_form",
+          "comeback_long_drought",
+          "track_specialist",
+          "distance_specialist",
+          "veteran"
+        ]
+      },
+      {
+        "horse_id": 3712335,
+        "identity": {
+          "name": "Malleo",
+          "age": 5,
+          "gender": "Wallach",
+          "sire": "Cracksman",
+          "dam": "Melodies",
+          "trainer": "Pavel Bradik",
+          "owner": "Stall Randi",
+          "birth_country": "FR"
+        },
+        "entry": {
+          "starting_box": 10,
+          "starting_number": 10,
+          "win_odds": 34.2,
+          "weight_kg": 54.5,
+          "rider_name": "Patricia Tepper"
+        },
+        "finish_position": 3,
+        "role": "podium",
+        "career": {
+          "total_starts": 4,
+          "wins": 0,
+          "places_top3": 0,
+          "win_rate_pct": 0.0,
+          "place_rate_pct": 0.0,
+          "career_prize_money_eur": 21000.0,
+          "first_career_start": "2025-10-02",
+          "last_win_date": null,
+          "days_since_last_win": null
+        },
+        "form": {
+          "last_5_results": [
+            {
+              "date": "2026-01-04",
+              "track": "Dortmund",
+              "distance_m": 1950,
+              "place": 4,
+              "field_size": 9,
+              "odds": 17.2
+            },
+            {
+              "date": "2025-12-07",
+              "track": "Dresden",
+              "distance_m": 2000,
+              "place": 8,
+              "field_size": 10,
+              "odds": 13.8
+            },
+            {
+              "date": "2025-10-18",
+              "track": "Dresden",
+              "distance_m": 2000,
+              "place": 4,
+              "field_size": 8,
+              "odds": 25.5
+            },
+            {
+              "date": "2025-10-02",
+              "track": "Honzrath",
+              "distance_m": 1950,
+              "place": 4,
+              "field_size": 6,
+              "odds": 10.7
+            }
+          ],
+          "form_trend": "declining",
+          "days_since_last_race": 111,
+          "consecutive_top3_count": 0
+        },
+        "specialist": {
+          "this_track_starts": 0,
+          "this_track_top3": 0,
+          "this_track_wins": 0,
+          "this_distance_starts": 2,
+          "this_distance_top3": 0,
+          "is_track_specialist": false,
+          "is_distance_specialist": false
+        },
+        "head_to_head": [
+          {
+            "opponent_name": "North Fire",
+            "opponent_horse_id": 3486086,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Theo",
+            "opponent_horse_id": 2938058,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Sugar Baby",
+            "opponent_horse_id": 3720680,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Abba's Anton",
+            "opponent_horse_id": 3593150,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          }
+        ],
+        "narrative_tags": [
+          "extreme_outsider",
+          "declining_form"
+        ]
+      },
+      {
+        "horse_id": 3720680,
+        "identity": {
+          "name": "Sugar Baby",
+          "age": 4,
+          "gender": "Stute",
+          "sire": "Brametot",
+          "dam": "Scapina",
+          "trainer": "Marian Falk Weißmeier",
+          "owner": "April Joy Swann",
+          "birth_country": "GER"
+        },
+        "entry": {
+          "starting_box": 9,
+          "starting_number": 3,
+          "win_odds": 2.5,
+          "weight_kg": 58.0,
+          "rider_name": "Nina Baltromei"
+        },
+        "finish_position": 5,
+        "role": "favorite_failed",
+        "career": {
+          "total_starts": 4,
+          "wins": 1,
+          "places_top3": 2,
+          "win_rate_pct": 25.0,
+          "place_rate_pct": 50.0,
+          "career_prize_money_eur": 29000.0,
+          "first_career_start": "2025-11-02",
+          "last_win_date": "2026-04-06",
+          "days_since_last_win": 19
+        },
+        "form": {
+          "last_5_results": [
+            {
+              "date": "2026-04-06",
+              "track": "Köln",
+              "distance_m": 1850,
+              "place": 1,
+              "field_size": 9,
+              "odds": 16.8
+            },
+            {
+              "date": "2025-12-14",
+              "track": "Dortmund",
+              "distance_m": 1200,
+              "place": 10,
+              "field_size": 12,
+              "odds": 37.6
+            },
+            {
+              "date": "2025-11-15",
+              "track": "Krefeld",
+              "distance_m": 1700,
+              "place": 5,
+              "field_size": 9,
+              "odds": 10.1
+            },
+            {
+              "date": "2025-11-02",
+              "track": "Köln",
+              "distance_m": 1850,
+              "place": 3,
+              "field_size": 7,
+              "odds": 14.1
+            }
+          ],
+          "form_trend": "declining",
+          "days_since_last_race": 19,
+          "consecutive_top3_count": 1
+        },
+        "specialist": {
+          "this_track_starts": 0,
+          "this_track_top3": 0,
+          "this_track_wins": 0,
+          "this_distance_starts": 0,
+          "this_distance_top3": 0,
+          "is_track_specialist": false,
+          "is_distance_specialist": false
+        },
+        "head_to_head": [
+          {
+            "opponent_name": "North Fire",
+            "opponent_horse_id": 3486086,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Theo",
+            "opponent_horse_id": 2938058,
+            "previous_meetings": 1,
+            "wins_against": 1,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Malleo",
+            "opponent_horse_id": 3712335,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Abba's Anton",
+            "opponent_horse_id": 3593150,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          }
+        ],
+        "narrative_tags": [
+          "favorite",
+          "declining_form",
+          "favorite_failed"
+        ]
+      },
+      {
+        "horse_id": 3593150,
+        "identity": {
+          "name": "Abba's Anton",
+          "age": 4,
+          "gender": "Wallach",
+          "sire": "Brametot",
+          "dam": "Abba Forever",
+          "trainer": "Armin Weidler",
+          "owner": "Cornelia Weidler",
+          "birth_country": "FR"
+        },
+        "entry": {
+          "starting_box": 4,
+          "starting_number": 5,
+          "win_odds": 26.3,
+          "weight_kg": 55.0,
+          "rider_name": "Anna-Lena Weidler"
+        },
+        "finish_position": 10,
+        "role": "notable_comeback",
+        "career": {
+          "total_starts": 14,
+          "wins": 1,
+          "places_top3": 1,
+          "win_rate_pct": 7.1,
+          "place_rate_pct": 7.1,
+          "career_prize_money_eur": 195250.0,
+          "first_career_start": "2024-07-14",
+          "last_win_date": "2024-11-26",
+          "days_since_last_win": 515
+        },
+        "form": {
+          "last_5_results": [
+            {
+              "date": "2026-04-12",
+              "track": "Düsseldorf",
+              "distance_m": 1700,
+              "place": 4,
+              "field_size": 9,
+              "odds": 68.2
+            },
+            {
+              "date": "2026-03-29",
+              "track": "Düsseldorf",
+              "distance_m": 1400,
+              "place": 9,
+              "field_size": 11,
+              "odds": 41.3
+            },
+            {
+              "date": "2025-11-15",
+              "track": "Krefeld",
+              "distance_m": 1700,
+              "place": 6,
+              "field_size": 9,
+              "odds": 40.4
+            },
+            {
+              "date": "2025-09-12",
+              "track": "Köln",
+              "distance_m": 1600,
+              "place": 5,
+              "field_size": 9,
+              "odds": 12.4
+            },
+            {
+              "date": "2025-07-26",
+              "track": "Bad Harzburg",
+              "distance_m": 1850,
+              "place": 10,
+              "field_size": 15,
+              "odds": 84.1
+            }
+          ],
+          "form_trend": "stable",
+          "days_since_last_race": 13,
+          "consecutive_top3_count": 0
+        },
+        "specialist": {
+          "this_track_starts": 2,
+          "this_track_top3": 0,
+          "this_track_wins": 0,
+          "this_distance_starts": 1,
+          "this_distance_top3": 0,
+          "is_track_specialist": false,
+          "is_distance_specialist": false
+        },
+        "head_to_head": [
+          {
+            "opponent_name": "North Fire",
+            "opponent_horse_id": 3486086,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Theo",
+            "opponent_horse_id": 2938058,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Malleo",
+            "opponent_horse_id": 3712335,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          },
+          {
+            "opponent_name": "Sugar Baby",
+            "opponent_horse_id": 3720680,
+            "previous_meetings": 0,
+            "wins_against": 0,
+            "losses_against": 0
+          }
+        ],
+        "narrative_tags": [
+          "outsider",
+          "comeback_long_drought"
+        ]
+      }
+    ],
+    "race_storylines": [
+      "favorite_disappointed",
+      "home_track_dominance"
+    ],
+    "suggested_narratives": [
+      {
+        "angle": "track_dominance",
+        "headline": "North Fire kennt diesen Kurs auswendig",
+        "supporting_data": [
+          "this_track_starts: 7",
+          "this_track_top3: 5",
+          "this_track_wins: 2"
+        ]
+      },
+      {
+        "angle": "comeback",
+        "headline": "Nach langer Durststrecke: North Fire ist zurück",
+        "supporting_data": [
+          "days_since_last_win: 377",
+          "last_win_date: 2025-04-13"
+        ]
+      },
+      {
+        "angle": "outsider_almost_did_it",
+        "headline": "Theo verpasst die Sensation um Haaresbreite",
+        "supporting_data": [
+          "win_odds: 47.5",
+          "finish_position: 2"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "t_rel_s": 11.0,
+      "t_iso": "2026-04-25T14:00:41.0Z",
+      "event_type": "start_explosion",
+      "intensity": 0.78,
+      "horses": [
+        {
+          "horse_id": 3486086,
+          "name": "North Fire",
+          "finish_position": 1,
+          "win_odds": 4.7,
+          "rider_name": "Sibylle Vogt",
+          "in_backstory": true
+        },
+        {
+          "horse_id": 2938058,
+          "name": "Theo",
+          "finish_position": 2,
+          "win_odds": 47.5,
+          "rider_name": "Marissa Potters",
+          "in_backstory": true
+        },
+        {
+          "horse_id": 3712335,
+          "name": "Malleo",
+          "finish_position": 3,
+          "win_odds": 34.2,
+          "rider_name": "Patricia Tepper",
+          "in_backstory": true
+        },
+        {
+          "horse_id": 3720680,
+          "name": "Sugar Baby",
+          "finish_position": 5,
+          "win_odds": 2.5,
+          "rider_name": "Nina Baltromei",
+          "in_backstory": true
+        }
+      ],
+      "clip_window_s": [
+        -2.0,
+        4.0
+      ],
+      "details": {
+        "avg_dv_ms": 4.3
+      }
+    },
+    {
+      "t_rel_s": 38.0,
+      "t_iso": null,
+      "event_type": "lead_change",
+      "intensity": 0.55,
+      "horses": [
+        {
+          "horse_id": 3756324,
+          "name": "Honour Whim",
+          "finish_position": 8,
+          "win_odds": 11.6,
+          "rider_name": "Lilli-Marie Engels",
+          "in_backstory": false
+        },
+        {
+          "horse_id": 3486086,
+          "name": "North Fire",
+          "finish_position": 1,
+          "win_odds": 4.7,
+          "rider_name": "Sibylle Vogt",
+          "in_backstory": true
+        }
+      ],
+      "clip_window_s": [
+        -3.0,
+        2.0
+      ],
+      "details": {
+        "new_leader_id": 3756324,
+        "prev_leader_id": 3486086
+      }
+    },
+    {
+      "t_rel_s": 124.0,
+      "t_iso": null,
+      "event_type": "accel_spike",
+      "intensity": 0.82,
+      "horses": [
+        {
+          "horse_id": 2938058,
+          "name": "Theo",
+          "finish_position": 2,
+          "win_odds": 47.5,
+          "rider_name": "Marissa Potters",
+          "in_backstory": true
+        }
+      ],
+      "clip_window_s": [
+        -3.0,
+        2.0
+      ],
+      "details": {
+        "dv_ms": 3.6
+      }
+    },
+    {
+      "t_rel_s": 138.0,
+      "t_iso": null,
+      "event_type": "final_chase",
+      "intensity": 0.91,
+      "horses": [
+        {
+          "horse_id": 3486086,
+          "name": "North Fire",
+          "finish_position": 1,
+          "win_odds": 4.7,
+          "rider_name": "Sibylle Vogt",
+          "in_backstory": true
+        },
+        {
+          "horse_id": 3756324,
+          "name": "Honour Whim",
+          "finish_position": 8,
+          "win_odds": 11.6,
+          "rider_name": "Lilli-Marie Engels",
+          "in_backstory": false
+        }
+      ],
+      "clip_window_s": [
+        -5.0,
+        3.0
+      ],
+      "details": {
+        "closed_m": 5.4,
+        "remaining_m": 180
+      }
+    },
+    {
+      "t_rel_s": 156.0,
+      "t_iso": "2026-04-25T14:03:06.0Z",
+      "event_type": "photo_finish",
+      "intensity": 0.95,
+      "horses": [
+        {
+          "horse_id": 3486086,
+          "name": "North Fire",
+          "finish_position": 1,
+          "win_odds": 4.7,
+          "rider_name": "Sibylle Vogt",
+          "in_backstory": true
+        },
+        {
+          "horse_id": 2938058,
+          "name": "Theo",
+          "finish_position": 2,
+          "win_odds": 47.5,
+          "rider_name": "Marissa Potters",
+          "in_backstory": true
+        },
+        {
+          "horse_id": 3712335,
+          "name": "Malleo",
+          "finish_position": 3,
+          "win_odds": 34.2,
+          "rider_name": "Patricia Tepper",
+          "in_backstory": true
+        }
+      ],
+      "clip_window_s": [
+        -6.0,
+        2.0
+      ],
+      "details": {
+        "min_gap_m": 0.4,
+        "leaders": [
+          3486086,
+          2938058
+        ]
+      }
+    }
+  ],
+  "warnings": []
+}

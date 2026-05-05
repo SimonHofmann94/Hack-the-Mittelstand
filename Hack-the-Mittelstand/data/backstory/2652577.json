@@ -1,0 +1,404 @@
+{
+  "race_meta": {
+    "race_id": 2652577,
+    "title": "Start zur V4-Wette mit 10.000 EUR Garantie-Rennen - V4-Wette mit 10.000 € Garantieauszahlung - V4/1",
+    "date": "2026-04-19 11:46:00.000",
+    "track": "Munchen-Riem",
+    "distance_m": 2000,
+    "surface": "Grasbahn",
+    "track_condition": "gut, stellenweise gut bis weich",
+    "race_class": "4+sl",
+    "prize_money_eur": 6000.0,
+    "runner_count": 10,
+    "official_finish_time": "2:14,43"
+  },
+  "horses": [
+    {
+      "horse_id": 3660564,
+      "identity": {
+        "name": "Coletta",
+        "age": 4,
+        "gender": "Stute",
+        "sire": "Amaron",
+        "dam": "Candy Crush",
+        "trainer": "Gerald Geisler",
+        "owner": "Axel Meier",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 5,
+        "starting_number": 4,
+        "win_odds": 6.3,
+        "weight_kg": 56.0,
+        "rider_name": "Bertrand Flandrin"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 7,
+        "wins": 0,
+        "places_top3": 3,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 42.9,
+        "career_prize_money_eur": 116000.0,
+        "first_career_start": "2025-05-01",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-11-08",
+            "track": "München",
+            "distance_m": 2000,
+            "place": 5,
+            "field_size": 9,
+            "odds": 13.0
+          },
+          {
+            "date": "2025-08-24",
+            "track": "Hannover",
+            "distance_m": 2000,
+            "place": 11,
+            "field_size": 13,
+            "odds": 53.9
+          },
+          {
+            "date": "2025-08-09",
+            "track": "München",
+            "distance_m": 2200,
+            "place": 3,
+            "field_size": 8,
+            "odds": 5.09
+          },
+          {
+            "date": "2025-07-27",
+            "track": "München",
+            "distance_m": 2000,
+            "place": 5,
+            "field_size": 8,
+            "odds": 6.5
+          },
+          {
+            "date": "2025-06-23",
+            "track": "München",
+            "distance_m": 2000,
+            "place": 2,
+            "field_size": 10,
+            "odds": 4.09
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 162,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 6,
+        "this_distance_top3": 2,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Sullyvan",
+          "opponent_horse_id": 3668404,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Minuty",
+          "opponent_horse_id": 3712622,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Pepperfly",
+          "opponent_horse_id": 3758395,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "declining_form",
+        "maiden_seeking_first_win"
+      ]
+    },
+    {
+      "horse_id": 3668404,
+      "identity": {
+        "name": "Sullyvan",
+        "age": 4,
+        "gender": "Wallach",
+        "sire": "Adlerflug",
+        "dam": "Sunny Belle",
+        "trainer": "Marcel Weiß",
+        "owner": "Gestüt Ittlingen",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 4,
+        "starting_number": 3,
+        "win_odds": 3.4,
+        "weight_kg": 57.0,
+        "rider_name": "Sibylle Vogt"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 8,
+        "wins": 1,
+        "places_top3": 2,
+        "win_rate_pct": 12.5,
+        "place_rate_pct": 25.0,
+        "career_prize_money_eur": 77650.0,
+        "first_career_start": "2025-06-01",
+        "last_win_date": "2025-12-14",
+        "days_since_last_win": 126
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-04-06",
+            "track": "Köln",
+            "distance_m": 1850,
+            "place": 7,
+            "field_size": 9,
+            "odds": 3.7
+          },
+          {
+            "date": "2026-01-18",
+            "track": "Dortmund",
+            "distance_m": 1950,
+            "place": 3,
+            "field_size": 10,
+            "odds": 3.9
+          },
+          {
+            "date": "2025-12-14",
+            "track": "Dortmund",
+            "distance_m": 1950,
+            "place": 1,
+            "field_size": 10,
+            "odds": 5.2
+          },
+          {
+            "date": "2025-11-02",
+            "track": "Köln",
+            "distance_m": 1600,
+            "place": 4,
+            "field_size": 10,
+            "odds": 7.8
+          },
+          {
+            "date": "2025-10-05",
+            "track": "Düsseldorf",
+            "distance_m": 1700,
+            "place": 7,
+            "field_size": 8,
+            "odds": 9.0
+          }
+        ],
+        "form_trend": "stable",
+        "days_since_last_race": 13,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 2,
+        "this_distance_top3": 2,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Coletta",
+          "opponent_horse_id": 3660564,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Minuty",
+          "opponent_horse_id": 3712622,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Pepperfly",
+          "opponent_horse_id": 3758395,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "co_favorite"
+      ]
+    },
+    {
+      "horse_id": 3712622,
+      "identity": {
+        "name": "Minuty",
+        "age": 4,
+        "gender": "Stute",
+        "sire": "Australia",
+        "dam": "Mythica",
+        "trainer": "Gerald Geisler",
+        "owner": "Stall Baden Royale",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 1,
+        "starting_number": 5,
+        "win_odds": 7.4,
+        "weight_kg": 56.0,
+        "rider_name": "Rene Piechulek"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 3,
+        "wins": 0,
+        "places_top3": 2,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 66.7,
+        "career_prize_money_eur": 45000.0,
+        "first_career_start": "2025-06-14",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-10-17",
+            "track": "Baden-Baden",
+            "distance_m": 2400,
+            "place": 3,
+            "field_size": 8,
+            "odds": 5.8
+          },
+          {
+            "date": "2025-10-05",
+            "track": "Hannover",
+            "distance_m": 2400,
+            "place": 3,
+            "field_size": 5,
+            "odds": 6.9
+          },
+          {
+            "date": "2025-06-14",
+            "track": "Dieppe",
+            "distance_m": 2400,
+            "place": 7,
+            "field_size": 9,
+            "odds": 11.0
+          }
+        ],
+        "form_trend": "improving",
+        "days_since_last_race": 184,
+        "consecutive_top3_count": 2
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Coletta",
+          "opponent_horse_id": 3660564,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Sullyvan",
+          "opponent_horse_id": 3668404,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Pepperfly",
+          "opponent_horse_id": 3758395,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "improving_form"
+      ]
+    },
+    {
+      "horse_id": 3758395,
+      "identity": {
+        "name": "Pepperfly",
+        "age": 4,
+        "gender": "Stute",
+        "sire": "Adlerflug",
+        "dam": "Palace Girl",
+        "trainer": "Werner Glanz",
+        "owner": "Stall Challenger",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 3,
+        "starting_number": 9,
+        "win_odds": 9.1,
+        "weight_kg": 55.5,
+        "rider_name": "Thore Hammer-Hansen"
+      },
+      "finish_position": 9,
+      "role": "notable_debut",
+      "career": {
+        "total_starts": 0,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 0.0,
+        "first_career_start": null,
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [],
+        "form_trend": "unknown",
+        "days_since_last_race": null,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [],
+      "narrative_tags": [
+        "mid_field",
+        "debut"
+      ]
+    }
+  ],
+  "race_storylines": [],
+  "suggested_narratives": []
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+clips.db
+output/*.mp4
+output/*.log
+output/frames/
+cache/
+.DS_Store
+assets/fonts/*.ttf
+assets/fonts/*.otf

@@ -1,0 +1,313 @@
+{
+  "race_meta": {
+    "race_id": 2652576,
+    "title": "Riemer Saisoneröffnung - Preis des Gestüts Erftmühle",
+    "date": "2026-04-19 11:00:00.000",
+    "track": "Munchen-Riem",
+    "distance_m": 2200,
+    "surface": "Grasbahn",
+    "track_condition": "gut, stellenweise gut bis weich",
+    "race_class": "Kategorie D",
+    "prize_money_eur": 10000.0,
+    "runner_count": 9,
+    "official_finish_time": "2:25,12"
+  },
+  "horses": [
+    {
+      "horse_id": 3717205,
+      "identity": {
+        "name": "Dastan",
+        "age": 3,
+        "gender": "Hengst",
+        "sire": "Reliable Man",
+        "dam": "Diajaka",
+        "trainer": "Bohumil Nedorostek",
+        "owner": "Darius Racing",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 6,
+        "starting_number": 2,
+        "win_odds": 10.1,
+        "weight_kg": 57.5,
+        "rider_name": "Thore Hammer-Hansen"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 2,
+        "wins": 0,
+        "places_top3": 1,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 50.0,
+        "career_prize_money_eur": 96900.0,
+        "first_career_start": "2025-10-19",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-11-02",
+            "track": "Rom",
+            "distance_m": 1800,
+            "place": 8,
+            "field_size": 9,
+            "odds": 4.4
+          },
+          {
+            "date": "2025-10-19",
+            "track": "Baden-Baden",
+            "distance_m": 1800,
+            "place": 3,
+            "field_size": 9,
+            "odds": 13.5
+          }
+        ],
+        "form_trend": "unknown",
+        "days_since_last_race": 168,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Four Seasons",
+          "opponent_horse_id": 12740,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Varley",
+          "opponent_horse_id": 3686490,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Westminster Sky",
+          "opponent_horse_id": 3730021,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "young_talent"
+      ]
+    },
+    {
+      "horse_id": 12740,
+      "identity": {
+        "name": "Four Seasons",
+        "age": 3,
+        "gender": "Hengst",
+        "sire": "Japan",
+        "dam": "For Pleasure",
+        "trainer": "Peter Schiergen",
+        "owner": "Stall Hanse",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 1,
+        "starting_number": 5,
+        "win_odds": 2.7,
+        "weight_kg": 57.0,
+        "rider_name": "Bauyrzhan Murzabayev"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 0,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 0.0,
+        "first_career_start": null,
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [],
+        "form_trend": "unknown",
+        "days_since_last_race": null,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [],
+      "narrative_tags": [
+        "favorite",
+        "debut",
+        "young_talent"
+      ]
+    },
+    {
+      "horse_id": 3686490,
+      "identity": {
+        "name": "Varley",
+        "age": 3,
+        "gender": "Hengst",
+        "sire": "Japan",
+        "dam": "Vialina",
+        "trainer": "Maxim Pecheur",
+        "owner": "HJ Racing Team",
+        "birth_country": "FR"
+      },
+      "entry": {
+        "starting_box": 4,
+        "starting_number": 3,
+        "win_odds": 5.2,
+        "weight_kg": 57.5,
+        "rider_name": "Enzo Crublet"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 2,
+        "wins": 0,
+        "places_top3": 1,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 50.0,
+        "career_prize_money_eur": 20000.0,
+        "first_career_start": "2025-07-13",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-22",
+            "track": "Mülheim",
+            "distance_m": 2100,
+            "place": 3,
+            "field_size": 5,
+            "odds": 7.5
+          },
+          {
+            "date": "2025-07-13",
+            "track": "Mülheim",
+            "distance_m": 1300,
+            "place": 4,
+            "field_size": 6,
+            "odds": 4.59
+          }
+        ],
+        "form_trend": "unknown",
+        "days_since_last_race": 28,
+        "consecutive_top3_count": 1
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 1,
+        "this_distance_top3": 1,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Dastan",
+          "opponent_horse_id": 3717205,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Four Seasons",
+          "opponent_horse_id": 12740,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Westminster Sky",
+          "opponent_horse_id": 3730021,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "young_talent"
+      ]
+    },
+    {
+      "horse_id": 3730021,
+      "identity": {
+        "name": "Westminster Sky",
+        "age": 3,
+        "gender": "Hengst",
+        "sire": "Golden Horn",
+        "dam": "Ta Ammol",
+        "trainer": "Andreas Wöhler",
+        "owner": "Westminster Stud GmbH",
+        "birth_country": "GB"
+      },
+      "entry": {
+        "starting_box": 7,
+        "starting_number": 8,
+        "win_odds": 18.2,
+        "weight_kg": 57.0,
+        "rider_name": "David Liska"
+      },
+      "finish_position": null,
+      "role": "notable_debut",
+      "career": {
+        "total_starts": 0,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 0.0,
+        "first_career_start": null,
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [],
+        "form_trend": "unknown",
+        "days_since_last_race": null,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [],
+      "narrative_tags": [
+        "outsider",
+        "debut",
+        "young_talent"
+      ]
+    }
+  ],
+  "race_storylines": [
+    "young_winner"
+  ],
+  "suggested_narratives": []
+}

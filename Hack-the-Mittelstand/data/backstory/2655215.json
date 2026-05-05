@@ -1,0 +1,384 @@
+{
+  "race_meta": {
+    "race_id": 2655215,
+    "title": "Persil-Rennen",
+    "date": "2026-04-25 13:30:00.000",
+    "track": "Düsseldorf",
+    "distance_m": 2100,
+    "surface": "Grasbahn",
+    "track_condition": "gut bis weich",
+    "race_class": "Kategorie D",
+    "prize_money_eur": 8000.0,
+    "runner_count": 10,
+    "official_finish_time": "2:13,57"
+  },
+  "horses": [
+    {
+      "horse_id": 3759977,
+      "identity": {
+        "name": "Well Al",
+        "age": 3,
+        "gender": "Hengst",
+        "sire": "Alson",
+        "dam": "Well Timed",
+        "trainer": "Peter Schiergen",
+        "owner": "Gestüt Schlenderhan",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 9,
+        "starting_number": 8,
+        "win_odds": 6.2,
+        "weight_kg": 58.0,
+        "rider_name": "Bauyrzhan Murzabayev"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 0,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 0.0,
+        "first_career_start": null,
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [],
+        "form_trend": "unknown",
+        "days_since_last_race": null,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [],
+      "narrative_tags": [
+        "mid_field",
+        "debut",
+        "young_talent"
+      ]
+    },
+    {
+      "horse_id": 3710463,
+      "identity": {
+        "name": "Horwart",
+        "age": 3,
+        "gender": "Hengst",
+        "sire": "Ito",
+        "dam": "Halima",
+        "trainer": "Yasmin Almenräder",
+        "owner": "Superman Stable",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 8,
+        "starting_number": 2,
+        "win_odds": 21.4,
+        "weight_kg": 58.0,
+        "rider_name": "Sean Byrne"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 2,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 25000.0,
+        "first_career_start": "2025-09-28",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-11-02",
+            "track": "Köln",
+            "distance_m": 1850,
+            "place": 6,
+            "field_size": 9,
+            "odds": 14.8
+          },
+          {
+            "date": "2025-09-28",
+            "track": "Köln",
+            "distance_m": 1600,
+            "place": 6,
+            "field_size": 8,
+            "odds": 12.4
+          }
+        ],
+        "form_trend": "unknown",
+        "days_since_last_race": 174,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Well Al",
+          "opponent_horse_id": 3759977,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Ovambo's Legacy",
+          "opponent_horse_id": 3759975,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Kanzler",
+          "opponent_horse_id": 3707022,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Alsterjung",
+          "opponent_horse_id": 3729978,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "outsider",
+        "young_talent"
+      ]
+    },
+    {
+      "horse_id": 3759975,
+      "identity": {
+        "name": "Ovambo's Legacy",
+        "age": 3,
+        "gender": "Hengst",
+        "sire": "Guiliani",
+        "dam": "Ovambo Lady",
+        "trainer": "Dr. Andreas Bolte",
+        "owner": "Dr. Andreas Bolte u.Florian A.Leimbach",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 6,
+        "starting_number": 6,
+        "win_odds": 39.9,
+        "weight_kg": 58.0,
+        "rider_name": "Rene Piechulek"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 0,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 0.0,
+        "first_career_start": null,
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [],
+        "form_trend": "unknown",
+        "days_since_last_race": null,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [],
+      "narrative_tags": [
+        "extreme_outsider",
+        "debut",
+        "young_talent"
+      ]
+    },
+    {
+      "horse_id": 3707022,
+      "identity": {
+        "name": "Kanzler",
+        "age": 3,
+        "gender": "Hengst",
+        "sire": "Zarak",
+        "dam": "Kasalla",
+        "trainer": "Maxim Pecheur",
+        "owner": "Gestüt Röttgen",
+        "birth_country": "IRE"
+      },
+      "entry": {
+        "starting_box": 2,
+        "starting_number": 3,
+        "win_odds": 2.7,
+        "weight_kg": 58.0,
+        "rider_name": "Martin Seidl"
+      },
+      "finish_position": 9,
+      "role": "favorite_failed",
+      "career": {
+        "total_starts": 1,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 9000.0,
+        "first_career_start": "2025-09-18",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-09-18",
+            "track": "München",
+            "distance_m": 1600,
+            "place": 4,
+            "field_size": 7,
+            "odds": 3.9
+          }
+        ],
+        "form_trend": "unknown",
+        "days_since_last_race": 219,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Well Al",
+          "opponent_horse_id": 3759977,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Horwart",
+          "opponent_horse_id": 3710463,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Ovambo's Legacy",
+          "opponent_horse_id": 3759975,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Alsterjung",
+          "opponent_horse_id": 3729978,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "favorite",
+        "young_talent",
+        "favorite_failed"
+      ]
+    },
+    {
+      "horse_id": 3729978,
+      "identity": {
+        "name": "Alsterjung",
+        "age": 3,
+        "gender": "Hengst",
+        "sire": "Ito",
+        "dam": "Andrina",
+        "trainer": "Axel Kleinkorres",
+        "owner": "Mülheimer Turfsyndikat 5",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 7,
+        "starting_number": 1,
+        "win_odds": 10.9,
+        "weight_kg": 58.0,
+        "rider_name": "Enzo Crublet"
+      },
+      "finish_position": 8,
+      "role": "notable_debut",
+      "career": {
+        "total_starts": 0,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 0.0,
+        "first_career_start": null,
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [],
+        "form_trend": "unknown",
+        "days_since_last_race": null,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 0,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [],
+      "narrative_tags": [
+        "mid_field",
+        "debut",
+        "young_talent"
+      ]
+    }
+  ],
+  "race_storylines": [
+    "favorite_disappointed",
+    "young_winner"
+  ],
+  "suggested_narratives": [
+    {
+      "angle": "outsider_almost_did_it",
+      "headline": "Horwart verpasst die Sensation um Haaresbreite",
+      "supporting_data": [
+        "win_odds: 21.4",
+        "finish_position: 2"
+      ]
+    }
+  ]
+}

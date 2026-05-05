@@ -1,0 +1,29 @@
+{
+  "race_id": 2652576,
+  "race_start_iso": "2026-04-19T09:02:18+00:00",
+  "video_start_iso": null,
+  "events": [
+    {
+      "t_rel_s": 144.18,
+      "t_iso": "2026-04-19T09:04:42.179234+00:00",
+      "event_type": "photo_finish",
+      "intensity": 0.457,
+      "horses_involved": [
+        3717205,
+        12740,
+        3686490
+      ],
+      "details": {
+        "min_gap_s": 0.081,
+        "podium_gaps_s": {
+          "1_to_2": 0.081,
+          "2_to_3": 0.375
+        },
+        "leaders": [
+          3717205,
+          12740
+        ]
+      }
+    }
+  ]
+}

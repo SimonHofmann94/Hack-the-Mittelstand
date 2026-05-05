@@ -1,0 +1,324 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "primeicons/primeicons.css";
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-white font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-emerald-700 hover:bg-emerald-600 text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg;
+  }
+  .btn-gold {
+    @apply bg-gold-500 hover:bg-gold-400 text-gray-900 font-bold py-2 px-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg;
+  }
+  .btn-danger {
+    @apply bg-red-600 hover:bg-red-500 text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200;
+  }
+  .card-dark {
+    @apply bg-gray-900 border border-gray-800 rounded-xl shadow-lg;
+  }
+  .input-dark {
+    @apply bg-gray-800 border border-gray-700 text-white rounded-lg px-4 py-2 focus:ring-2 focus:ring-emerald-500 focus:border-transparent outline-none;
+  }
+
+  .horse-race-banner {
+    background: linear-gradient(180deg, #064e3b 0%, #065f46 40%, #047857 100%);
+    height: 64px;
+    overflow: hidden;
+    position: relative;
+    border-bottom: 3px solid #f59e0b55;
+    border-top: 2px solid #10b98133;
+  }
+
+  .horse-race-banner .ground-line {
+    position: absolute;
+    bottom: 14px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent 0%, #f59e0b22 20%, #f59e0b44 50%, #f59e0b22 80%, transparent 100%);
+  }
+
+  .horse-race-banner .dirt {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 12px;
+    background: linear-gradient(180deg, #0a3d2e 0%, #064e3b 100%);
+    border-top: 1px solid #f59e0b22;
+  }
+
+  .horse {
+    position: absolute;
+    top: 4px;
+    left: -120px;
+  }
+
+  .horse-body-group {
+    position: relative;
+    width: 44px;
+    height: 32px;
+    animation: body-bob 0.3s ease-in-out infinite;
+    transform: scale(0.55);
+    transform-origin: center center;
+  }
+
+  .horse-torso {
+    position: absolute;
+    top: 16px;
+    left: 12px;
+    width: 42px;
+    height: 20px;
+    background: #ffffff;
+    border-radius: 40% 50% 40% 30%;
+    box-shadow: 0 0 8px rgba(255,255,255,0.15);
+  }
+
+  .horse-chest {
+    position: absolute;
+    top: 18px;
+    left: 46px;
+    width: 12px;
+    height: 18px;
+    background: #ffffff;
+    border-radius: 50% 60% 40% 30%;
+    transform: rotate(-5deg);
+  }
+
+  .horse-neck {
+    position: absolute;
+    top: 2px;
+    left: 50px;
+    width: 11px;
+    height: 24px;
+    background: #ffffff;
+    border-radius: 35% 55% 0 0;
+    transform: rotate(-12deg);
+    transform-origin: bottom center;
+    animation: neck-bob 0.3s ease-in-out infinite;
+  }
+
+  .horse-head {
+    position: absolute;
+    top: -2px;
+    left: 54px;
+    width: 20px;
+    height: 11px;
+    background: #ffffff;
+    border-radius: 0 55% 45% 25%;
+    transform: rotate(8deg);
+    transform-origin: bottom left;
+    animation: head-nod 0.3s ease-in-out infinite;
+  }
+
+  .horse-head::after {
+    content: '';
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    width: 3px;
+    height: 3px;
+    background: #064e3b;
+    border-radius: 50%;
+  }
+
+  .horse-head::before {
+    content: '';
+    position: absolute;
+    top: 7px;
+    right: -1px;
+    width: 5px;
+    height: 3px;
+    background: #ffffff;
+    border-radius: 0 50% 50% 0;
+    border-bottom: 1px solid #064e3b;
+  }
+
+  .horse-ear {
+    position: absolute;
+    top: -4px;
+    left: 57px;
+    width: 5px;
+    height: 7px;
+    background: #ffffff;
+    border-radius: 50% 50% 0 0;
+    transform: rotate(-8deg);
+    animation: ear-twitch 2s ease-in-out infinite;
+  }
+
+  .horse-mane {
+    position: absolute;
+    top: 0;
+    left: 50px;
+    width: 3px;
+    height: 20px;
+    background: #e2e8f0;
+    border-radius: 2px;
+    transform-origin: top center;
+    animation: mane-flow 0.25s ease-in-out infinite alternate;
+  }
+
+  .horse-tail {
+    position: absolute;
+    top: 14px;
+    left: 4px;
+    width: 4px;
+    height: 20px;
+    background: linear-gradient(180deg, #ffffff, #e2e8f0);
+    border-radius: 2px;
+    transform-origin: top center;
+    animation: tail-flow 0.5s ease-in-out infinite alternate;
+  }
+
+  .horse-tail::after {
+    display: none;
+  }
+
+  .horse-leg {
+    position: absolute;
+    width: 4px;
+    height: 16px;
+    background: #ffffff;
+    border-radius: 2px;
+    top: 34px;
+    transform-origin: top center;
+  }
+
+  .horse-leg .hoof {
+    position: absolute;
+    bottom: -2px;
+    left: -1px;
+    width: 6px;
+    height: 4px;
+    background: #cbd5e1;
+    border-radius: 0 0 3px 3px;
+  }
+
+  .horse-leg .knee {
+    position: absolute;
+    top: 8px;
+    left: -1px;
+    width: 6px;
+    height: 3px;
+    background: #f1f5f9;
+    border-radius: 2px;
+  }
+
+  .leg-fl { left: 18px; animation: gallop-fl 0.3s ease-in-out infinite; }
+  .leg-fr { left: 22px; animation: gallop-fr 0.3s ease-in-out infinite; }
+  .leg-bl { left: 38px; animation: gallop-bl 0.3s ease-in-out infinite; }
+  .leg-br { left: 42px; animation: gallop-br 0.3s ease-in-out infinite; }
+
+  .horse-1 { animation: sprint-1 28s linear infinite; }
+  .horse-2 { animation: sprint-2 28s linear infinite; }
+  .horse-3 { animation: sprint-3 28s linear infinite; }
+  .horse-4 { animation: sprint-4 28s linear infinite; }
+  .horse-5 { animation: sprint-5 28s linear infinite; }
+
+  @keyframes sprint-1 {
+    0%, 10% { left: -120px; opacity: 0; }
+    11% { opacity: 1; }
+    75% { left: calc(100% + 120px); opacity: 1; }
+    76%, 100% { left: calc(100% + 120px); opacity: 0; }
+  }
+
+  @keyframes sprint-2 {
+    0%, 30% { left: -120px; opacity: 0; }
+    31% { opacity: 1; }
+    95% { left: calc(100% + 120px); opacity: 1; }
+    96%, 100% { left: calc(100% + 120px); opacity: 0; }
+  }
+
+  @keyframes sprint-3 {
+    0%, 50% { left: -120px; opacity: 0; }
+    51% { opacity: 1; }
+    100% { left: calc(100% + 120px); opacity: 1; }
+  }
+
+  @keyframes sprint-4 {
+    0%, 70% { left: -120px; opacity: 0; }
+    71% { opacity: 1; }
+    100% { left: calc(100% + 120px); opacity: 1; }
+  }
+
+  @keyframes sprint-5 {
+    0%, 88% { left: -120px; opacity: 0; }
+    89% { opacity: 1; }
+    100% { left: calc(100% + 120px); opacity: 1; }
+  }
+
+  @keyframes body-bob {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    30% { transform: translateY(-3px) rotate(-1deg); }
+    60% { transform: translateY(-1px) rotate(1deg); }
+  }
+
+  @keyframes neck-bob {
+    0%, 100% { transform: rotate(-12deg); }
+    50% { transform: rotate(-8deg); }
+  }
+
+  @keyframes head-nod {
+    0%, 100% { transform: rotate(8deg) translateY(0); }
+    40% { transform: rotate(5deg) translateY(-2px); }
+    70% { transform: rotate(10deg) translateY(1px); }
+  }
+
+  @keyframes ear-twitch {
+    0%, 90%, 100% { transform: rotate(-8deg); }
+    95% { transform: rotate(-15deg); }
+  }
+
+  @keyframes mane-flow {
+    0% { transform: rotate(-5deg) scaleY(1); }
+    100% { transform: rotate(8deg) scaleY(1.1); }
+  }
+
+  @keyframes tail-flow {
+    0% { transform: rotate(-8deg); }
+    100% { transform: rotate(12deg) scaleY(1.05); }
+  }
+
+  @keyframes tail-flow-reverse {
+    0% { transform: rotate(-10deg); }
+    100% { transform: rotate(8deg); }
+  }
+
+  @keyframes gallop-fl {
+    0%   { transform: rotate(20deg); }
+    25%  { transform: rotate(-5deg) translateY(-4px); }
+    50%  { transform: rotate(-18deg); }
+    75%  { transform: rotate(2deg) translateY(-2px); }
+    100% { transform: rotate(20deg); }
+  }
+
+  @keyframes gallop-fr {
+    0%   { transform: rotate(-18deg); }
+    25%  { transform: rotate(2deg) translateY(-2px); }
+    50%  { transform: rotate(20deg); }
+    75%  { transform: rotate(-5deg) translateY(-4px); }
+    100% { transform: rotate(-18deg); }
+  }
+
+  @keyframes gallop-bl {
+    0%   { transform: rotate(-12deg); }
+    25%  { transform: rotate(15deg) translateY(-3px); }
+    50%  { transform: rotate(5deg); }
+    75%  { transform: rotate(-22deg); }
+    100% { transform: rotate(-12deg); }
+  }
+
+  @keyframes gallop-br {
+    0%   { transform: rotate(10deg); }
+    25%  { transform: rotate(-22deg); }
+    50%  { transform: rotate(-12deg); }
+    75%  { transform: rotate(15deg) translateY(-3px); }
+    100% { transform: rotate(10deg); }
+  }
+}

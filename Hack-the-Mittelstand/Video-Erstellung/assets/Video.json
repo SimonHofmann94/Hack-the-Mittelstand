@@ -1,0 +1,56 @@
+{
+  "race": "München-Riem Rennen 1",
+  "kontext": "Galopprennen — Dastan führt das Feld über weite Strecken an und gewinnt schließlich",
+  "scenario": "Dastan kontrolliert das Rennen von der Spitze aus gegen Four Seasons und Vali",
+  "clips": [
+    {
+      "file": "Clip1.mp4",
+      "kategorie": "zieleinlauf",
+      "timestamp": 0.0,
+      "text": "Dastan gewinnt vor Four Seasons und Vali",
+      "kontext": "Finale Entscheidung und Zieleinlauf"
+    },
+    {
+      "file": "Clip2.mp4",
+      "kategorie": "spannender_moment",
+      "timestamp": 0.0,
+      "text": "Dastan und Four Seasons im Kopf-an-Kopf-Duell",
+      "kontext": "Zweikampf in der entscheidenden Phase"
+    },
+    {
+      "file": "Clip3.mp4",
+      "kategorie": "renngeschehen",
+      "timestamp": 0.55,
+      "text": "Dastan führt bequem mit zwei Längen an der 1400m Marke",
+      "kontext": "Positionsbestimmung im Mittelteil des Rennens"
+    },
+    {
+      "file": "Clip4.mp4",
+      "kategorie": "angriffsphase",
+      "timestamp": 1.58,
+      "text": "Four Seasons ist der erste Angreifer auf den führenden Dastan",
+      "kontext": "Beginn der finalen Beschleunigung in der Zielgeraden"
+    },
+    {
+      "file": "Clip5.mp4",
+      "kategorie": "kurvenfahrt",
+      "timestamp": 0.34,
+      "text": "Das Feld im Riemer Bogen, Dastan gibt das Tempo vor",
+      "kontext": "Taktische Phase in der Kurve"
+    },
+    {
+      "file": "Clip6.mp4",
+      "kategorie": "formierung",
+      "timestamp": 0.12,
+      "text": "Das Feld formiert sich vor den Tribünen",
+      "kontext": "Erste Passage des Publikumsbereichs"
+    },
+    {
+      "file": "Clip7.mp4",
+      "kategorie": "start",
+      "timestamp": 0.0,
+      "text": "Start der Riemer Saison - Preis des Gestüts Erftmühle",
+      "kontext": "Die Pferde verlassen die Startboxen"
+    }
+  ]
+}

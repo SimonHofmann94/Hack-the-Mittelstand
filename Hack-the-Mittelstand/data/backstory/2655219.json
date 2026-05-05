@@ -1,0 +1,520 @@
+{
+  "race_meta": {
+    "race_id": 2655219,
+    "title": "Somat-Rennen - V4/2",
+    "date": "2026-04-25 15:50:00.000",
+    "track": "Düsseldorf",
+    "distance_m": 1600,
+    "surface": "Grasbahn",
+    "track_condition": "gut bis weich",
+    "race_class": "Ausgleich IV",
+    "prize_money_eur": 5000.0,
+    "runner_count": 11,
+    "official_finish_time": "1:38,53"
+  },
+  "horses": [
+    {
+      "horse_id": 3419047,
+      "identity": {
+        "name": "Charlie Brown",
+        "age": 8,
+        "gender": "Wallach",
+        "sire": "Jukebox Jury",
+        "dam": "Concorde",
+        "trainer": "Silke Brüggemann",
+        "owner": "Bernhard Brüggemann",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 7,
+        "starting_number": 10,
+        "win_odds": 23.2,
+        "weight_kg": 58.5,
+        "rider_name": "Silke Brüggemann"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 44,
+        "wins": 3,
+        "places_top3": 17,
+        "win_rate_pct": 6.8,
+        "place_rate_pct": 38.6,
+        "career_prize_money_eur": 344583.0,
+        "first_career_start": "2022-07-02",
+        "last_win_date": "2024-05-20",
+        "days_since_last_win": 705
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-04-12",
+            "track": "Düsseldorf",
+            "distance_m": 1700,
+            "place": 8,
+            "field_size": 9,
+            "odds": 14.2
+          },
+          {
+            "date": "2026-03-29",
+            "track": "Düsseldorf",
+            "distance_m": 1700,
+            "place": 10,
+            "field_size": 12,
+            "odds": 18.8
+          },
+          {
+            "date": "2025-11-02",
+            "track": "Köln",
+            "distance_m": 1600,
+            "place": 7,
+            "field_size": 11,
+            "odds": 4.09
+          },
+          {
+            "date": "2025-10-11",
+            "track": "Dortmund",
+            "distance_m": 2050,
+            "place": 4,
+            "field_size": 11,
+            "odds": 4.59
+          },
+          {
+            "date": "2025-09-21",
+            "track": "Dortmund",
+            "distance_m": 1800,
+            "place": 2,
+            "field_size": 6,
+            "odds": 9.3
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 13,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 5,
+        "this_track_top3": 2,
+        "this_track_wins": 1,
+        "this_distance_starts": 9,
+        "this_distance_top3": 3,
+        "is_track_specialist": true,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Eighth Army",
+          "opponent_horse_id": 3623156,
+          "previous_meetings": 1,
+          "wins_against": 0,
+          "losses_against": 1
+        },
+        {
+          "opponent_name": "Mabeaux",
+          "opponent_horse_id": 3660533,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Asaaleeb",
+          "opponent_horse_id": 3092753,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "outsider",
+        "declining_form",
+        "comeback_long_drought",
+        "track_specialist",
+        "upset_winner"
+      ]
+    },
+    {
+      "horse_id": 3623156,
+      "identity": {
+        "name": "Eighth Army",
+        "age": 5,
+        "gender": "Wallach",
+        "sire": "Land Force",
+        "dam": "Avessia",
+        "trainer": "Yasmin Almenräder",
+        "owner": "Celina Lopez",
+        "birth_country": "GB"
+      },
+      "entry": {
+        "starting_box": 6,
+        "starting_number": 3,
+        "win_odds": 7.2,
+        "weight_kg": 62.0,
+        "rider_name": "Miguel Lopez"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 8,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 83183.0,
+        "first_career_start": "2024-03-29",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-05-18",
+            "track": "Köln",
+            "distance_m": 1850,
+            "place": 5,
+            "field_size": 10,
+            "odds": 19.39
+          },
+          {
+            "date": "2025-04-26",
+            "track": "Düsseldorf",
+            "distance_m": 1400,
+            "place": 7,
+            "field_size": 10,
+            "odds": 6.4
+          },
+          {
+            "date": "2024-11-16",
+            "track": "Krefeld",
+            "distance_m": 1700,
+            "place": 7,
+            "field_size": 9,
+            "odds": 42.0
+          },
+          {
+            "date": "2024-06-22",
+            "track": "Redcar",
+            "distance_m": 1200,
+            "place": 11,
+            "field_size": 12,
+            "odds": 26.0
+          },
+          {
+            "date": "2024-06-11",
+            "track": "Salisbury",
+            "distance_m": 1200,
+            "place": 8,
+            "field_size": 10,
+            "odds": 13.0
+          }
+        ],
+        "form_trend": "improving",
+        "days_since_last_race": 342,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 1,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 1,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Charlie Brown",
+          "opponent_horse_id": 3419047,
+          "previous_meetings": 1,
+          "wins_against": 1,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Mabeaux",
+          "opponent_horse_id": 3660533,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Asaaleeb",
+          "opponent_horse_id": 3092753,
+          "previous_meetings": 1,
+          "wins_against": 0,
+          "losses_against": 1
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "improving_form",
+        "maiden_seeking_first_win"
+      ]
+    },
+    {
+      "horse_id": 3660533,
+      "identity": {
+        "name": "Mabeaux",
+        "age": 4,
+        "gender": "Wallach",
+        "sire": "Russian Tango",
+        "dam": "Miss Manja",
+        "trainer": "Kim-Lynn Nakelski",
+        "owner": "Kim-Lynn Nakelski",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 3,
+        "starting_number": 4,
+        "win_odds": 23.2,
+        "weight_kg": 59.0,
+        "rider_name": "Matthew Sebastian Johnson"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 6,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 67000.0,
+        "first_career_start": "2025-05-01",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-09-21",
+            "track": "Hannover",
+            "distance_m": 1600,
+            "place": 5,
+            "field_size": 7,
+            "odds": 13.9
+          },
+          {
+            "date": "2025-08-24",
+            "track": "Hannover",
+            "distance_m": 2000,
+            "place": 11,
+            "field_size": 14,
+            "odds": 21.3
+          },
+          {
+            "date": "2025-07-13",
+            "track": "Mülheim",
+            "distance_m": 1500,
+            "place": 6,
+            "field_size": 11,
+            "odds": 20.7
+          },
+          {
+            "date": "2025-06-22",
+            "track": "Dortmund",
+            "distance_m": 1800,
+            "place": 8,
+            "field_size": 9,
+            "odds": 55.5
+          },
+          {
+            "date": "2025-05-25",
+            "track": "Düsseldorf",
+            "distance_m": 1700,
+            "place": 7,
+            "field_size": 8,
+            "odds": 17.5
+          }
+        ],
+        "form_trend": "stable",
+        "days_since_last_race": 216,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 1,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 4,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Charlie Brown",
+          "opponent_horse_id": 3419047,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Eighth Army",
+          "opponent_horse_id": 3623156,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Asaaleeb",
+          "opponent_horse_id": 3092753,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "outsider",
+        "maiden_seeking_first_win"
+      ]
+    },
+    {
+      "horse_id": 3092753,
+      "identity": {
+        "name": "Asaaleeb",
+        "age": 11,
+        "gender": "Wallach",
+        "sire": "Daaher",
+        "dam": "Bawaara",
+        "trainer": "Erwin Hinzmann",
+        "owner": "Erwin Hinzmann",
+        "birth_country": "USA"
+      },
+      "entry": {
+        "starting_box": 4,
+        "starting_number": 2,
+        "win_odds": 10.0,
+        "weight_kg": 61.0,
+        "rider_name": "Andrea Ricupa"
+      },
+      "finish_position": 7,
+      "role": "notable_veteran",
+      "career": {
+        "total_starts": 76,
+        "wins": 12,
+        "places_top3": 34,
+        "win_rate_pct": 15.8,
+        "place_rate_pct": 44.7,
+        "career_prize_money_eur": 506750.0,
+        "first_career_start": "2018-11-30",
+        "last_win_date": "2025-06-19",
+        "days_since_last_win": 310
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-29",
+            "track": "Düsseldorf",
+            "distance_m": 1400,
+            "place": 10,
+            "field_size": 11,
+            "odds": 7.5
+          },
+          {
+            "date": "2026-03-08",
+            "track": "Dortmund",
+            "distance_m": 1950,
+            "place": 4,
+            "field_size": 9,
+            "odds": 16.5
+          },
+          {
+            "date": "2026-02-01",
+            "track": "Dortmund",
+            "distance_m": 1800,
+            "place": 3,
+            "field_size": 11,
+            "odds": 19.2
+          },
+          {
+            "date": "2026-01-18",
+            "track": "Dortmund",
+            "distance_m": 1950,
+            "place": 2,
+            "field_size": 10,
+            "odds": 22.5
+          },
+          {
+            "date": "2026-01-04",
+            "track": "Dortmund",
+            "distance_m": 2500,
+            "place": 6,
+            "field_size": 6,
+            "odds": 4.8
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 27,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 6,
+        "this_track_top3": 4,
+        "this_track_wins": 1,
+        "this_distance_starts": 19,
+        "this_distance_top3": 8,
+        "is_track_specialist": true,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Charlie Brown",
+          "opponent_horse_id": 3419047,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Eighth Army",
+          "opponent_horse_id": 3623156,
+          "previous_meetings": 1,
+          "wins_against": 1,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Mabeaux",
+          "opponent_horse_id": 3660533,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "declining_form",
+        "comeback_drought",
+        "track_specialist",
+        "distance_specialist",
+        "veteran"
+      ]
+    }
+  ],
+  "race_storylines": [
+    "upset_race",
+    "home_track_dominance"
+  ],
+  "suggested_narratives": [
+    {
+      "angle": "track_dominance",
+      "headline": "Charlie Brown kennt diesen Kurs auswendig",
+      "supporting_data": [
+        "this_track_starts: 5",
+        "this_track_top3: 2",
+        "this_track_wins: 1"
+      ]
+    },
+    {
+      "angle": "upset",
+      "headline": "Außenseiter Charlie Brown schockt das Feld",
+      "supporting_data": [
+        "win_odds: 23.2",
+        "finish_position: 1"
+      ]
+    },
+    {
+      "angle": "comeback",
+      "headline": "Nach langer Durststrecke: Charlie Brown ist zurück",
+      "supporting_data": [
+        "days_since_last_win: 705",
+        "last_win_date: 2024-05-20"
+      ]
+    }
+  ]
+}

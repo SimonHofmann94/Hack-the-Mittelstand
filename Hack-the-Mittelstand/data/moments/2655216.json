@@ -1,0 +1,360 @@
+{
+  "race_id": 2655216,
+  "race_narrative": "Ein fulminanter Start beim Syoss-Rennen auf der Düsseldorfer Grasbahn! Während der Favorit Sugar Baby den Antritt völlig verpatzte, katapultierte sich die von Sibylle Vogt gerittene North Fire regelrecht aus den Startboxen. Gemeinsam mit dem Außenseiter Malleo unter Patricia Tepper wirbelte North Fire das Feld in der Anfangsphase kräftig durcheinander, zeigte energische Rangwechsel und setzte sich früh in eine vielversprechende Position. Die Bahn, die North Fire als Spezialist so gut liegt, schien dem siebenjährigen Wallach von Beginn an Flügel zu verleihen. Das Rennen entwickelte sich zu einem wahren Krimi, insbesondere in der Schlussphase. Lange Zeit hielt der extreme Außenseiter Theo mit Marissa Potters überraschend die Spitze und verteidigte sich tapfer gegen die Angriffe. Doch in einem atemberaubenden Finish mobilisierte Sibylle Vogt alle Reserven in North Fire. Meter um Meter holte sie auf und überholte den zähen Theo schließlich kurz vor dem Zielstrich, um sich den lang ersehnten Sieg zu sichern. Währenddessen startete auch Malleo mit Patricia Tepper einen beeindruckenden Endspurt, stürmte noch an der enttäuschenden Sugar Baby vorbei und sicherte sich einen sensationellen dritten Platz. North Fire triumphierte somit nach einer langen Durststrecke auf ihrer Spezialbahn in Düsseldorf und bewies eindrucksvoll ihre Klasse. Eine fantastische Leistung, die von den Zuschauern bejubelt wurde! Die größte Überraschung des Tages war zweifellos der elfjährige Theo, der unter Marissa Potters als krasser Außenseiter auf einen hervorragenden zweiten Platz stürmte und damit alle Erwartungen übertraf. Malleo komplettierte das Podium mit einem unerwarteten dritten Rang und bescherte den Wettern eine saftige Quote. Ein denkwürdiges Syoss-Rennen, das vor allem durch die Comebacks und die starken Außenseiterleistungen in Erinnerung bleiben wird.",
+  "moments": [
+    {
+      "clip_id": "clip_16_closing_run",
+      "start_seconds": 106.12,
+      "end_seconds": 120.12,
+      "duration_seconds": 14.0,
+      "primary_type": "closing_run",
+      "secondary_types": [
+        "pass"
+      ],
+      "score": 180,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (3 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Ankunft auf Platz 3 (+20)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3712335,
+          "name": "Malleo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3720680,
+          "name": "Sugar Baby",
+          "role": "favorite_failed",
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3401874,
+          "name": "Limbo Dancer",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3507724,
+          "name": "All My Loving",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3756324,
+          "name": "Honour Whim",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3593150,
+          "name": "Abba's Anton",
+          "role": "notable_comeback",
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "Außenseiter Malleo und Patricia Tepper stürmen in der Schlussphase auf Platz 3, überholen dabei auch Favorit Sugar Baby!",
+      "ai_hook": "Malleo: Außenseiter-Sensation auf Platz 3!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_15_pass",
+      "start_seconds": 93.5,
+      "end_seconds": 107.5,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (4 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3486086,
+          "name": "North Fire",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 2938058,
+          "name": "Theo",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3587080,
+          "name": "Dangerous Darling",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3507724,
+          "name": "All My Loving",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3756324,
+          "name": "Honour Whim",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3593150,
+          "name": "Abba's Anton",
+          "role": "notable_comeback",
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "In einem wahren Krimi der Schlussphase überholte Sibylle Vogts North Fire den Außenseiter Theo und sicherte sich den Sieg!",
+      "ai_hook": "North Fire: Comeback-Sieg!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_20_finish",
+      "start_seconds": 123.0,
+      "end_seconds": 142.0,
+      "duration_seconds": 19.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3486086,
+          "name": "North Fire",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 2938058,
+          "name": "Theo",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3712335,
+          "name": "Malleo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3587080,
+          "name": "Dangerous Darling",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3720680,
+          "name": "Sugar Baby",
+          "role": "favorite_failed",
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3401874,
+          "name": "Limbo Dancer",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3507724,
+          "name": "All My Loving",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3756324,
+          "name": "Honour Whim",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "North Fire mit Sibylle Vogt triumphiert nach langer Durststrecke auf der Spezialbahn; Außenseiter Theo überrascht auf Platz zwei.",
+      "ai_hook": "Comeback-Sieg für North Fire!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3486086,
+          "name": "North Fire",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 2938058,
+          "name": "Theo",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3712335,
+          "name": "Malleo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3587080,
+          "name": "Dangerous Darling",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3720680,
+          "name": "Sugar Baby",
+          "role": "favorite_failed",
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3401874,
+          "name": "Limbo Dancer",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3507724,
+          "name": "All My Loving",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3756324,
+          "name": "Honour Whim",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3593150,
+          "name": "Abba's Anton",
+          "role": "notable_comeback",
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "North Fire mit Sibylle Vogt katapultiert sich fulminant aus den Startboxen, während Favorit Sugar Baby den Antritt verpasst.",
+      "ai_hook": "Fulminanter Start von North Fire!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_03_pass",
+      "start_seconds": 10.0,
+      "end_seconds": 24.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3486086,
+          "name": "North Fire",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3712335,
+          "name": "Malleo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3720680,
+          "name": "Sugar Baby",
+          "role": "favorite_failed",
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "In der Anfangsphase wirbelten North Fire und Malleo das Feld durcheinander, während Favoritin Sugar Baby Boden verlor.",
+      "ai_hook": "Frühes Chaos: North Fire!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_04_pass",
+      "start_seconds": 16.0,
+      "end_seconds": 30.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3486086,
+          "name": "North Fire",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3712335,
+          "name": "Malleo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3593150,
+          "name": "Abba's Anton",
+          "role": "notable_comeback",
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "In der Anfangsphase wirbelten North Fire (Vogt) und Außenseiter Malleo (Tepper) das Feld mit energischen, mehrfachen Rangwechseln auf.",
+      "ai_hook": "North Fire, Malleo: Rangwechsel-Alarm!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

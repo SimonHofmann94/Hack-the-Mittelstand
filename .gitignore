@@ -1,0 +1,23 @@
+# Python
+**/__pycache__/
+**/*.pyc
+**/venv/
+**/.env
+
+# Node/Angular
+**/node_modules/
+**/.angular/cache/
+**/dist/
+
+# Database
+**/*.db
+
+# Media uploads
+TurfTrack/backend/media/*.mp4
+TurfTrack/backend/media/thumbnails/*
+TurfTrack/backend/media/summary_videos/*
+!TurfTrack/backend/media/summary_videos/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db

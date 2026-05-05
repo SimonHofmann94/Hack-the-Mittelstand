@@ -1,0 +1,493 @@
+{
+  "race_meta": {
+    "race_id": 2652579,
+    "title": "Von Alm das Beste-Rennen - V4/3",
+    "date": "2026-04-19 12:50:00.000",
+    "track": "Munchen-Riem",
+    "distance_m": 1600,
+    "surface": "Grasbahn",
+    "track_condition": "gut, stellenweise gut bis weich",
+    "race_class": "Agw",
+    "prize_money_eur": 6000.0,
+    "runner_count": 9,
+    "official_finish_time": "1:39,75"
+  },
+  "horses": [
+    {
+      "horse_id": 3655098,
+      "identity": {
+        "name": "Dolcevida",
+        "age": 4,
+        "gender": "Stute",
+        "sire": "Areion",
+        "dam": "Donavita",
+        "trainer": "Gerald Geisler",
+        "owner": "Stall Deauville",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 5,
+        "starting_number": 7,
+        "win_odds": 2.2,
+        "weight_kg": 53.5,
+        "rider_name": "Bertrand Flandrin"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 6,
+        "wins": 1,
+        "places_top3": 5,
+        "win_rate_pct": 16.7,
+        "place_rate_pct": 83.3,
+        "career_prize_money_eur": 144000.0,
+        "first_career_start": "2025-04-21",
+        "last_win_date": "2025-07-05",
+        "days_since_last_win": 288
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-08-24",
+            "track": "Hannover",
+            "distance_m": 2000,
+            "place": 9,
+            "field_size": 13,
+            "odds": 16.0
+          },
+          {
+            "date": "2025-08-03",
+            "track": "Düsseldorf",
+            "distance_m": 1600,
+            "place": 3,
+            "field_size": 8,
+            "odds": 5.3
+          },
+          {
+            "date": "2025-07-05",
+            "track": "Hamburg",
+            "distance_m": 1600,
+            "place": 1,
+            "field_size": 9,
+            "odds": 3.1
+          },
+          {
+            "date": "2025-05-31",
+            "track": "Baden-Baden",
+            "distance_m": 1800,
+            "place": 2,
+            "field_size": 12,
+            "odds": 5.2
+          },
+          {
+            "date": "2025-05-04",
+            "track": "Köln",
+            "distance_m": 1600,
+            "place": 3,
+            "field_size": 4,
+            "odds": 3.3
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 238,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 4,
+        "this_distance_top3": 4,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Parigi",
+          "opponent_horse_id": 3523196,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Tina Al Gunay",
+          "opponent_horse_id": 3651728,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Sky Emperor",
+          "opponent_horse_id": 3227042,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "favorite",
+        "declining_form",
+        "comeback_drought",
+        "distance_specialist",
+        "favorite_won"
+      ]
+    },
+    {
+      "horse_id": 3523196,
+      "identity": {
+        "name": "Parigi",
+        "age": 8,
+        "gender": "Wallach",
+        "sire": "Kendargent",
+        "dam": "Oh Beautiful",
+        "trainer": "Jiri Broz",
+        "owner": "PP Zamrsk/Tschechien",
+        "birth_country": "IRE"
+      },
+      "entry": {
+        "starting_box": 6,
+        "starting_number": 3,
+        "win_odds": 12.7,
+        "weight_kg": 57.0,
+        "rider_name": "Tomas Roman"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 24,
+        "wins": 5,
+        "places_top3": 11,
+        "win_rate_pct": 20.8,
+        "place_rate_pct": 45.8,
+        "career_prize_money_eur": 463120.0,
+        "first_career_start": "2022-12-09",
+        "last_win_date": "2024-10-27",
+        "days_since_last_win": 539
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-10-26",
+            "track": "Prag",
+            "distance_m": 1600,
+            "place": 3,
+            "field_size": 6,
+            "odds": null
+          },
+          {
+            "date": "2025-09-27",
+            "track": "Dresden",
+            "distance_m": 1500,
+            "place": 5,
+            "field_size": 9,
+            "odds": 23.9
+          },
+          {
+            "date": "2025-09-14",
+            "track": "Leipzig",
+            "distance_m": 1600,
+            "place": 4,
+            "field_size": 5,
+            "odds": 5.0
+          },
+          {
+            "date": "2025-08-24",
+            "track": "Hannover",
+            "distance_m": 1600,
+            "place": 5,
+            "field_size": 10,
+            "odds": 40.5
+          },
+          {
+            "date": "2025-07-27",
+            "track": "München",
+            "distance_m": 2000,
+            "place": 8,
+            "field_size": 10,
+            "odds": 28.0
+          }
+        ],
+        "form_trend": "improving",
+        "days_since_last_race": 175,
+        "consecutive_top3_count": 1
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 19,
+        "this_distance_top3": 10,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Dolcevida",
+          "opponent_horse_id": 3655098,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Tina Al Gunay",
+          "opponent_horse_id": 3651728,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Sky Emperor",
+          "opponent_horse_id": 3227042,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "improving_form",
+        "comeback_long_drought",
+        "distance_specialist"
+      ]
+    },
+    {
+      "horse_id": 3651728,
+      "identity": {
+        "name": "Tina Al Gunay",
+        "age": 5,
+        "gender": "Stute",
+        "sire": "Cairo Prince",
+        "dam": "Tizaqueena",
+        "trainer": "Werner Haustein",
+        "owner": "MNM GmbH",
+        "birth_country": "USA"
+      },
+      "entry": {
+        "starting_box": 4,
+        "starting_number": 9,
+        "win_odds": 11.9,
+        "weight_kg": 52.5,
+        "rider_name": "Andrea Ricupa"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 6,
+        "wins": 1,
+        "places_top3": 2,
+        "win_rate_pct": 16.7,
+        "place_rate_pct": 33.3,
+        "career_prize_money_eur": 110575.0,
+        "first_career_start": "2023-10-18",
+        "last_win_date": "2025-05-18",
+        "days_since_last_win": 336
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-05-18",
+            "track": "Hannover",
+            "distance_m": 1600,
+            "place": 1,
+            "field_size": 16,
+            "odds": 5.5
+          },
+          {
+            "date": "2025-04-06",
+            "track": "Mülheim",
+            "distance_m": 1500,
+            "place": 2,
+            "field_size": 11,
+            "odds": 24.9
+          },
+          {
+            "date": "2024-07-27",
+            "track": "Warschau",
+            "distance_m": 2000,
+            "place": 5,
+            "field_size": 12,
+            "odds": null
+          },
+          {
+            "date": "2024-06-30",
+            "track": "Warschau",
+            "distance_m": 2000,
+            "place": 7,
+            "field_size": 11,
+            "odds": null
+          },
+          {
+            "date": "2024-05-26",
+            "track": "Warschau",
+            "distance_m": 1600,
+            "place": 6,
+            "field_size": 7,
+            "odds": null
+          }
+        ],
+        "form_trend": "improving",
+        "days_since_last_race": 336,
+        "consecutive_top3_count": 2
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 4,
+        "this_distance_top3": 2,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Dolcevida",
+          "opponent_horse_id": 3655098,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Parigi",
+          "opponent_horse_id": 3523196,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Sky Emperor",
+          "opponent_horse_id": 3227042,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "improving_form",
+        "comeback_drought",
+        "distance_specialist"
+      ]
+    },
+    {
+      "horse_id": 3227042,
+      "identity": {
+        "name": "Sky Emperor",
+        "age": 9,
+        "gender": "Wallach",
+        "sire": "Holy Roman Emperor",
+        "dam": "Sun Society",
+        "trainer": "Roland Dzubasz",
+        "owner": "Stall Mandalay",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 7,
+        "starting_number": 2,
+        "win_odds": 6.3,
+        "weight_kg": 60.0,
+        "rider_name": "Bauyrzhan Murzabayev"
+      },
+      "finish_position": 4,
+      "role": "notable_veteran",
+      "career": {
+        "total_starts": 77,
+        "wins": 9,
+        "places_top3": 37,
+        "win_rate_pct": 11.7,
+        "place_rate_pct": 48.1,
+        "career_prize_money_eur": 864377.0,
+        "first_career_start": "2020-05-30",
+        "last_win_date": "2025-08-03",
+        "days_since_last_win": 259
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-04-05",
+            "track": "Hoppegarten",
+            "distance_m": 2200,
+            "place": 3,
+            "field_size": 10,
+            "odds": 12.9
+          },
+          {
+            "date": "2025-11-19",
+            "track": "Dresden",
+            "distance_m": 2000,
+            "place": 8,
+            "field_size": 11,
+            "odds": 20.8
+          },
+          {
+            "date": "2025-11-08",
+            "track": "München",
+            "distance_m": 2200,
+            "place": 9,
+            "field_size": 13,
+            "odds": 21.1
+          },
+          {
+            "date": "2025-10-26",
+            "track": "Hannover",
+            "distance_m": 2200,
+            "place": 4,
+            "field_size": 10,
+            "odds": 7.7
+          },
+          {
+            "date": "2025-10-19",
+            "track": "Baden-Baden",
+            "distance_m": 2200,
+            "place": 4,
+            "field_size": 12,
+            "odds": 8.3
+          }
+        ],
+        "form_trend": "stable",
+        "days_since_last_race": 14,
+        "consecutive_top3_count": 1
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 4,
+        "this_distance_top3": 1,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Dolcevida",
+          "opponent_horse_id": 3655098,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Parigi",
+          "opponent_horse_id": 3523196,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Tina Al Gunay",
+          "opponent_horse_id": 3651728,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "comeback_drought",
+        "veteran"
+      ]
+    }
+  ],
+  "race_storylines": [
+    "favorite_won"
+  ],
+  "suggested_narratives": []
+}

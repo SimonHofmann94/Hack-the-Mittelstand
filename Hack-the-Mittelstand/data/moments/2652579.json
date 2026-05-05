@@ -1,0 +1,330 @@
+{
+  "race_id": 2652579,
+  "race_narrative": "Auf der München-Riemer Grasbahn startete das Von Alm das Beste-Rennen über 1600 Meter bei gutem, stellenweise gut bis weichem Boden. Aus den Startboxen explodierte der lange glücklose Favorit Dolcevida unter Bertrand Flandrin regelrecht und setzte sich sofort an die Spitze, dicht gefolgt von Parigi mit Tomas Roman und Tina Al Gunay unter Andrea Ricupa. Dolcevida zeigte früh seine Ambitionen und setzte sich energisch gegen Sky Emperor durch, um seine Führung zu behaupten. \n\nIm weiteren Verlauf des Rennens, als die Spannung spürbar anstieg, formierten sich die Spitzenpferde neu. Dolcevida und Parigi demonstrierten ihre Stärke in einem beeindruckenden doppelten Rangwechsel, als sie gemeinsam an Sky Emperor vorbeizogen. Der Favorit, der eine längere Durststrecke hinter sich hatte, zeigte sich entschlossen, seine Formschwäche zu überwinden und seinen Anhängern einen Sieg zu bescheren. Parigi, ebenfalls mit verbesserter Form, hielt tapfer mit. \n\nDer Schlussabschnitt wurde dann zum wahren Herzschlagfinale. Bertrand Flandrins Dolcevida stürmte fulminant von hinten durchs Feld und überholte den tapfer kämpfenden Parigi, um die Führung zu übernehmen. Mit einem unwiderstehlichen Schlussspurt riss Dolcevida schließlich das Rennen an sich und überquerte die Ziellinie als Erster, dicht gefolgt von einem starken Parigi, der sich den zweiten Platz sicherte. Tina Al Gunay komplettierte das Podium auf Rang drei. Ein packendes Rennen mit einer offiziellen Zeit von 1:39,75, das den lange erwarteten Comeback-Sieg für Dolcevida unter Bertrand Flandrin brachte.",
+  "moments": [
+    {
+      "clip_id": "clip_15_closing_run",
+      "start_seconds": 74.78,
+      "end_seconds": 88.78,
+      "duration_seconds": 14.0,
+      "primary_type": "closing_run",
+      "secondary_types": [
+        "pass"
+      ],
+      "score": 175,
+      "score_breakdown": [
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Ankunft auf Platz 2 (+20)",
+        "Aufholjagd: 8 Ränge gutgemacht",
+        "Ankunft auf Platz 1 (+20)",
+        "Mehrfacher Rangwechsel (6 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3655098,
+          "name": "Dolcevida",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3523196,
+          "name": "Parigi",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3651728,
+          "name": "Tina Al Gunay",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3227042,
+          "name": "Sky Emperor",
+          "role": "notable_veteran",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3616718,
+          "name": "Arabico",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3651720,
+          "name": "Franklin Al Gunay",
+          "role": null,
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "Bertrand Flandrins Dolcevida stürmt im Schlussabschnitt von hinten durchs Feld zum Sieg, während Parigi Platz zwei sichert!",
+      "ai_hook": "Dolcevida: Unglaublicher Schlussspurt!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_12_pass",
+      "start_seconds": 62.0,
+      "end_seconds": 76.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 150,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3655098,
+          "name": "Dolcevida",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3523196,
+          "name": "Parigi",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3227042,
+          "name": "Sky Emperor",
+          "role": "notable_veteran",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3616718,
+          "name": "Arabico",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3718914,
+          "name": "Taygeta",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3345023,
+          "name": "Woodstone",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3497645,
+          "name": "Noreia's Secondo",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Spannung im Schlussabschnitt: Dolcevida (Flandrin) und Parigi (Roman) ziehen im doppelten Rangwechsel an Sky Emperor vorbei!",
+      "ai_hook": "Dolcevida, Parigi stürmen vor!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_05_pass",
+      "start_seconds": 23.0,
+      "end_seconds": 37.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3655098,
+          "name": "Dolcevida",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3227042,
+          "name": "Sky Emperor",
+          "role": "notable_veteran",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3497645,
+          "name": "Noreia's Secondo",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Bertrand Flandrin und Favorit Dolcevida setzen sich in der Anfangsphase energisch gegen Sky Emperor durch und rücken vor.",
+      "ai_hook": "Dolcevida startet durch!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_16_pass",
+      "start_seconds": 84.0,
+      "end_seconds": 98.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3655098,
+          "name": "Dolcevida",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3523196,
+          "name": "Parigi",
+          "role": "podium",
+          "finish_position": 2
+        }
+      ],
+      "ai_description": "Im Schlussabschnitt überholte Favorit Dolcevida unter Bertrand Flandrin den kämpfenden Parigi und übernahm die Führung.",
+      "ai_hook": "Dolcevida übernimmt die Spitze!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_19_finish",
+      "start_seconds": 92.0,
+      "end_seconds": 111.0,
+      "duration_seconds": 19.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3655098,
+          "name": "Dolcevida",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3523196,
+          "name": "Parigi",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3651728,
+          "name": "Tina Al Gunay",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3227042,
+          "name": "Sky Emperor",
+          "role": "notable_veteran",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3616718,
+          "name": "Arabico",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3718914,
+          "name": "Taygeta",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3651720,
+          "name": "Franklin Al Gunay",
+          "role": null,
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "Dolcevida, der lange glücklose Favorit, stürmt unter Bertrand Flandrin als Erster über die Ziellinie, Parigi hauchdünn dahinter!",
+      "ai_hook": "Favorit Dolcevida: Endlich wieder Sieg!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3655098,
+          "name": "Dolcevida",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3523196,
+          "name": "Parigi",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3651728,
+          "name": "Tina Al Gunay",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3227042,
+          "name": "Sky Emperor",
+          "role": "notable_veteran",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3616718,
+          "name": "Arabico",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3718914,
+          "name": "Taygeta",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3651720,
+          "name": "Franklin Al Gunay",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3345023,
+          "name": "Woodstone",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3497645,
+          "name": "Noreia's Secondo",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Der Renn-Start ist erfolgt! Favorit Dolcevida und Bertrand Flandrin explodieren aus den Boxen, dicht gefolgt von Parigi und Tina Al Gunay.",
+      "ai_hook": "Dolcevida: Explosiver Start!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

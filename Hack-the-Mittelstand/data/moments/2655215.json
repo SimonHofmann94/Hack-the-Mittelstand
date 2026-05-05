@@ -1,0 +1,325 @@
+{
+  "race_id": 2655215,
+  "race_narrative": "Was für ein Spektakel beim Persil-Rennen am 25. April 2026 auf der Düsseldorfer Grasbahn! Bei guten bis weichen Bodenverhältnissen über 2100 Meter versprach dieses Kategorie D-Rennen mit 8000 Euro Preisgeld von Anfang an Spannung. Der Start war frei und die jungen Talente stürmten aus den Boxen: Well Al mit Bauyrzhan Murzabayev, Horwart und der Debütant Ovambo's Legacy zeigten sofort, dass sie hier ein Wörtchen mitreden wollten. Schon in der Anfangsphase lieferten sich Murzabayev auf Well Al und Byrne auf Horwart packende Positionsduelle, während der Favorit Kanzler überraschend deutlich an Boden verlor – eine erste Enttäuschung für viele Wetter.\nDer dreijährige Well Al setzte früh ein klares Ausrufezeichen, als er unter der präzisen Führung von Bauyrzhan Murzabayev kraftvoll an Peanut vorbeizog und sich in eine vielversprechende Position brachte. Doch auch ein anderer Youngster, der extreme Außenseiter Ovambo's Legacy, zeigte unter Rene Piechulek eine beeindruckende Leistung und kämpfte sich in der Mittelphase ebenfalls an Peanut vorbei nach vorne, was die Spannung weiter steigerte. Das Feld zog sich in die Länge, und die Spitzenpferde bereiteten sich auf den finalen Showdown vor.\nAls es auf die letzten Meter ging, entbrannte ein packender Kampf um den Sieg. Well Al, dieser junge Debütant, fand unter Bauyrzhan Murzabayev noch einmal ungeahnte Reserven und stürmte in der Schlussphase unwiderstehlich an Horwart vorbei. Mit einer offiziellen Zielzeit von 2:13,57 überquerte Well Al die Ziellinie als triumphaler Sieger. Der Außenseiter Horwart mit Sean Byrne hielt sich bravourös auf dem zweiten Platz, während der ebenfalls debütierende und als extremer Außenseiter gestartete Ovambo's Legacy unter Rene Piechulek einen fantastischen dritten Platz eroberte. Ein Rennen, das ganz im Zeichen der jungen Talente stand und den enttäuschten Favoriten Kanzler schnell vergessen ließ!",
+  "moments": [
+    {
+      "clip_id": "clip_03_pass",
+      "start_seconds": 11.0,
+      "end_seconds": 25.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 75,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759977,
+          "name": "Well Al",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3710463,
+          "name": "Horwart",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3730021,
+          "name": "Westminster Sky",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3720677,
+          "name": "Northern Man",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3707022,
+          "name": "Kanzler",
+          "role": "favorite_failed",
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3759978,
+          "name": "Happy Hour",
+          "role": null,
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "Murzabayev auf Well Al und Byrne auf Horwart liefern sich frühe Positionsduelle; Favorit Kanzler verliert deutlich an Boden.",
+      "ai_hook": "Spannender Start, Favorit schwächelt",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_07_pass",
+      "start_seconds": 27.0,
+      "end_seconds": 41.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759977,
+          "name": "Well Al",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3759976,
+          "name": "Peanut",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3720677,
+          "name": "Northern Man",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3729994,
+          "name": "Longhi",
+          "role": null,
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "In der Anfangsphase zieht der junge Well Al mit Jockey Bauyrzhan Murzabayev kraftvoll an Peanut vorbei und setzt ein Ausrufezeichen!",
+      "ai_hook": "Well Al: Starkes Debüt!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_12_pass",
+      "start_seconds": 62.0,
+      "end_seconds": 76.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759975,
+          "name": "Ovambo's Legacy",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3759976,
+          "name": "Peanut",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3729978,
+          "name": "Alsterjung",
+          "role": "notable_debut",
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3759978,
+          "name": "Happy Hour",
+          "role": null,
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "In der Mittelphase überholte der Außenseiter Ovambo's Legacy mit Rene Piechulek Peanut und kämpft sich beeindruckend nach vorne.",
+      "ai_hook": "Außenseiter Ovambo's Legacy überrascht!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_23_pass",
+      "start_seconds": 112.0,
+      "end_seconds": 126.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759977,
+          "name": "Well Al",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3710463,
+          "name": "Horwart",
+          "role": "podium",
+          "finish_position": 2
+        }
+      ],
+      "ai_description": "Im packenden Finish stürmte Well Al mit Murzabayev in der Schlussphase an Horwart vorbei zum triumphalen Sieg!",
+      "ai_hook": "Well Al: Triumphales Finish!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_25_finish",
+      "start_seconds": 125.0,
+      "end_seconds": 144.0,
+      "duration_seconds": 19.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759977,
+          "name": "Well Al",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3710463,
+          "name": "Horwart",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3759975,
+          "name": "Ovambo's Legacy",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3759976,
+          "name": "Peanut",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3730021,
+          "name": "Westminster Sky",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3720677,
+          "name": "Northern Man",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3729994,
+          "name": "Longhi",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3729978,
+          "name": "Alsterjung",
+          "role": "notable_debut",
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3707022,
+          "name": "Kanzler",
+          "role": "favorite_failed",
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Well Al stürmt unter Bauyrzhan Murzabayev im packenden Zieleinlauf zum Sieg, gefolgt von Außenseiter Horwart und Debütant Ovambo's Legacy!",
+      "ai_hook": "Well Al gewinnt! Debütanten-Sensation!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759977,
+          "name": "Well Al",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3710463,
+          "name": "Horwart",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3759975,
+          "name": "Ovambo's Legacy",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3759976,
+          "name": "Peanut",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3730021,
+          "name": "Westminster Sky",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3720677,
+          "name": "Northern Man",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3729994,
+          "name": "Longhi",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3729978,
+          "name": "Alsterjung",
+          "role": "notable_debut",
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3707022,
+          "name": "Kanzler",
+          "role": "favorite_failed",
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3759978,
+          "name": "Happy Hour",
+          "role": null,
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "Der Start ist frei! Well Al mit Murzabayev, Horwart und Ovambo's Legacy stürmen aus den Boxen, ein vielversprechender Auftakt der Youngster!",
+      "ai_hook": "Fulminanter Start, junge Talente!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}
