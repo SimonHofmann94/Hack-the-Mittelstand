@@ -1,0 +1,388 @@
+{
+  "race_id": 2655219,
+  "race_narrative": "Meine Damen und Herren, was für ein Auftakt beim Somat-Rennen in Düsseldorf! Schon aus den Startboxen explodierte der Außenseiter Charlie Brown unter Silke Brüggemann förmlich und setzte sich überraschend an die Spitze. Die Anfangsphase war geprägt von rasanten Überholmanövern und mehrfachen Rangwechseln, bei denen Charlie Brown und Eighth Army die Hauptakteure waren und für ordentlich Tempo sorgten. \n\nIn der Mittelphase zeigte Eighth Army mit Miguel Lopez eine starke Vorstellung, überholte Mabeaux und sicherte sich zunächst den zweiten Platz. Doch auch Mabeaux, geritten von Matthew Sebastian Johnson, katapultierte sich mit einem fulminanten Manöver nach vorne und hielt den Anschluss zur Spitze. Als es auf die Zielgerade ging, starteten Eighth Army und Mabeaux eine unglaubliche Aufholjagd, stürmten von weit hinten auf die Plätze zwei und drei und machten es dem Führenden noch einmal schwer. \n\nDoch am Ende war es der achtfache Charlie Brown, der nach langer Durststrecke unter der souveränen Führung von Silke Brüggemann allen Angriffen standhielt! In einem knappen Finish rettete der Außenseiter seinen Vorsprung und stürmte nach 1:38,53 Minuten zum sensationellen Sieg beim Somat-Rennen in Düsseldorf. Ein wahrhaft unvergesslicher Triumph für Charlie Brown, gefolgt von einem tapferen Eighth Army auf Platz zwei und Mabeaux auf dem dritten Rang. Was für ein Rennen!",
+  "moments": [
+    {
+      "clip_id": "clip_13_closing_run",
+      "start_seconds": 73.23,
+      "end_seconds": 87.23,
+      "duration_seconds": 14.0,
+      "primary_type": "closing_run",
+      "secondary_types": [
+        "pass"
+      ],
+      "score": 235,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (4 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Aufholjagd: 4 Ränge gutgemacht",
+        "Ankunft auf Platz 2 (+20)",
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Aufholjagd: 7 Ränge gutgemacht",
+        "Mehrfacher Rangwechsel (9 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3623156,
+          "name": "Eighth Army",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3660533,
+          "name": "Mabeaux",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3315976,
+          "name": "Ding Dong",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3490395,
+          "name": "Maidstone",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3759984,
+          "name": "Mission In Malton",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3092753,
+          "name": "Asaaleeb",
+          "role": "notable_veteran",
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3499069,
+          "name": "Soraya Maxima",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3759983,
+          "name": "Godstone",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3515166,
+          "name": "World Two Times",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3759982,
+          "name": "Klein Blue",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "Eighth Army mit Miguel Lopez und Mabeaux unter Matthew Sebastian Johnson starteten eine unglaubliche Aufholjagd, stürmten im Schlussabschnitt von weit hinten auf die Plätze zwei und drei.",
+      "ai_hook": "Eighth Army & Mabeaux: Aufholjagd!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_04_pass",
+      "start_seconds": 25.0,
+      "end_seconds": 39.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 120,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden",
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3419047,
+          "name": "Charlie Brown",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3623156,
+          "name": "Eighth Army",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3315976,
+          "name": "Ding Dong",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3490395,
+          "name": "Maidstone",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3759984,
+          "name": "Mission In Malton",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3092753,
+          "name": "Asaaleeb",
+          "role": "notable_veteran",
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3499069,
+          "name": "Soraya Maxima",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3759983,
+          "name": "Godstone",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3515166,
+          "name": "World Two Times",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3759982,
+          "name": "Klein Blue",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "In der Anfangsphase sorgten Außenseiter Charlie Brown und Eighth Army für rasante Überholmanöver und mehrfache Rangwechsel.",
+      "ai_hook": "Außenseiter Charlie Brown wirbelt!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_09_pass",
+      "start_seconds": 56.0,
+      "end_seconds": 70.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3660533,
+          "name": "Mabeaux",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3759984,
+          "name": "Mission In Malton",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3515166,
+          "name": "World Two Times",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3759982,
+          "name": "Klein Blue",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "In der Mittelphase katapultiert sich Außenseiter Mabeaux unter Matthew Sebastian Johnson mit einem fulminanten Überholmanöver nach vorne!",
+      "ai_hook": "Mabeaux: Außenseiter-Angriff!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_17_finish",
+      "start_seconds": 90.0,
+      "end_seconds": 110.0,
+      "duration_seconds": 20.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3419047,
+          "name": "Charlie Brown",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3623156,
+          "name": "Eighth Army",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3660533,
+          "name": "Mabeaux",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3315976,
+          "name": "Ding Dong",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3490395,
+          "name": "Maidstone",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3759984,
+          "name": "Mission In Malton",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3092753,
+          "name": "Asaaleeb",
+          "role": "notable_veteran",
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "Unglaublich! Außenseiter Charlie Brown und Silke Brüggemann stürmen nach langer Durststrecke zum sensationellen Sieg im knappen Finish!",
+      "ai_hook": "Charlie Brown siegt sensationell!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3419047,
+          "name": "Charlie Brown",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3623156,
+          "name": "Eighth Army",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3660533,
+          "name": "Mabeaux",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3315976,
+          "name": "Ding Dong",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3490395,
+          "name": "Maidstone",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3759984,
+          "name": "Mission In Malton",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3092753,
+          "name": "Asaaleeb",
+          "role": "notable_veteran",
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3499069,
+          "name": "Soraya Maxima",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3759983,
+          "name": "Godstone",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3515166,
+          "name": "World Two Times",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3759982,
+          "name": "Klein Blue",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "Der Außenseiter Charlie Brown mit Silke Brüggemann explodiert förmlich aus den Startboxen und übernimmt überraschend die Führung!",
+      "ai_hook": "Sensationeller Start von Charlie Brown!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_05_pass",
+      "start_seconds": 36.0,
+      "end_seconds": 50.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3623156,
+          "name": "Eighth Army",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3660533,
+          "name": "Mabeaux",
+          "role": "podium",
+          "finish_position": 3
+        }
+      ],
+      "ai_description": "In der Mittelphase überholt Eighth Army mit Miguel Lopez den Außenseiter Mabeaux und sichert sich Platz zwei.",
+      "ai_hook": "Eighth Army überholt Mabeaux!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

@@ -10,9 +10,23 @@ Tracking-ID-Encoding: <BAHN><JJJJMMTT><HHMM><PROGNR>
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
+
+_FRAC_RE = re.compile(r"\.(\d+)([+-])")
+
+
+def _parse_t(value: str) -> datetime:
+    """Robustes ISO-Parsing: 1Hz-Tracking liefert '.0Z' (1 Bruchteilziffer),
+    Python 3.10 fromisoformat akzeptiert aber nur 0/3/6 Stellen."""
+    s = value.replace("Z", "+00:00")
+    m = _FRAC_RE.search(s)
+    if m and len(m.group(1)) not in (3, 6):
+        padded = (m.group(1) + "000000")[:6]
+        s = s[:m.start(1)] + padded + s[m.end(1):]
+    return datetime.fromisoformat(s)
 
 
 @dataclass(frozen=True)
@@ -38,7 +52,7 @@ def load_tracking(path: Path | str) -> list[TrackingSample]:
             d = json.loads(line)
             samples.append(
                 TrackingSample(
-                    t=datetime.fromisoformat(d["T"].replace("Z", "+00:00")),
+                    t=_parse_t(d["T"]),
                     horse_id_track=d["I"],
                     x=float(d["X"]),
                     y=float(d["Y"]),

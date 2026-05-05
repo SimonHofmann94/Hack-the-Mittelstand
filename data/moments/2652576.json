@@ -1,0 +1,291 @@
+{
+  "race_id": 2652576,
+  "race_narrative": "Die Riemer Saisoneröffnung in München-Riem über 2200 Meter auf gutem bis weichem Geläuf startete mit einem fulminanten Auftakt! Aus den Startboxen explodierten Dastan mit Thore Hammer-Hansen, der hochgehandelte Favorit Four Seasons unter Bauyrzhan Murzabayev und auch Varley mit Enzo Crublet, die sofort das Tempo vorgaben. Schon in der Anfangsphase zeigte der junge Favorit Four Seasons seine Klasse, als er gekonnt an Varley vorbeizog und sich eine vielversprechende Position an der Spitze der Verfolgergruppe sicherte.\n\nIm weiteren Verlauf des Rennens festigte Four Seasons seine Position eindrucksvoll, während das Feld auf den letzten Kilometern immer enger zusammenrückte. Die Spannung war greifbar, denn auch im Mittelfeld gab es packende Duelle; so konnte sich Abacus mit einem furiosen Antritt gegen Night Session durchsetzen und wertvolle Plätze gutmachen, was die Dynamik des Rennens zusätzlich anheizte und das Feld vor dem Einlauf noch einmal durcheinanderwirbelte.\n\nDoch alle Augen waren auf die Spitze gerichtet, wo sich ein dramatisches Finale anbahnte. Auf den letzten Metern entbrannte ein erbitterter Kampf um jeden Zentimeter. Der junge Dastan, geritten von Thore Hammer-Hansen, zeigte eine unglaubliche Leistung und setzte zum finalen Angriff an. Kopf an Kopf ging es auf die Ziellinie zu. In einem atemberaubenden Foto-Finish triumphierte Dastan sensationell! Mit hauchdünnen 0,081 Sekunden Vorsprung verwies er den hochfavorisierten Four Seasons mit Bauyrzhan Murzabayev auf den zweiten Platz. Varley unter Enzo Crublet sicherte sich den dritten Rang und komplettierte damit ein packendes Podium in einer offiziellen Zeit von 2:25,12. Was für ein Auftakt in die Riemer Saisoneröffnung!",
+  "moments": [
+    {
+      "clip_id": "clip_12_pass",
+      "start_seconds": 117.0,
+      "end_seconds": 131.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 120,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3720674,
+          "name": "Abacus",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3722313,
+          "name": "Night Session",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3722310,
+          "name": "Pellegrino",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3712340,
+          "name": "Worrington",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3707023,
+          "name": "Pietra Fortunata",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "In der packenden Schlussphase überholte Abacus mit einem furiosen Antritt Night Session und sicherte sich eine bessere Platzierung.",
+      "ai_hook": "Abacus überholt in Schlussphase!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_08_pass",
+      "start_seconds": 74.0,
+      "end_seconds": 88.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 105,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden",
+        "Mind. ein Top-3-Paar betroffen (+15)",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 12740,
+          "name": "Four Seasons",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3686490,
+          "name": "Varley",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3722310,
+          "name": "Pellegrino",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3712340,
+          "name": "Worrington",
+          "role": null,
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "In der Mittelphase katapultiert sich Four Seasons mit Murzabayev an Varley vorbei, ein wichtiger Rangwechsel in den Top Drei!",
+      "ai_hook": "Four Seasons überholt Varley!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_13_pass",
+      "start_seconds": 125.0,
+      "end_seconds": 139.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 80,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3720674,
+          "name": "Abacus",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3722313,
+          "name": "Night Session",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3722310,
+          "name": "Pellegrino",
+          "role": null,
+          "finish_position": 6
+        }
+      ],
+      "ai_description": "In der Schlussphase überholte Abacus mit einem starken Antritt Night Session und sicherte sich den vierten Platz.",
+      "ai_hook": "Abacus überholt Night Session!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_14_photo_finish",
+      "start_seconds": 138.0,
+      "end_seconds": 158.0,
+      "duration_seconds": 20.0,
+      "primary_type": "photo_finish",
+      "secondary_types": [],
+      "score": 75,
+      "score_breakdown": [
+        "Photo-Finish: Δt 0.081s (Hybrid-Detektor)",
+        "Photo-Finish: Δt = 0.081s zwischen Platz 1 und 2 (Tracking-knapp + Richter-Urteil)",
+        "Intensität 0.46"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3717205,
+          "name": "Dastan",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 12740,
+          "name": "Four Seasons",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3686490,
+          "name": "Varley",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3720674,
+          "name": "Abacus",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3722313,
+          "name": "Night Session",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3722310,
+          "name": "Pellegrino",
+          "role": null,
+          "finish_position": 6
+        }
+      ],
+      "ai_description": "Dastan und Thore Hammer-Hansen triumphieren im Foto-Finish, schlagen Favorit Four Seasons mit 0,081 Sekunden Vorsprung!",
+      "ai_hook": "Dastan schlägt Favorit Four Seasons!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3717205,
+          "name": "Dastan",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 12740,
+          "name": "Four Seasons",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3686490,
+          "name": "Varley",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3720674,
+          "name": "Abacus",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3722313,
+          "name": "Night Session",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3722310,
+          "name": "Pellegrino",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3712340,
+          "name": "Worrington",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3707023,
+          "name": "Pietra Fortunata",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "Dastan mit Thore Hammer-Hansen, der Favorit Four Seasons und Varley explodieren aus den Startboxen – ein fulminanter Auftakt!",
+      "ai_hook": "Explosiver Start! Junge Talente!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_01_pass",
+      "start_seconds": 2.0,
+      "end_seconds": 16.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 12740,
+          "name": "Four Seasons",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3686490,
+          "name": "Varley",
+          "role": "podium",
+          "finish_position": 3
+        }
+      ],
+      "ai_description": "In der Anfangsphase überholte der junge Favorit Four Seasons mit Bauyrzhan Murzabayev gekonnt Varley und Enzo Crublet.",
+      "ai_hook": "Four Seasons zieht vorbei!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

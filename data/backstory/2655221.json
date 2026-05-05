@@ -1,0 +1,502 @@
+{
+  "race_meta": {
+    "race_id": 2655221,
+    "title": "Pattex-Rennen - V4/4",
+    "date": "2026-04-25 16:55:00.000",
+    "track": "Düsseldorf",
+    "distance_m": 2100,
+    "surface": "Grasbahn",
+    "track_condition": "gut bis weich",
+    "race_class": "Agw",
+    "prize_money_eur": 5000.0,
+    "runner_count": 8,
+    "official_finish_time": "2:07,59"
+  },
+  "horses": [
+    {
+      "horse_id": 3572132,
+      "identity": {
+        "name": "Any Moon",
+        "age": 5,
+        "gender": "Wallach",
+        "sire": "Sea The Moon",
+        "dam": "Anatola",
+        "trainer": "Sascha Smrczek",
+        "owner": "Stall ROM",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 7,
+        "starting_number": 1,
+        "win_odds": 3.0,
+        "weight_kg": 59.0,
+        "rider_name": "Matthew Sebastian Johnson"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 8,
+        "wins": 1,
+        "places_top3": 6,
+        "win_rate_pct": 12.5,
+        "place_rate_pct": 75.0,
+        "career_prize_money_eur": 246299.0,
+        "first_career_start": "2024-04-28",
+        "last_win_date": "2024-04-28",
+        "days_since_last_win": 727
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-04-12",
+            "track": "Düsseldorf",
+            "distance_m": 2200,
+            "place": 2,
+            "field_size": 5,
+            "odds": 7.7
+          },
+          {
+            "date": "2025-11-03",
+            "track": "Fontainebleau",
+            "distance_m": 2000,
+            "place": 3,
+            "field_size": 7,
+            "odds": 1.5
+          },
+          {
+            "date": "2025-10-11",
+            "track": "Chantilly",
+            "distance_m": 1900,
+            "place": 3,
+            "field_size": 8,
+            "odds": 6.2
+          },
+          {
+            "date": "2025-03-28",
+            "track": "Compiegne",
+            "distance_m": 2400,
+            "place": 6,
+            "field_size": 13,
+            "odds": 8.0
+          },
+          {
+            "date": "2024-10-26",
+            "track": "Chantilly",
+            "distance_m": 2000,
+            "place": 2,
+            "field_size": 5,
+            "odds": 8.19
+          }
+        ],
+        "form_trend": "improving",
+        "days_since_last_race": 13,
+        "consecutive_top3_count": 3
+      },
+      "specialist": {
+        "this_track_starts": 2,
+        "this_track_top3": 2,
+        "this_track_wins": 0,
+        "this_distance_starts": 6,
+        "this_distance_top3": 5,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Ace of Spades",
+          "opponent_horse_id": 32501,
+          "previous_meetings": 1,
+          "wins_against": 1,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Name Lord",
+          "opponent_horse_id": 3589310,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Sovereign State",
+          "opponent_horse_id": 3161923,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "co_favorite",
+        "hot_streak",
+        "improving_form",
+        "comeback_long_drought",
+        "distance_specialist"
+      ]
+    },
+    {
+      "horse_id": 32501,
+      "identity": {
+        "name": "Ace of Spades",
+        "age": 5,
+        "gender": "Wallach",
+        "sire": "Brametot",
+        "dam": "Absolute Gold",
+        "trainer": "Axel Kleinkorres",
+        "owner": "Stall Comet",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 3,
+        "starting_number": 3,
+        "win_odds": 5.6,
+        "weight_kg": 58.0,
+        "rider_name": "Leon Wolff"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 8,
+        "wins": 2,
+        "places_top3": 5,
+        "win_rate_pct": 25.0,
+        "place_rate_pct": 62.5,
+        "career_prize_money_eur": 110000.0,
+        "first_career_start": "2024-07-14",
+        "last_win_date": "2024-10-31",
+        "days_since_last_win": 541
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-04-12",
+            "track": "Düsseldorf",
+            "distance_m": 2200,
+            "place": 4,
+            "field_size": 5,
+            "odds": 9.9
+          },
+          {
+            "date": "2025-10-12",
+            "track": "Köln",
+            "distance_m": 2200,
+            "place": 6,
+            "field_size": 8,
+            "odds": 3.0
+          },
+          {
+            "date": "2025-09-07",
+            "track": "Baden-Baden",
+            "distance_m": 1800,
+            "place": 3,
+            "field_size": 8,
+            "odds": 5.0
+          },
+          {
+            "date": "2024-10-31",
+            "track": "Halle",
+            "distance_m": 2200,
+            "place": 1,
+            "field_size": 12,
+            "odds": 5.5
+          },
+          {
+            "date": "2024-09-22",
+            "track": "Köln",
+            "distance_m": 2200,
+            "place": 1,
+            "field_size": 9,
+            "odds": 3.8
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 13,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 1,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 5,
+        "this_distance_top3": 2,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Any Moon",
+          "opponent_horse_id": 3572132,
+          "previous_meetings": 1,
+          "wins_against": 0,
+          "losses_against": 1
+        },
+        {
+          "opponent_name": "Name Lord",
+          "opponent_horse_id": 3589310,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Sovereign State",
+          "opponent_horse_id": 3161923,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "declining_form",
+        "comeback_long_drought",
+        "distance_specialist"
+      ]
+    },
+    {
+      "horse_id": 3589310,
+      "identity": {
+        "name": "Name Lord",
+        "age": 4,
+        "gender": "Hengst",
+        "sire": "Lord of England",
+        "dam": "Near Dam",
+        "trainer": "Waldemar Hickst",
+        "owner": "Gestüt Wittekindshof",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 2,
+        "starting_number": 2,
+        "win_odds": 3.3,
+        "weight_kg": 58.5,
+        "rider_name": "Michal Abik"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 9,
+        "wins": 1,
+        "places_top3": 3,
+        "win_rate_pct": 11.1,
+        "place_rate_pct": 33.3,
+        "career_prize_money_eur": 1075000.0,
+        "first_career_start": "2024-06-30",
+        "last_win_date": "2024-06-30",
+        "days_since_last_win": 664
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-11-16",
+            "track": "Mailand",
+            "distance_m": 2200,
+            "place": 7,
+            "field_size": 11,
+            "odds": null
+          },
+          {
+            "date": "2025-10-19",
+            "track": "Baden-Baden",
+            "distance_m": 2400,
+            "place": 4,
+            "field_size": 8,
+            "odds": 12.6
+          },
+          {
+            "date": "2025-07-06",
+            "track": "Hamburg",
+            "distance_m": 2400,
+            "place": 7,
+            "field_size": 17,
+            "odds": 57.0
+          },
+          {
+            "date": "2025-05-25",
+            "track": "Düsseldorf",
+            "distance_m": 2200,
+            "place": 2,
+            "field_size": 9,
+            "odds": 14.7
+          },
+          {
+            "date": "2025-04-27",
+            "track": "Krefeld",
+            "distance_m": 1700,
+            "place": 4,
+            "field_size": 9,
+            "odds": 16.0
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 160,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 1,
+        "this_track_top3": 1,
+        "this_track_wins": 0,
+        "this_distance_starts": 2,
+        "this_distance_top3": 1,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Any Moon",
+          "opponent_horse_id": 3572132,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Ace of Spades",
+          "opponent_horse_id": 32501,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Sovereign State",
+          "opponent_horse_id": 3161923,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "co_favorite",
+        "declining_form",
+        "comeback_long_drought"
+      ]
+    },
+    {
+      "horse_id": 3161923,
+      "identity": {
+        "name": "Sovereign State",
+        "age": 9,
+        "gender": "Wallach",
+        "sire": "Soldier Hollow",
+        "dam": "Sine Tempore",
+        "trainer": "Yasmin Almenräder",
+        "owner": "Frank Schmickler",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 4,
+        "starting_number": 5,
+        "win_odds": 9.6,
+        "weight_kg": 57.0,
+        "rider_name": "Nina Baltromei"
+      },
+      "finish_position": 5,
+      "role": "notable_veteran",
+      "career": {
+        "total_starts": 46,
+        "wins": 6,
+        "places_top3": 22,
+        "win_rate_pct": 13.0,
+        "place_rate_pct": 47.8,
+        "career_prize_money_eur": 905300.0,
+        "first_career_start": "2019-08-24",
+        "last_win_date": "2024-10-13",
+        "days_since_last_win": 559
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-09-07",
+            "track": "Baden-Baden",
+            "distance_m": 2200,
+            "place": 10,
+            "field_size": 10,
+            "odds": 10.7
+          },
+          {
+            "date": "2025-08-10",
+            "track": "Hoppegarten",
+            "distance_m": 1800,
+            "place": 5,
+            "field_size": 12,
+            "odds": 19.8
+          },
+          {
+            "date": "2025-06-20",
+            "track": "Hannover",
+            "distance_m": 2800,
+            "place": 3,
+            "field_size": 7,
+            "odds": 7.6
+          },
+          {
+            "date": "2025-06-09",
+            "track": "Köln",
+            "distance_m": 2200,
+            "place": 3,
+            "field_size": 5,
+            "odds": 1.9
+          },
+          {
+            "date": "2025-05-04",
+            "track": "Köln",
+            "distance_m": 2400,
+            "place": 2,
+            "field_size": 6,
+            "odds": 8.0
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 230,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 10,
+        "this_track_top3": 6,
+        "this_track_wins": 2,
+        "this_distance_starts": 19,
+        "this_distance_top3": 9,
+        "is_track_specialist": true,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Any Moon",
+          "opponent_horse_id": 3572132,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Ace of Spades",
+          "opponent_horse_id": 32501,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Name Lord",
+          "opponent_horse_id": 3589310,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "declining_form",
+        "comeback_long_drought",
+        "track_specialist",
+        "distance_specialist",
+        "veteran"
+      ]
+    }
+  ],
+  "race_storylines": [],
+  "suggested_narratives": [
+    {
+      "angle": "comeback",
+      "headline": "Nach langer Durststrecke: Any Moon ist zurück",
+      "supporting_data": [
+        "days_since_last_win: 727",
+        "last_win_date: 2024-04-28"
+      ]
+    }
+  ]
+}

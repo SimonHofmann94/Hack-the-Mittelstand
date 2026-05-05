@@ -1,0 +1,285 @@
+{
+  "race_id": 2655217,
+  "race_narrative": "Das Pritt-Rennen auf der Düsseldorfer Grasbahn, bei gut bis weichen Bedingungen über 1600 Meter, versprach im Ausgleich III von Beginn an Hochspannung. Der hochgehandelte Favorit Freigeist unter Rene Piechulek zeigte sich in bestechender Frühform und katapultierte sich aus den Boxen, legte einen perfekten Start hin. Dicht auf seinen Fersen folgten die Außenseiter Apocalyx mit Sean Byrne und Königin Marika unter Benjamin Marie, die ebenfalls einen guten Auftakt ins Rennen fanden.\nSchon früh im Rennen demonstrierte Freigeist seine Klasse: Nach nur wenigen Sekunden überflügelte er Apocalyx und setzte sich an die Spitze. Wenig später lieferte er sich mit Königin Marika einen packenden Dreifach-Pass, wobei er seine Position festigte und das Tempo diktierte. Während der Mittelphase des Rennens, als die Spannung spürbar anstieg, zündete Freigeist mit Rene Piechulek den Turbo. Er stürmte unwiderstehlich an Apocalyx vorbei und übernahm die alleinige Führung, ein wahrer Führungswechsel, der das Feld neu ordnete und die Konkurrenz unter Druck setzte.\nIm Schlussabschnitt startete Freigeist eine unwiderstehliche Aufholjagd, überrannte die verbliebene Konkurrenz und sicherte sich den ersten Platz mit beeindruckender Manier. Nach einer langen Durststrecke stürmten Freigeist und Rene Piechulek im Zieleinlauf zum verdienten Sieg in einer offiziellen Zeit von 1:35,53! Apocalyx mit Sean Byrne kämpfte sich tapfer auf den zweiten Platz, während Königin Marika unter Benjamin Marie den dritten Rang verteidigte und damit ebenfalls eine starke Leistung nach einer eigenen Durststrecke zeigte.",
+  "moments": [
+    {
+      "clip_id": "clip_11_pass",
+      "start_seconds": 70.83,
+      "end_seconds": 84.83,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [
+        "closing_run"
+      ],
+      "score": 155,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Aufholjagd: 4 Ränge gutgemacht",
+        "Ankunft auf Platz 1 (+20)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3585060,
+          "name": "Freigeist",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3602290,
+          "name": "Königin Marika",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3660544,
+          "name": "Keep Smiling",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3396599,
+          "name": "Crocus",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3602292,
+          "name": "Kane Ore",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3612883,
+          "name": "Miss Hollywood",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "Freigeist und Rene Piechulek starteten im Schlussabschnitt eine unwiderstehliche Aufholjagd, überrannten die Konkurrenz und sicherten sich den ersten Platz!",
+      "ai_hook": "Freigeist stürmt zum Sieg!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_12_pass",
+      "start_seconds": 79.0,
+      "end_seconds": 93.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 95,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3585060,
+          "name": "Freigeist",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3666856,
+          "name": "Apocalyx",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3712619,
+          "name": "Pivotal Affair",
+          "role": null,
+          "finish_position": 4
+        }
+      ],
+      "ai_description": "Freigeist mit Rene Piechulek stürmte in der Mittelphase an Apocalyx vorbei und übernahm die Spitze, ein echter Führungswechsel!",
+      "ai_hook": "Freigeist übernimmt Führung!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_14_finish",
+      "start_seconds": 88.0,
+      "end_seconds": 110.0,
+      "duration_seconds": 22.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3585060,
+          "name": "Freigeist",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3666856,
+          "name": "Apocalyx",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3602290,
+          "name": "Königin Marika",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3712619,
+          "name": "Pivotal Affair",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3660544,
+          "name": "Keep Smiling",
+          "role": null,
+          "finish_position": 5
+        }
+      ],
+      "ai_description": "Freigeist und Rene Piechulek stürmen nach langer Durststrecke zum Sieg im Zieleinlauf, Apocalyx sichert sich Platz zwei!",
+      "ai_hook": "Freigeist siegt! Comeback geglückt!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3585060,
+          "name": "Freigeist",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3666856,
+          "name": "Apocalyx",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3602290,
+          "name": "Königin Marika",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3712619,
+          "name": "Pivotal Affair",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3660544,
+          "name": "Keep Smiling",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3396599,
+          "name": "Crocus",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3602292,
+          "name": "Kane Ore",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3612883,
+          "name": "Miss Hollywood",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "Perfekter Start für Freigeist und Rene Piechulek! Der Favorit sprintet energisch aus den Boxen, Apocalyx und Königin Marika folgen dicht.",
+      "ai_hook": "Freigeist explodiert aus Boxen!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_01_pass",
+      "start_seconds": 2.0,
+      "end_seconds": 16.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3585060,
+          "name": "Freigeist",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3666856,
+          "name": "Apocalyx",
+          "role": "podium",
+          "finish_position": 2
+        }
+      ],
+      "ai_description": "Früh im Rennen überflügelt Favorit Freigeist mit Rene Piechulek den Außenseiter Apocalyx und Sean Byrne in einem spannenden Rangwechsel!",
+      "ai_hook": "Freigeist überflügelt Apocalyx!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_02_pass",
+      "start_seconds": 16.67,
+      "end_seconds": 30.67,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (3 Paar-Pässe gleichzeitig)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3585060,
+          "name": "Freigeist",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3602290,
+          "name": "Königin Marika",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3712619,
+          "name": "Pivotal Affair",
+          "role": null,
+          "finish_position": 4
+        }
+      ],
+      "ai_description": "Freigeist mit Rene Piechulek und Königin Marika lieferten sich früh einen packenden Dreifach-Pass.",
+      "ai_hook": "Freigeist, Königin Marika, Dreifach-Pass!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

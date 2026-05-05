@@ -1,0 +1,372 @@
+{
+  "race_id": 2652580,
+  "race_narrative": "Der Preis der MIG Fonds, ein Ausgleich III über 1400 Meter auf der gut bis stellenweise weichen Grasbahn in München-Riem, versprach von Beginn an Hochspannung. Pünktlich zum Rennstart legten Garfield unter Lilli-Marie Engels und Amazing Luna mit Esentur Turganaaly Uulu einen fulminanten Antritt hin, der das Feld sofort in Bewegung brachte. Schon in der Anfangsphase wirbelten Amazing Luna und Otjiwarongo das Feld gehörig durcheinander, mit mehreren packenden Rangwechseln, die die Zuschauer in Atem hielten.\n\nDie Mittelphase explodierte förmlich, als Garfield und Otjiwarongo das Tempo anzogen und mit sieben spektakulären Rangwechseln die gesamte Ordnung des Feldes neu definierten. Es war ein ständiges Auf und Ab, ein Kampf um jede Position, der die Spannung ins Unermessliche trieb. Doch der wahre Höhepunkt sollte erst noch folgen: Im Schlussabschnitt zündete Garfield unter der entschlossenen Lilli-Marie Engels den Turbo, stürmte sensationell durchs Feld und überflügelte zehn Konkurrenten in einem unwiderstehlichen Schlussspurt.\n\nDieser unglaubliche Lauf führte Garfield unwiderstehlich zum Sieg in einer Zeit von 1:25,65 Minuten. Amazing Luna, die unter Esentur Turganaaly Uulu stets eine gute Figur machte, sicherte sich nach hartem Kampf den zweiten Platz. Den dritten Rang erkämpfte sich der Außenseiter Otjiwarongo mit Elodie Marie Palau Teruel, der ebenfalls eine bemerkenswerte Leistung zeigte und das Podium komplettierte. Ein wirklich packendes Rennen, das bis zur letzten Länge für Faszination sorgte!",
+  "moments": [
+    {
+      "clip_id": "clip_12_closing_run",
+      "start_seconds": 60.75,
+      "end_seconds": 74.75,
+      "duration_seconds": 14.0,
+      "primary_type": "closing_run",
+      "secondary_types": [
+        "pass"
+      ],
+      "score": 200,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (6 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Aufholjagd: 10 Ränge gutgemacht",
+        "Ankunft auf Platz 1 (+20)",
+        "Aufholjagd: 6 Ränge gutgemacht",
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Ankunft auf Platz 3 (+20)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3693776,
+          "name": "Garfield",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3523189,
+          "name": "Amazing Luna",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3577235,
+          "name": "Otjiwarongo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3161921,
+          "name": "Planteur's Whiskey",
+          "role": "notable_veteran",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3443577,
+          "name": "Son Gual",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3517985,
+          "name": "Storm Kodi",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3600146,
+          "name": "Cyanea",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3591208,
+          "name": "Vamos a Marte",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3658412,
+          "name": "Aspen Belle",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3618542,
+          "name": "Adar",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3615301,
+          "name": "Cleopatra Al Gunay",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "Garfield stürmt unter Lilli-Marie Engels im Schlussabschnitt sensationell durchs Feld, überflügelt zehn Konkurrenten und holt den Sieg!",
+      "ai_hook": "Garfield: Sensationeller Schlussspurt!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_01_pass",
+      "start_seconds": 9.0,
+      "end_seconds": 23.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 135,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Mind. ein Top-3-Paar betroffen (+15)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden",
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3523189,
+          "name": "Amazing Luna",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3577235,
+          "name": "Otjiwarongo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3443577,
+          "name": "Son Gual",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3600146,
+          "name": "Cyanea",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3591208,
+          "name": "Vamos a Marte",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3658412,
+          "name": "Aspen Belle",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "In der Anfangsphase wirbeln Amazing Luna und Otjiwarongo das Feld durcheinander, mit mehreren packenden Rangwechseln.",
+      "ai_hook": "Frühe Rangwechsel: Luna & Otjiwarongo!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_15_pass",
+      "start_seconds": 76.0,
+      "end_seconds": 90.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 80,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3600146,
+          "name": "Cyanea",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3591208,
+          "name": "Vamos a Marte",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3618542,
+          "name": "Adar",
+          "role": null,
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "Spektakulärer Rangwechsel im Schlussabschnitt! Cyanea zieht mit beeindruckender Kraft an Vamos a Marte vorbei und verbessert ihre Position.",
+      "ai_hook": "Cyanea überholt Vamos a Marte!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_11_pass",
+      "start_seconds": 56.71,
+      "end_seconds": 70.71,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (7 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3693776,
+          "name": "Garfield",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3577235,
+          "name": "Otjiwarongo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3161921,
+          "name": "Planteur's Whiskey",
+          "role": "notable_veteran",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3600146,
+          "name": "Cyanea",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3658412,
+          "name": "Aspen Belle",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3615301,
+          "name": "Cleopatra Al Gunay",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "Die Mittelphase explodierte: Garfield und Otjiwarongo zündeten sieben Rangwechsel, die das Feld komplett neu ordneten!",
+      "ai_hook": "Sieben Rangwechsel! Wahnsinn!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_16_finish",
+      "start_seconds": 77.0,
+      "end_seconds": 97.0,
+      "duration_seconds": 20.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3693776,
+          "name": "Garfield",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3523189,
+          "name": "Amazing Luna",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3577235,
+          "name": "Otjiwarongo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3161921,
+          "name": "Planteur's Whiskey",
+          "role": "notable_veteran",
+          "finish_position": 4
+        }
+      ],
+      "ai_description": "Garfield mit Lilli-Marie Engels stürmt im Zieleinlauf unwiderstehlich zum Sieg, Amazing Luna und Otjiwarongo folgen auf den Plätzen.",
+      "ai_hook": "Garfield siegt! Engels jubelt!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3693776,
+          "name": "Garfield",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3523189,
+          "name": "Amazing Luna",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3577235,
+          "name": "Otjiwarongo",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3161921,
+          "name": "Planteur's Whiskey",
+          "role": "notable_veteran",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3443577,
+          "name": "Son Gual",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3517985,
+          "name": "Storm Kodi",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3600146,
+          "name": "Cyanea",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3591208,
+          "name": "Vamos a Marte",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3658412,
+          "name": "Aspen Belle",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3618542,
+          "name": "Adar",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3615301,
+          "name": "Cleopatra Al Gunay",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "Renn-Start! Garfield mit Lilli-Marie Engels und Amazing Luna unter Esentur Turganaaly Uulu legen einen fulminanten Antritt hin.",
+      "ai_hook": "Garfield und Luna, Blitzstart!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

@@ -1,0 +1,328 @@
+{
+  "race_id": 2652577,
+  "race_narrative": "Ein spannender Auftakt zur V4-Wette in München-Riem über 2000 Meter auf einer gut bis weichen Grasbahn! Die Startboxen öffneten sich, und sofort legten Coletta, Sullyvan und Minuty einen explosiven Antritt hin, das Feld lag dicht beisammen. Doch schon in der frühen Phase wirbelte Bertrand Flandrin auf Coletta das Feld auf, setzte sich mit einem rasanten Manöver an Sullyvan und weiteren Konkurrenten vorbei und nahm eine vielversprechende Position ein.\nWährend Coletta an der Spitze oder in der Spitzengruppe ihre Position hielt, zeigte Minuty unter Rene Piechulek in der Mittelphase eine beeindruckende Vorstellung. Mit starker Form gelang ihm ein packender Doppel-Rangwechsel, kurz darauf zog er mit einem explosiven Antritt an mehreren Kontrahenten vorbei und verbesserte seine Ausgangslage für das Finale deutlich.\nAls es auf die Zielgerade ging, zündeten Minuty und Rene Piechulek noch einmal den Turbo und stürmten mit einem fulminanten Schlussspurt an drei Konkurrenten vorbei auf den dritten Platz. Doch der Tag gehörte Coletta! Die vierjährige Stute, die zuvor als Maiden galt und deren Form als rückläufig beschrieben wurde, zeigte unter Bertrand Flandrin im Zieleinlauf eine unwiderstehliche Leistung und sicherte sich in einer Zeit von 2:14,43 ihren hochverdienten ersten Sieg. Der Mitfavorit Sullyvan mit Sibylle Vogt musste sich nach hartem Kampf mit dem zweiten Platz begnügen.",
+  "moments": [
+    {
+      "clip_id": "clip_23_closing_run",
+      "start_seconds": 109.22,
+      "end_seconds": 123.22,
+      "duration_seconds": 14.0,
+      "primary_type": "closing_run",
+      "secondary_types": [
+        "pass"
+      ],
+      "score": 140,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (3 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Aufholjagd: 4 Ränge gutgemacht",
+        "Ankunft auf Platz 3 (+20)",
+        "Aufholjagd: 3 Ränge gutgemacht"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3712622,
+          "name": "Minuty",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3621656,
+          "name": "Scarlett Sunshine",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3678237,
+          "name": "Calamour",
+          "role": null,
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "Minuty und Rene Piechulek zündeten in der Schlussphase den Turbo, überholten drei Konkurrenten gleichzeitig und stürmten auf Platz drei!",
+      "ai_hook": "Minuty: Spektakuläre Aufholjagd!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_12_pass",
+      "start_seconds": 59.0,
+      "end_seconds": 73.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3712622,
+          "name": "Minuty",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3649866,
+          "name": "Amazing Anna",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3621656,
+          "name": "Scarlett Sunshine",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3655091,
+          "name": "Behruz",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3624025,
+          "name": "Valanco",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3758395,
+          "name": "Pepperfly",
+          "role": "notable_debut",
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Rene Piechulek auf Minuty zeigte in der Mittelphase eine starke Form und überholte in einem packenden Doppel-Rangwechsel!",
+      "ai_hook": "Minuty: Doppel-Überholmanöver!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_13_pass",
+      "start_seconds": 64.0,
+      "end_seconds": 78.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3712622,
+          "name": "Minuty",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3621656,
+          "name": "Scarlett Sunshine",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3655091,
+          "name": "Behruz",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3624025,
+          "name": "Valanco",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "In der Mittelphase zieht Minuty unter Rene Piechulek mit starkem Antritt an mehreren Konkurrenten vorbei und verbessert seine Position deutlich.",
+      "ai_hook": "Minuty zieht vorbei!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_27_finish",
+      "start_seconds": 126.0,
+      "end_seconds": 146.0,
+      "duration_seconds": 20.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3660564,
+          "name": "Coletta",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3668404,
+          "name": "Sullyvan",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3712622,
+          "name": "Minuty",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3649866,
+          "name": "Amazing Anna",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3621656,
+          "name": "Scarlett Sunshine",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3655091,
+          "name": "Behruz",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3752471,
+          "name": "Golden May",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3624025,
+          "name": "Valanco",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "Coletta und Bertrand Flandrin stürmen im Zieleinlauf unwiderstehlich zum Maiden-Sieg, Sullyvan und Sibylle Vogt auf Platz zwei verwiesen!",
+      "ai_hook": "Coletta! Maiden-Sieg! Flandrin jubelt!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3660564,
+          "name": "Coletta",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3668404,
+          "name": "Sullyvan",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3712622,
+          "name": "Minuty",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3649866,
+          "name": "Amazing Anna",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3621656,
+          "name": "Scarlett Sunshine",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3655091,
+          "name": "Behruz",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3752471,
+          "name": "Golden May",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3624025,
+          "name": "Valanco",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3758395,
+          "name": "Pepperfly",
+          "role": "notable_debut",
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3678237,
+          "name": "Calamour",
+          "role": null,
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "Die Startboxen öffnen sich! Coletta, Sullyvan und Minuty legen einen explosiven Antritt hin, das Feld ist dicht beisammen.",
+      "ai_hook": "Explosiver Start! Wer führt?",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_01_pass",
+      "start_seconds": 4.5,
+      "end_seconds": 18.5,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3660564,
+          "name": "Coletta",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3668404,
+          "name": "Sullyvan",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3649866,
+          "name": "Amazing Anna",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3752471,
+          "name": "Golden May",
+          "role": null,
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "Frühe Phase: Bertrand Flandrin auf Coletta wirbelt das Feld auf, überholt Sullyvan und andere in einem rasanten Manöver.",
+      "ai_hook": "Coletta überholt Favorit Sullyvan!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

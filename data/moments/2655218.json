@@ -1,0 +1,324 @@
+{
+  "race_id": 2655218,
+  "race_narrative": "Der Henkel-Stutenpreis in Düsseldorf auf der 1600 Meter langen Grasbahn, die sich als gut bis weich präsentierte, versprach von Beginn an Hochspannung. Und die Stuten enttäuschten nicht! Aus den Startboxen preschte die Co-Favoritin Indifferente unter Hugo Journiac blitzschnell nach vorne, setzte sich sofort an die Spitze des Feldes und diktierte das Tempo. Gleich dahinter positionierten sich Moonlabel und Starlit Destiny, die ebenfalls einen guten Start erwischten und sich in Lauerstellung befanden. Journiac katapultierte Indifferente in der Anfangsphase geschickt nach vorne, was das Feld frühzeitig neu ordnete und die Konkurrenz vor eine erste Herausforderung stellte.\nIn der Mittelphase des Rennens zeigte sich das Feld lebendig. Fine Bubbles konnte sich an Believe in Me vorbeischieben, während Plain Vanilla ebenfalls einen beherzten Angriff startete und Alsterperle hinter sich ließ, um den Anschluss an die Spitzengruppe zu halten. Doch das eigentliche Spektakel spielte sich im Schlussabschnitt ab: Starlit Destiny, geritten von Ioritz Mendizabal, startete einen unwiderstehlichen Schlussspurt. Das junge Talent überrollte gleich drei Konkurrenten auf einmal und stürmte mit beeindruckender Dynamik auf den dritten Rang vor, ein Manöver, das die Zuschauer begeisterte und die Entscheidung um die Plätze noch einmal spannend machte.\nAuf der Zielgeraden gab es dann kein Halten mehr für die brillante Indifferente. Hugo Journiac ritt die talentierte Stute souverän und sicherte sich einen überlegenen Sieg im Henkel-Stutenpreis. Doch die Überraschung des Rennens war zweifellos Moonlabel. Unter Dorian Provost zeigte die Außenseiterin eine herausragende Leistung und kämpfte sich mit verbesserter Form auf einen sensationellen zweiten Platz vor, der die Wettquoten ordentlich durcheinanderwirbelte. Starlit Destiny und Ioritz Mendizabal verteidigten ihren hart erkämpften dritten Platz bravourös und komplettierten damit das Podium in einer offiziellen Zielzeit von 1:36,38. Ein packendes Rennen, das in Düsseldorf für Furore sorgte!",
+  "moments": [
+    {
+      "clip_id": "clip_13_closing_run",
+      "start_seconds": 70.56,
+      "end_seconds": 84.56,
+      "duration_seconds": 14.0,
+      "primary_type": "closing_run",
+      "secondary_types": [
+        "pass"
+      ],
+      "score": 155,
+      "score_breakdown": [
+        "Aufholjagd: 5 Ränge gutgemacht",
+        "Aufholjagd: 5 Ränge gutgemacht",
+        "Ankunft auf Platz 3 (+20)",
+        "Mehrfacher Rangwechsel (3 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759979,
+          "name": "Indifferente",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3759980,
+          "name": "Moonlabel",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3759981,
+          "name": "Starlit Destiny",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3712341,
+          "name": "Aida",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3681433,
+          "name": "Alsterperle",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "Starlit Destiny und Ioritz Mendizabal im Schlussabschnitt: Sie überrollen drei Konkurrenten gleichzeitig und stürmen auf Platz drei!",
+      "ai_hook": "Starlit Destiny: Dreifach-Pass!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_08_pass",
+      "start_seconds": 46.0,
+      "end_seconds": 60.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 90,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3690714,
+          "name": "Fine Bubbles",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3702259,
+          "name": "Believe in Me",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3712618,
+          "name": "Plain Vanilla",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3681433,
+          "name": "Alsterperle",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "Packender Rangwechsel in der Mittelphase: Fine Bubbles zog an Believe in Me vorbei, und auch Plain Vanilla überholte Alsterperle!",
+      "ai_hook": "Fine Bubbles zieht vorbei!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_04_pass",
+      "start_seconds": 19.0,
+      "end_seconds": 33.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759979,
+          "name": "Indifferente",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3712618,
+          "name": "Plain Vanilla",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3714883,
+          "name": "Fast Angel",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Hugo Journiac katapultiert Indifferente in der Anfangsphase nach vorne, ein früher Rangwechsel, der das Feld neu ordnet.",
+      "ai_hook": "Blitzstart von Indifferente!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_07_pass",
+      "start_seconds": 39.0,
+      "end_seconds": 53.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3690714,
+          "name": "Fine Bubbles",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3702259,
+          "name": "Believe in Me",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3712618,
+          "name": "Plain Vanilla",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3681433,
+          "name": "Alsterperle",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "Mittelphase: Fine Bubbles überholt Believe in Me, während Plain Vanilla und Alsterperle den Anschluss halten müssen.",
+      "ai_hook": "Fine Bubbles überholt Believe!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_17_finish",
+      "start_seconds": 88.0,
+      "end_seconds": 107.0,
+      "duration_seconds": 19.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759979,
+          "name": "Indifferente",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3759980,
+          "name": "Moonlabel",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3759981,
+          "name": "Starlit Destiny",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3712341,
+          "name": "Aida",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3690714,
+          "name": "Fine Bubbles",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3702259,
+          "name": "Believe in Me",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3712618,
+          "name": "Plain Vanilla",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3681433,
+          "name": "Alsterperle",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3714883,
+          "name": "Fast Angel",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Indifferente und Hugo Journiac sichern sich überlegen den Sieg im Zieleinlauf, Moonlabel überrascht mit einem starken zweiten Platz!",
+      "ai_hook": "Indifferente siegt! Journiac glänzt!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3759979,
+          "name": "Indifferente",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3759980,
+          "name": "Moonlabel",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3759981,
+          "name": "Starlit Destiny",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3712341,
+          "name": "Aida",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3690714,
+          "name": "Fine Bubbles",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3702259,
+          "name": "Believe in Me",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3712618,
+          "name": "Plain Vanilla",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3681433,
+          "name": "Alsterperle",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3714883,
+          "name": "Fast Angel",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Ein blitzschneller Start! Favoritin Indifferente mit Hugo Journiac prescht aus den Boxen, gefolgt von Moonlabel und Starlit Destiny.",
+      "ai_hook": "Blitzstart! Indifferente führt!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

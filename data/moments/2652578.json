@@ -1,0 +1,294 @@
+{
+  "race_id": 2652578,
+  "race_narrative": "Der \"Preis vom Golf Club Riem - V4/2\" auf der 2000 Meter langen Grasbahn in Munchen-Riem, bei guten, stellenweise gut bis weichen Bedingungen, versprach von Beginn an Spannung. Aus den Startboxen schoss Archie mit Rene Piechulek energisch vorweg, dicht gefolgt vom Mitfavoriten Self Solution unter Benjamin Marie und dem ebenfalls gut gestarteten Nordstar mit Esentur Turganaaly Uulu. Das Feld fand schnell seine Ordnung, und die Zuschauer erwarteten gespannt, welche Pferde in der Mittelphase die Initiative ergreifen würden. Während sich Free Lips mit Bauyrzhan Murzabayev in der Mittelphase energisch an New Diamond vorbeischob, blieben die Augen auf die Spitzenpferde gerichtet. Archie, der zuletzt mit nachlassender Form zu kämpfen hatte, hielt sich im vorderen Bereich, doch Self Solution lauerte stets in Schlagdistanz. Der wahre Kampf entbrannte jedoch erst auf der Zielgeraden. In der Schlussphase zeigte Archie, geritten von einem entschlossenen Rene Piechulek, einen unglaublichen Kampfgeist. In einem packenden Dreifach-Rangwechsel zog er an Self Solution und weiteren Rivalen vorbei, was die Menge in Riem zum Toben brachte. Mit einem fulminanten Endspurt überflügelte Archie im allerletzten Moment den Favoriten Self Solution und Benjamin Marie, die sich bis dahin bravourös geschlagen hatten. Es war ein Comeback, das niemand so recht erwartet hatte, und Archie stürmte in einer offiziellen Zeit von 2:10,93 zum Sieg, ließ Self Solution knapp hinter sich. Den dritten Platz sicherte sich Nordstar, der ebenfalls eine solide Leistung zeigte. Ein triumphaler Sieg für Archie und Rene Piechulek, der bewies, dass man ein Pferd mit nachlassender Form niemals abschreiben sollte!",
+  "moments": [
+    {
+      "clip_id": "clip_10_pass",
+      "start_seconds": 89.0,
+      "end_seconds": 103.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 80,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3363997,
+          "name": "New Diamond",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3171467,
+          "name": "Free Lips",
+          "role": "notable_veteran",
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3661671,
+          "name": "Lorella",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3417116,
+          "name": "Aggenstein",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "In der Mittelphase zieht Bauyrzhan Murzabayev mit Free Lips energisch an New Diamond vorbei und verbessert seine Position.",
+      "ai_hook": "Murzabayevs Free Lips greift an!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_14_closing_run",
+      "start_seconds": 107.0,
+      "end_seconds": 121.0,
+      "duration_seconds": 14.0,
+      "primary_type": "closing_run",
+      "secondary_types": [
+        "pass"
+      ],
+      "score": 80,
+      "score_breakdown": [
+        "Aufholjagd: 3 Ränge gutgemacht",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3311483,
+          "name": "Leon",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3171467,
+          "name": "Free Lips",
+          "role": "notable_veteran",
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "Free Lips startete unter Murzabayev in der Schlussphase eine Aufholjagd, machte drei Ränge gut und überholte Leon.",
+      "ai_hook": "Free Lips: Starke Aufholjagd!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_12_pass",
+      "start_seconds": 98.0,
+      "end_seconds": 112.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3447674,
+          "name": "Archie",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3535155,
+          "name": "Self Solution",
+          "role": "podium",
+          "finish_position": 2
+        }
+      ],
+      "ai_description": "Was für ein Schlussspurt! Archie mit Rene Piechulek überflügelt im letzten Moment den Favoriten Self Solution und Benjamin Marie für den Sieg!",
+      "ai_hook": "Comeback-Sieg für Archie!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_13_pass",
+      "start_seconds": 103.67,
+      "end_seconds": 117.67,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (3 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3447674,
+          "name": "Archie",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3535155,
+          "name": "Self Solution",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3311483,
+          "name": "Leon",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3171467,
+          "name": "Free Lips",
+          "role": "notable_veteran",
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3661671,
+          "name": "Lorella",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "In der Schlussphase zog Archie mit Rene Piechulek in einem packenden Dreifach-Rangwechsel an Self Solution und Rivalen vorbei!",
+      "ai_hook": "Piechulek und Archie: Dreifach-Pass!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_16_finish",
+      "start_seconds": 122.0,
+      "end_seconds": 143.0,
+      "duration_seconds": 21.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3447674,
+          "name": "Archie",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3535155,
+          "name": "Self Solution",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3606614,
+          "name": "Nordstar",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3305759,
+          "name": "Woody Wood",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3363997,
+          "name": "New Diamond",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3311483,
+          "name": "Leon",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3171467,
+          "name": "Free Lips",
+          "role": "notable_veteran",
+          "finish_position": 7
+        }
+      ],
+      "ai_description": "Archie, geritten von Rene Piechulek, stürmt mit einem unglaublichen Endspurt zum Sieg und lässt Self Solution hinter sich.",
+      "ai_hook": "Archie gewinnt! Comeback-Sieg!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3447674,
+          "name": "Archie",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3535155,
+          "name": "Self Solution",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3606614,
+          "name": "Nordstar",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3305759,
+          "name": "Woody Wood",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3363997,
+          "name": "New Diamond",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3311483,
+          "name": "Leon",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3171467,
+          "name": "Free Lips",
+          "role": "notable_veteran",
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3661671,
+          "name": "Lorella",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3417116,
+          "name": "Aggenstein",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Die Startboxen öffnen sich! Archie mit Rene Piechulek schießt vorweg, Self Solution und Nordstar nehmen energisch die Verfolgung auf.",
+      "ai_hook": "Archie: Blitzstart aus Boxen!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

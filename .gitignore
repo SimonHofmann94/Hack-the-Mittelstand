@@ -1,6 +1,10 @@
 # Raw data — never commit (931MB+ video, tracking, CSVs)
+# (mit und ohne Trailing-Slash, damit auch Symlinks erfasst werden)
+Daten
 Daten/
+data/raw
 data/raw/
+data/raw_*_backup/
 *.mp4
 *.mov
 *.mkv

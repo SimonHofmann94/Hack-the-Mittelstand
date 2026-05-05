@@ -1,0 +1,378 @@
+{
+  "race_id": 2655220,
+  "race_narrative": "Was für ein Spektakel beim Schauma-Rennen in Düsseldorf! Auf der gut bis weichen Grasbahn über 1700 Meter öffneten sich die Startboxen, und sofort preschte Willy Campbell unter Nina Baltromei energisch nach vorne. Dicht dahinter lauerte der spätere Sieger Westwood mit David Liska, der zunächst eine abwartende Position einnahm. In der Anfangsphase wirbelte das Feld mächtig durcheinander, mit mehrfachen Rangwechseln, in denen besonders Willy Campbell und auch Arctica Spirit, geritten von Esentur Turganaaly Uulu, involviert waren, als dieser früh an Done Decision und Tough Tom vorbeizog und sich eine gute Ausgangsposition sicherte.\n\nAls sich das Rennen dem Schlussviertel näherte, zeigte Willy Campbell, der als Mitfavorit gehandelt wurde, eine fulminante Aufholjagd. Nina Baltromei trieb ihren Schützling an, und sie überholten gleich drei Konkurrenten auf einmal, stürmten entschlossen auf Platz zwei vor. Doch auch Arctica Spirit hielt sich wacker und lieferte sich in der Schlussphase einen packenden Mehrfach-Rangwechsel mit Willy Campbell um die vorderen Plätze, was die Spannung für die Zuschauer ins Unermessliche steigerte.\n\nDoch dann kam der Moment von Westwood! Nach einer langen Durststrecke und als Distanzspezialist bekannt, mobilisierte David Liska auf den letzten Metern die letzten Reserven seines vierjährigen Hengstes. Westwood, der aus dem Mittelfeld kommend stets lauerte, explodierte förmlich auf der Zielgeraden und stürmte unwiderstehlich zum Sieg. Er ließ den tapfer kämpfenden Willy Campbell im spannenden Zieleinlauf knapp hinter sich, während Arctica Spirit mit Esentur Turganaaly Uulu einen verdienten dritten Platz belegte. Eine beeindruckende Leistung von Westwood, der mit einer Zeit von 1:43,59 Minuten das 13.000 Euro dotierte Ausgleich II-Rennen für sich entschied und seine Durststrecke eindrucksvoll beendete!",
+  "moments": [
+    {
+      "clip_id": "clip_17_closing_run",
+      "start_seconds": 78.46,
+      "end_seconds": 92.46,
+      "duration_seconds": 14.0,
+      "primary_type": "closing_run",
+      "secondary_types": [
+        "pass"
+      ],
+      "score": 180,
+      "score_breakdown": [
+        "Aufholjagd: 5 Ränge gutgemacht",
+        "Ankunft auf Platz 2 (+20)",
+        "Aufholjagd: 5 Ränge gutgemacht",
+        "Aufholjagd: 4 Ränge gutgemacht",
+        "Mehrfacher Rangwechsel (3 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3648396,
+          "name": "Willy Campbell",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3527065,
+          "name": "Crefelder",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3490402,
+          "name": "Gesa",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3618553,
+          "name": "Lynario",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3577829,
+          "name": "Quiara",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3605000,
+          "name": "Kinnigoli Kid",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "Willy Campbell und Nina Baltromei zeigten eine fulminante Aufholjagd, überholten drei Konkurrenten gleichzeitig und stürmten auf Platz zwei!",
+      "ai_hook": "Willy Campbell: Fulminante Aufholjagd!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_05_pass",
+      "start_seconds": 22.0,
+      "end_seconds": 36.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Rangwechsel zwischen zwei Pferden"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3673336,
+          "name": "Arctica Spirit",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3583477,
+          "name": "Done Decision",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3577827,
+          "name": "Tough Tom",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Ein früher Rangwechsel! Arctica Spirit, geritten von Esentur Turganaaly Uulu, zieht in der Anfangsphase an Done Decision und Tough Tom vorbei.",
+      "ai_hook": "Arctica Spirit im Vorwärtsgang!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_19_pass",
+      "start_seconds": 91.5,
+      "end_seconds": 105.5,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (2 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3648396,
+          "name": "Willy Campbell",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3673336,
+          "name": "Arctica Spirit",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3490402,
+          "name": "Gesa",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3577827,
+          "name": "Tough Tom",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "Willy Campbell und Arctica Spirit lieferten sich in der Schlussphase einen packenden Mehrfach-Rangwechsel um die vorderen Plätze.",
+      "ai_hook": "Willy Campbell, Arctica Spirit, Kampf!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_21_finish",
+      "start_seconds": 95.0,
+      "end_seconds": 114.0,
+      "duration_seconds": 19.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3666850,
+          "name": "Westwood",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3648396,
+          "name": "Willy Campbell",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3673336,
+          "name": "Arctica Spirit",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3439408,
+          "name": "Two Tribes",
+          "role": "notable_comeback",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3527065,
+          "name": "Crefelder",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3490402,
+          "name": "Gesa",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3618553,
+          "name": "Lynario",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3583477,
+          "name": "Done Decision",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3577827,
+          "name": "Tough Tom",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3577829,
+          "name": "Quiara",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3605000,
+          "name": "Kinnigoli Kid",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "Westwood und David Liska stürmen nach langer Durststrecke zum Sieg, lassen Willy Campbell im spannenden Zieleinlauf knapp hinter sich!",
+      "ai_hook": "Westwood! Liska! Sieg! Comeback!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3666850,
+          "name": "Westwood",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3648396,
+          "name": "Willy Campbell",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3673336,
+          "name": "Arctica Spirit",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3439408,
+          "name": "Two Tribes",
+          "role": "notable_comeback",
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3527065,
+          "name": "Crefelder",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3490402,
+          "name": "Gesa",
+          "role": null,
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3618553,
+          "name": "Lynario",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3583477,
+          "name": "Done Decision",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3577827,
+          "name": "Tough Tom",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3577829,
+          "name": "Quiara",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3605000,
+          "name": "Kinnigoli Kid",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "Die Startboxen öffnen sich! Willy Campbell mit Nina Baltromei prescht vor, Westwood und David Liska lauern dicht dahinter!",
+      "ai_hook": "Explosiver Start! Willy Campbell!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_03_pass",
+      "start_seconds": 12.71,
+      "end_seconds": 26.71,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (7 Paar-Pässe gleichzeitig)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3648396,
+          "name": "Willy Campbell",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3673336,
+          "name": "Arctica Spirit",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3527065,
+          "name": "Crefelder",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3618553,
+          "name": "Lynario",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3583477,
+          "name": "Done Decision",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3577827,
+          "name": "Tough Tom",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3577829,
+          "name": "Quiara",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3605000,
+          "name": "Kinnigoli Kid",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "In der Anfangsphase wirbelte ein mehrfacher Rangwechsel das Feld durcheinander, besonders Willy Campbell und Arctica Spirit waren mittendrin.",
+      "ai_hook": "Willy Campbell im Rangwechsel-Wirbel!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}

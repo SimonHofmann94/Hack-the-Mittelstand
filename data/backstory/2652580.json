@@ -1,0 +1,487 @@
+{
+  "race_meta": {
+    "race_id": 2652580,
+    "title": "Preis der MIG Fonds - Viererwette mit 10.000 € Garantieauszahlung - V4/4",
+    "date": "2026-04-19 13:22:00.000",
+    "track": "Munchen-Riem",
+    "distance_m": 1400,
+    "surface": "Grasbahn",
+    "track_condition": "gut, stellenweise gut bis weich",
+    "race_class": "Ausgleich III",
+    "prize_money_eur": 10250.0,
+    "runner_count": 11,
+    "official_finish_time": "1:25,65"
+  },
+  "horses": [
+    {
+      "horse_id": 3693776,
+      "identity": {
+        "name": "Garfield",
+        "age": 4,
+        "gender": "Wallach",
+        "sire": "Waldpfad",
+        "dam": "Go Rose",
+        "trainer": "Roland Dzubasz",
+        "owner": "Stall Mäusefänger",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 3,
+        "starting_number": 2,
+        "win_odds": 6.2,
+        "weight_kg": 60.5,
+        "rider_name": "Lilli-Marie Engels"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 5,
+        "wins": 2,
+        "places_top3": 2,
+        "win_rate_pct": 40.0,
+        "place_rate_pct": 40.0,
+        "career_prize_money_eur": 71000.0,
+        "first_career_start": "2025-08-03",
+        "last_win_date": "2025-11-08",
+        "days_since_last_win": 162
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-11-08",
+            "track": "München",
+            "distance_m": 1400,
+            "place": 1,
+            "field_size": 14,
+            "odds": 6.1
+          },
+          {
+            "date": "2025-10-03",
+            "track": "Hoppegarten",
+            "distance_m": 1200,
+            "place": 1,
+            "field_size": 14,
+            "odds": 12.9
+          },
+          {
+            "date": "2025-09-14",
+            "track": "Leipzig",
+            "distance_m": 1300,
+            "place": 5,
+            "field_size": 8,
+            "odds": 13.6
+          },
+          {
+            "date": "2025-08-24",
+            "track": "Hannover",
+            "distance_m": 1750,
+            "place": 9,
+            "field_size": 15,
+            "odds": 25.1
+          },
+          {
+            "date": "2025-08-03",
+            "track": "Dresden",
+            "distance_m": 1400,
+            "place": 6,
+            "field_size": 7,
+            "odds": 4.7
+          }
+        ],
+        "form_trend": "improving",
+        "days_since_last_race": 162,
+        "consecutive_top3_count": 2
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 3,
+        "this_distance_top3": 1,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Amazing Luna",
+          "opponent_horse_id": 3523189,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Otjiwarongo",
+          "opponent_horse_id": 3577235,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Planteur's Whiskey",
+          "opponent_horse_id": 3161921,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "improving_form"
+      ]
+    },
+    {
+      "horse_id": 3523189,
+      "identity": {
+        "name": "Amazing Luna",
+        "age": 5,
+        "gender": "Stute",
+        "sire": "El Kabeir",
+        "dam": "Batuta",
+        "trainer": "Michael Figge",
+        "owner": "Ecurie Cremant et Champagne",
+        "birth_country": "IRE"
+      },
+      "entry": {
+        "starting_box": 6,
+        "starting_number": 10,
+        "win_odds": 4.9,
+        "weight_kg": 50.0,
+        "rider_name": "Esentur Turganaaly Uulu"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 18,
+        "wins": 1,
+        "places_top3": 6,
+        "win_rate_pct": 5.6,
+        "place_rate_pct": 33.3,
+        "career_prize_money_eur": 159400.0,
+        "first_career_start": "2023-09-14",
+        "last_win_date": "2025-06-23",
+        "days_since_last_win": 300
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-29",
+            "track": "Düsseldorf",
+            "distance_m": 1400,
+            "place": 3,
+            "field_size": 11,
+            "odds": 6.3
+          },
+          {
+            "date": "2025-11-08",
+            "track": "München",
+            "distance_m": 1600,
+            "place": 4,
+            "field_size": 16,
+            "odds": 8.19
+          },
+          {
+            "date": "2025-10-25",
+            "track": "München",
+            "distance_m": 1500,
+            "place": 3,
+            "field_size": 12,
+            "odds": 13.4
+          },
+          {
+            "date": "2025-08-09",
+            "track": "München",
+            "distance_m": 1600,
+            "place": 6,
+            "field_size": 11,
+            "odds": 10.19
+          },
+          {
+            "date": "2025-06-23",
+            "track": "München",
+            "distance_m": 1400,
+            "place": 1,
+            "field_size": 8,
+            "odds": 3.7
+          }
+        ],
+        "form_trend": "stable",
+        "days_since_last_race": 21,
+        "consecutive_top3_count": 1
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 4,
+        "this_distance_top3": 3,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Garfield",
+          "opponent_horse_id": 3693776,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Otjiwarongo",
+          "opponent_horse_id": 3577235,
+          "previous_meetings": 4,
+          "wins_against": 3,
+          "losses_against": 1
+        },
+        {
+          "opponent_name": "Planteur's Whiskey",
+          "opponent_horse_id": 3161921,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "co_favorite",
+        "comeback_drought",
+        "distance_specialist"
+      ]
+    },
+    {
+      "horse_id": 3577235,
+      "identity": {
+        "name": "Otjiwarongo",
+        "age": 5,
+        "gender": "Wallach",
+        "sire": "Zazou",
+        "dam": "Ourasi",
+        "trainer": "Erich Pils",
+        "owner": "Erich Pils",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 4,
+        "starting_number": 11,
+        "win_odds": 18.3,
+        "weight_kg": 49.0,
+        "rider_name": "Elodie Marie Palau Teruel"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 8,
+        "wins": 1,
+        "places_top3": 1,
+        "win_rate_pct": 12.5,
+        "place_rate_pct": 12.5,
+        "career_prize_money_eur": 69000.0,
+        "first_career_start": "2024-05-18",
+        "last_win_date": "2025-10-25",
+        "days_since_last_win": 176
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-11-08",
+            "track": "München",
+            "distance_m": 1600,
+            "place": 8,
+            "field_size": 16,
+            "odds": 15.8
+          },
+          {
+            "date": "2025-10-25",
+            "track": "München",
+            "distance_m": 1500,
+            "place": 1,
+            "field_size": 12,
+            "odds": 16.0
+          },
+          {
+            "date": "2025-10-17",
+            "track": "Baden-Baden",
+            "distance_m": 1800,
+            "place": 9,
+            "field_size": 10,
+            "odds": 20.1
+          },
+          {
+            "date": "2025-06-23",
+            "track": "München",
+            "distance_m": 2000,
+            "place": 7,
+            "field_size": 8,
+            "odds": 17.89
+          },
+          {
+            "date": "2025-05-17",
+            "track": "München",
+            "distance_m": 2000,
+            "place": 5,
+            "field_size": 9,
+            "odds": 9.1
+          }
+        ],
+        "form_trend": "improving",
+        "days_since_last_race": 162,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 1,
+        "this_distance_top3": 1,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Garfield",
+          "opponent_horse_id": 3693776,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Amazing Luna",
+          "opponent_horse_id": 3523189,
+          "previous_meetings": 4,
+          "wins_against": 1,
+          "losses_against": 3
+        },
+        {
+          "opponent_name": "Planteur's Whiskey",
+          "opponent_horse_id": 3161921,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "outsider",
+        "improving_form"
+      ]
+    },
+    {
+      "horse_id": 3161921,
+      "identity": {
+        "name": "Planteur's Whiskey",
+        "age": 9,
+        "gender": "Wallach",
+        "sire": "Planteur",
+        "dam": "Lbrega",
+        "trainer": "Andreas Wöhler",
+        "owner": "Dara's Racing",
+        "birth_country": "FR"
+      },
+      "entry": {
+        "starting_box": 5,
+        "starting_number": 1,
+        "win_odds": 5.3,
+        "weight_kg": 61.0,
+        "rider_name": "Michaela Musialova"
+      },
+      "finish_position": 4,
+      "role": "notable_veteran",
+      "career": {
+        "total_starts": 38,
+        "wins": 5,
+        "places_top3": 15,
+        "win_rate_pct": 13.2,
+        "place_rate_pct": 39.5,
+        "career_prize_money_eur": 379934.0,
+        "first_career_start": "2019-07-12",
+        "last_win_date": "2023-08-06",
+        "days_since_last_win": 987
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-22",
+            "track": "Mülheim",
+            "distance_m": 1400,
+            "place": 7,
+            "field_size": 12,
+            "odds": 12.8
+          },
+          {
+            "date": "2026-01-08",
+            "track": "Deauville",
+            "distance_m": 1400,
+            "place": 7,
+            "field_size": 10,
+            "odds": 46.0
+          },
+          {
+            "date": "2025-12-06",
+            "track": "Chantilly",
+            "distance_m": 1300,
+            "place": 6,
+            "field_size": 15,
+            "odds": 13.0
+          },
+          {
+            "date": "2025-10-19",
+            "track": "Baden-Baden",
+            "distance_m": 1400,
+            "place": 2,
+            "field_size": 7,
+            "odds": 4.9
+          },
+          {
+            "date": "2025-09-27",
+            "track": "Dresden",
+            "distance_m": 1500,
+            "place": 7,
+            "field_size": 9,
+            "odds": 8.0
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 28,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 19,
+        "this_distance_top3": 10,
+        "is_track_specialist": false,
+        "is_distance_specialist": true
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Garfield",
+          "opponent_horse_id": 3693776,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Amazing Luna",
+          "opponent_horse_id": 3523189,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Otjiwarongo",
+          "opponent_horse_id": 3577235,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "declining_form",
+        "comeback_long_drought",
+        "distance_specialist",
+        "veteran"
+      ]
+    }
+  ],
+  "race_storylines": [],
+  "suggested_narratives": []
+}

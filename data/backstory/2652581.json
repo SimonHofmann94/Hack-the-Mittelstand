@@ -1,0 +1,494 @@
+{
+  "race_meta": {
+    "race_id": 2652581,
+    "title": "Wedotv-Cup",
+    "date": "2026-04-19 14:15:00.000",
+    "track": "Munchen-Riem",
+    "distance_m": 1600,
+    "surface": "Grasbahn",
+    "track_condition": "gut, stellenweise gut bis weich",
+    "race_class": "Ausgleich IV Amateurrennen",
+    "prize_money_eur": 5500.0,
+    "runner_count": 11,
+    "official_finish_time": "1:44,92"
+  },
+  "horses": [
+    {
+      "horse_id": 3435961,
+      "identity": {
+        "name": "A Stolen Kiss",
+        "age": 6,
+        "gender": "Stute",
+        "sire": "Brazen Beau",
+        "dam": "Aquarelle Bleue",
+        "trainer": "Michael Figge",
+        "owner": "Yeah! Yeah! Yeah! Stables",
+        "birth_country": "FR"
+      },
+      "entry": {
+        "starting_box": 4,
+        "starting_number": 3,
+        "win_odds": 3.6,
+        "weight_kg": 68.0,
+        "rider_name": "Ulrike Timmermann"
+      },
+      "finish_position": 1,
+      "role": "winner",
+      "career": {
+        "total_starts": 25,
+        "wins": 2,
+        "places_top3": 5,
+        "win_rate_pct": 8.0,
+        "place_rate_pct": 20.0,
+        "career_prize_money_eur": 406350.0,
+        "first_career_start": "2022-08-14",
+        "last_win_date": "2025-08-10",
+        "days_since_last_win": 252
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-04-04",
+            "track": "Nancy",
+            "distance_m": 2000,
+            "place": 4,
+            "field_size": 15,
+            "odds": 23.0
+          },
+          {
+            "date": "2025-09-24",
+            "track": "Compiegne",
+            "distance_m": 1600,
+            "place": 10,
+            "field_size": 13,
+            "odds": 14.0
+          },
+          {
+            "date": "2025-08-26",
+            "track": "Deauville",
+            "distance_m": 1900,
+            "place": 5,
+            "field_size": 15,
+            "odds": 3.0
+          },
+          {
+            "date": "2025-08-10",
+            "track": "Deauville",
+            "distance_m": 1900,
+            "place": 1,
+            "field_size": 16,
+            "odds": 5.2
+          },
+          {
+            "date": "2025-05-10",
+            "track": "Compiegne",
+            "distance_m": 1800,
+            "place": 3,
+            "field_size": 10,
+            "odds": 9.8
+          }
+        ],
+        "form_trend": "declining",
+        "days_since_last_race": 15,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 8,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "Kelani",
+          "opponent_horse_id": 3605003,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Tia Sophia",
+          "opponent_horse_id": 3666411,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Poldi's Liebling",
+          "opponent_horse_id": 2935562,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "co_favorite",
+        "declining_form",
+        "comeback_drought"
+      ]
+    },
+    {
+      "horse_id": 3605003,
+      "identity": {
+        "name": "Kelani",
+        "age": 4,
+        "gender": "Stute",
+        "sire": "Counterattack",
+        "dam": "Kisses of Fire",
+        "trainer": "Michael Figge",
+        "owner": "Stall Ehrhardt",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 7,
+        "starting_number": 5,
+        "win_odds": 34.4,
+        "weight_kg": 68.0,
+        "rider_name": "Marie Gast"
+      },
+      "finish_position": 2,
+      "role": "podium",
+      "career": {
+        "total_starts": 10,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 139350.0,
+        "first_career_start": "2024-08-31",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-11-08",
+            "track": "München",
+            "distance_m": 2000,
+            "place": 8,
+            "field_size": 16,
+            "odds": 36.6
+          },
+          {
+            "date": "2025-09-18",
+            "track": "München",
+            "distance_m": 1500,
+            "place": 10,
+            "field_size": 13,
+            "odds": 62.3
+          },
+          {
+            "date": "2025-08-31",
+            "track": "Baden-Baden",
+            "distance_m": 1800,
+            "place": 7,
+            "field_size": 12,
+            "odds": 40.0
+          },
+          {
+            "date": "2025-07-27",
+            "track": "München",
+            "distance_m": 1600,
+            "place": 8,
+            "field_size": 12,
+            "odds": 33.79
+          },
+          {
+            "date": "2025-06-23",
+            "track": "München",
+            "distance_m": 2000,
+            "place": 9,
+            "field_size": 10,
+            "odds": 30.2
+          }
+        ],
+        "form_trend": "stable",
+        "days_since_last_race": 162,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 4,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "A Stolen Kiss",
+          "opponent_horse_id": 3435961,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Tia Sophia",
+          "opponent_horse_id": 3666411,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Poldi's Liebling",
+          "opponent_horse_id": 2935562,
+          "previous_meetings": 1,
+          "wins_against": 0,
+          "losses_against": 1
+        }
+      ],
+      "narrative_tags": [
+        "extreme_outsider",
+        "maiden_seeking_first_win"
+      ]
+    },
+    {
+      "horse_id": 3666411,
+      "identity": {
+        "name": "Tia Sophia",
+        "age": 4,
+        "gender": "Stute",
+        "sire": "Bated Breath",
+        "dam": "Tamso",
+        "trainer": "Gerald Geisler",
+        "owner": "Turffreunde Baden e.V.",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 5,
+        "starting_number": 6,
+        "win_odds": 8.2,
+        "weight_kg": 67.0,
+        "rider_name": "Kevin Braye"
+      },
+      "finish_position": 3,
+      "role": "podium",
+      "career": {
+        "total_starts": 5,
+        "wins": 0,
+        "places_top3": 0,
+        "win_rate_pct": 0.0,
+        "place_rate_pct": 0.0,
+        "career_prize_money_eur": 37000.0,
+        "first_career_start": "2025-05-17",
+        "last_win_date": null,
+        "days_since_last_win": null
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2026-03-28",
+            "track": "Mannheim",
+            "distance_m": 1900,
+            "place": 5,
+            "field_size": 7,
+            "odds": 16.2
+          },
+          {
+            "date": "2025-10-25",
+            "track": "München",
+            "distance_m": 1500,
+            "place": 7,
+            "field_size": 12,
+            "odds": 15.3
+          },
+          {
+            "date": "2025-09-18",
+            "track": "München",
+            "distance_m": 1600,
+            "place": 6,
+            "field_size": 10,
+            "odds": 41.9
+          },
+          {
+            "date": "2025-05-31",
+            "track": "Baden-Baden",
+            "distance_m": 1800,
+            "place": 9,
+            "field_size": 12,
+            "odds": 16.7
+          },
+          {
+            "date": "2025-05-17",
+            "track": "München",
+            "distance_m": 1400,
+            "place": 5,
+            "field_size": 7,
+            "odds": 7.4
+          }
+        ],
+        "form_trend": "stable",
+        "days_since_last_race": 22,
+        "consecutive_top3_count": 0
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 2,
+        "this_distance_top3": 0,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "A Stolen Kiss",
+          "opponent_horse_id": 3435961,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Kelani",
+          "opponent_horse_id": 3605003,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Poldi's Liebling",
+          "opponent_horse_id": 2935562,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "maiden_seeking_first_win"
+      ]
+    },
+    {
+      "horse_id": 2935562,
+      "identity": {
+        "name": "Poldi's Liebling",
+        "age": 11,
+        "gender": "Hengst",
+        "sire": "Tai Chi",
+        "dam": "Pinea",
+        "trainer": "Jutta Mayer",
+        "owner": "Ajax Racing",
+        "birth_country": "GER"
+      },
+      "entry": {
+        "starting_box": 9,
+        "starting_number": 8,
+        "win_odds": 12.4,
+        "weight_kg": 60.5,
+        "rider_name": "Giulia Pauls"
+      },
+      "finish_position": 6,
+      "role": "notable_veteran",
+      "career": {
+        "total_starts": 49,
+        "wins": 3,
+        "places_top3": 15,
+        "win_rate_pct": 6.1,
+        "place_rate_pct": 30.6,
+        "career_prize_money_eur": 690900.0,
+        "first_career_start": "2017-07-01",
+        "last_win_date": "2022-08-15",
+        "days_since_last_win": 1343
+      },
+      "form": {
+        "last_5_results": [
+          {
+            "date": "2025-11-08",
+            "track": "München",
+            "distance_m": 1600,
+            "place": 3,
+            "field_size": 16,
+            "odds": 17.39
+          },
+          {
+            "date": "2025-10-03",
+            "track": "Hoppegarten",
+            "distance_m": 1800,
+            "place": 5,
+            "field_size": 12,
+            "odds": 10.9
+          },
+          {
+            "date": "2025-09-18",
+            "track": "München",
+            "distance_m": 1500,
+            "place": 5,
+            "field_size": 13,
+            "odds": 4.8
+          },
+          {
+            "date": "2025-09-07",
+            "track": "Baden-Baden",
+            "distance_m": 1800,
+            "place": 2,
+            "field_size": 15,
+            "odds": 12.9
+          },
+          {
+            "date": "2025-08-09",
+            "track": "München",
+            "distance_m": 1400,
+            "place": 3,
+            "field_size": 10,
+            "odds": 7.4
+          }
+        ],
+        "form_trend": "stable",
+        "days_since_last_race": 162,
+        "consecutive_top3_count": 1
+      },
+      "specialist": {
+        "this_track_starts": 0,
+        "this_track_top3": 0,
+        "this_track_wins": 0,
+        "this_distance_starts": 16,
+        "this_distance_top3": 5,
+        "is_track_specialist": false,
+        "is_distance_specialist": false
+      },
+      "head_to_head": [
+        {
+          "opponent_name": "A Stolen Kiss",
+          "opponent_horse_id": 3435961,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Kelani",
+          "opponent_horse_id": 3605003,
+          "previous_meetings": 1,
+          "wins_against": 1,
+          "losses_against": 0
+        },
+        {
+          "opponent_name": "Tia Sophia",
+          "opponent_horse_id": 3666411,
+          "previous_meetings": 0,
+          "wins_against": 0,
+          "losses_against": 0
+        }
+      ],
+      "narrative_tags": [
+        "mid_field",
+        "comeback_long_drought",
+        "veteran"
+      ]
+    }
+  ],
+  "race_storylines": [],
+  "suggested_narratives": [
+    {
+      "angle": "outsider_almost_did_it",
+      "headline": "Kelani verpasst die Sensation um Haaresbreite",
+      "supporting_data": [
+        "win_odds: 34.4",
+        "finish_position: 2"
+      ]
+    }
+  ]
+}

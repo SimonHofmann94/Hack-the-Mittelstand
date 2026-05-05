@@ -1,0 +1,383 @@
+{
+  "race_id": 2652581,
+  "race_narrative": "Ein perfekter Start beim Wedotv-Cup auf der Grasbahn in München-Riem! Die Boxen öffneten sich, und sofort katapultierten sich Ulrike Timmermann und ihr Schützling A Stolen Kiss mustergültig aus den Startblöcken. Dicht dahinter folgten Kelani unter Marie Gast und Tia Sophia mit Kevin Braye im Sattel, die ebenfalls einen hervorragenden Auftakt erwischten und sich in der Spitzengruppe festsetzten.\nIm weiteren Verlauf des 1600 Meter langen Ausgleich IV Amateurrennens wurde es spannend. A Stolen Kiss, der als Mitfavorit mit zuletzt nachlassender Form galt, zeigte sich entschlossen. In der Mittelphase zog Ulrike Timmermann ihren A Stolen Kiss gekonnt an Tia Sophia vorbei und war Teil eines dreifachen Rangwechsels, der die Postionen an der Spitze neu ordnete und auch Kelani sowie Boy Scout involvierte. Auch Grey Darling zeigte sich stark und überholte souverän Philharmonie, was die Spannung weiter erhöhte.\nDoch die wahre Dramatik entfaltete sich im Schlussabschnitt. A Stolen Kiss und Ulrike Timmermann zündeten eine furiose Aufholjagd und kämpften sich Meter für Meter nach vorne. Es war ein knapper, aber hochverdienter Sieg für A Stolen Kiss, der damit seine Comeback-Durststrecke eindrucksvoll beendete und in einer offiziellen Zeit von 1:44,92 triumphierte. Die sensationelle Außenseiterin Kelani unter Marie Gast, die mit einer Quote von 34.4 ins Rennen ging und noch ihren ersten Sieg suchte, zeigte eine unglaubliche Leistung und sicherte sich den zweiten Platz. Tia Sophia mit Kevin Braye komplettierte das Podium auf dem dritten Rang und rundete ein packendes Rennen ab.",
+  "moments": [
+    {
+      "clip_id": "clip_18_closing_run",
+      "start_seconds": 76.92,
+      "end_seconds": 90.92,
+      "duration_seconds": 14.0,
+      "primary_type": "closing_run",
+      "secondary_types": [
+        "pass"
+      ],
+      "score": 280,
+      "score_breakdown": [
+        "Aufholjagd: 4 Ränge gutgemacht",
+        "Ankunft auf Platz 1 (+20)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Aufholjagd: 5 Ränge gutgemacht",
+        "Aufholjagd: 4 Ränge gutgemacht",
+        "Ankunft auf Platz 3 (+20)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)",
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3605003,
+          "name": "Kelani",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3666411,
+          "name": "Tia Sophia",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3443776,
+          "name": "Grey Darling",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 2935562,
+          "name": "Poldi's Liebling",
+          "role": "notable_veteran",
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3588890,
+          "name": "Olga Gold",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3573290,
+          "name": "Algabas",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "A Stolen Kiss\" und Ulrike Timmermann zeigten im Schlussabschnitt eine furiose Aufholjagd und sicherten sich den Sieg!",
+      "ai_hook": "Aufholjagd zum Sieg!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_13_pass",
+      "start_seconds": 54.0,
+      "end_seconds": 68.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 60,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Mehrfacher Rangwechsel (3 Paar-Pässe gleichzeitig)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3666411,
+          "name": "Tia Sophia",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3592751,
+          "name": "Boy Scout",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3443776,
+          "name": "Grey Darling",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3621654,
+          "name": "Philharmonie",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3511194,
+          "name": "Superjet",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3511197,
+          "name": "Bi Bop",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "A Stolen Kiss, geritten von Ulrike Timmermann, zog in der Mittelphase an Tia Sophia vorbei, inmitten eines dreifachen Rangwechsels.",
+      "ai_hook": "A Stolen Kiss zieht vorbei!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_16_pass",
+      "start_seconds": 69.0,
+      "end_seconds": 83.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 55,
+      "score_breakdown": [
+        "Mehrfacher Rangwechsel (3 Paar-Pässe gleichzeitig)",
+        "Im Schlussabschnitt (+10)",
+        "Mind. ein Top-3-Paar betroffen (+15)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3605003,
+          "name": "Kelani",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3592751,
+          "name": "Boy Scout",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 2935562,
+          "name": "Poldi's Liebling",
+          "role": "notable_veteran",
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3588890,
+          "name": "Olga Gold",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3573290,
+          "name": "Algabas",
+          "role": null,
+          "finish_position": 8
+        }
+      ],
+      "ai_description": "A Stolen Kiss und Kelani zündeten in der Mittelphase einen dreifachen Rangwechsel, der die Spitzengruppe neu ordnete.",
+      "ai_hook": "A Stolen Kiss, Kelani: Drama!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_21_finish",
+      "start_seconds": 94.0,
+      "end_seconds": 114.0,
+      "duration_seconds": 20.0,
+      "primary_type": "finish",
+      "secondary_types": [],
+      "score": 50,
+      "score_breakdown": [
+        "Zieleinlauf"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3605003,
+          "name": "Kelani",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3666411,
+          "name": "Tia Sophia",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3592751,
+          "name": "Boy Scout",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3443776,
+          "name": "Grey Darling",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 2935562,
+          "name": "Poldi's Liebling",
+          "role": "notable_veteran",
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3588890,
+          "name": "Olga Gold",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3573290,
+          "name": "Algabas",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3621654,
+          "name": "Philharmonie",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3511194,
+          "name": "Superjet",
+          "role": null,
+          "finish_position": 10
+        }
+      ],
+      "ai_description": "A Stolen Kiss und Ulrike Timmermann beenden die Durststrecke mit einem knappen Sieg vor der sensationellen Außenseiterin Kelani!",
+      "ai_hook": "Durststrecke beendet! Kelani sensationell!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_00_start",
+      "start_seconds": -3.0,
+      "end_seconds": 8.0,
+      "duration_seconds": 11.0,
+      "primary_type": "start",
+      "secondary_types": [],
+      "score": 45,
+      "score_breakdown": [
+        "Race-Start: Boxen + Antritt"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3435961,
+          "name": "A Stolen Kiss",
+          "role": "winner",
+          "finish_position": 1
+        },
+        {
+          "horse_id": 3605003,
+          "name": "Kelani",
+          "role": "podium",
+          "finish_position": 2
+        },
+        {
+          "horse_id": 3666411,
+          "name": "Tia Sophia",
+          "role": "podium",
+          "finish_position": 3
+        },
+        {
+          "horse_id": 3592751,
+          "name": "Boy Scout",
+          "role": null,
+          "finish_position": 4
+        },
+        {
+          "horse_id": 3443776,
+          "name": "Grey Darling",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 2935562,
+          "name": "Poldi's Liebling",
+          "role": "notable_veteran",
+          "finish_position": 6
+        },
+        {
+          "horse_id": 3588890,
+          "name": "Olga Gold",
+          "role": null,
+          "finish_position": 7
+        },
+        {
+          "horse_id": 3573290,
+          "name": "Algabas",
+          "role": null,
+          "finish_position": 8
+        },
+        {
+          "horse_id": 3621654,
+          "name": "Philharmonie",
+          "role": null,
+          "finish_position": 9
+        },
+        {
+          "horse_id": 3511194,
+          "name": "Superjet",
+          "role": null,
+          "finish_position": 10
+        },
+        {
+          "horse_id": 3511197,
+          "name": "Bi Bop",
+          "role": null,
+          "finish_position": 11
+        }
+      ],
+      "ai_description": "Perfekter Start! Ulrike Timmermann und A Stolen Kiss katapultieren sich aus den Boxen, gefolgt von Kelani und Tia Sophia, die ebenfalls gut wegkommen.",
+      "ai_hook": "A Stolen Kiss startet stark!",
+      "ai_fallback_used": false
+    },
+    {
+      "clip_id": "clip_15_pass",
+      "start_seconds": 66.0,
+      "end_seconds": 80.0,
+      "duration_seconds": 14.0,
+      "primary_type": "pass",
+      "secondary_types": [],
+      "score": 40,
+      "score_breakdown": [
+        "Rangwechsel zwischen zwei Pferden",
+        "Im Schlussabschnitt (+10)"
+      ],
+      "involved_horses": [
+        {
+          "horse_id": 3443776,
+          "name": "Grey Darling",
+          "role": null,
+          "finish_position": 5
+        },
+        {
+          "horse_id": 3621654,
+          "name": "Philharmonie",
+          "role": null,
+          "finish_position": 9
+        }
+      ],
+      "ai_description": "In der Schlussphase des Rennens zog Grey Darling souverän an Philharmonie vorbei, ein entscheidender Rangwechsel, der die Spannung erhöhte.",
+      "ai_hook": "Grey Darling überholt Philharmonie!",
+      "ai_fallback_used": false
+    }
+  ],
+  "narrative_fallback_used": false
+}
