@@ -1,0 +1,27 @@
+# Layer 1: Event Detection
+pandas>=2.2
+numpy>=1.26
+librosa>=0.10          # Audio peak detection auf Race-Streams
+scipy>=1.12
+
+# Layer 2 & 3: Story + Audience (Claude API)
+anthropic>=0.40
+python-dotenv>=1.0
+
+# Layer 4: Render
+moviepy>=1.0.3         # Python-Wrapper um ffmpeg, hackathon-friendly
+ffmpeg-python>=0.2     # Direkter ffmpeg-Zugriff für Performance-kritische Stellen
+pillow>=10.0           # Frame-Manipulation, Overlays
+
+# Demo UI
+streamlit>=1.30
+plotly>=5.18           # Drama-Timeline-Visualisierung
+
+# Notebooks / Exploration
+jupyter>=1.0
+ipykernel>=6.29
+matplotlib>=3.8
+
+# Utilities
+tqdm>=4.66
+pydantic>=2.6          # Story-Schema-Validierung zwischen Layern
